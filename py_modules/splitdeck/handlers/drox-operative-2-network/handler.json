@@ -1,0 +1,25 @@
+{
+  "spec_ver": 3,
+  "name": "Drox Operative 2 (Windows, LAN)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Two ships in one sector via the local server browser.",
+  "path_gameroot": "",
+  "exec": "DroxOperative2.exe",
+  "args": "",
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    960,
+    600
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": ".",
+  "use_goldberg": false,
+  "splitdeck_share_steam_client": false,
+  "splitdeck_isolated_network": true,
+  "steam_appid": 1305310,
+  "env": "PROTON_USE_XALIA=0",
+  "splitdeck_notes": "GameDeck GOG 1.000. Create a ship on each first run. Host: Multiplayer > Create Local Server > Create New Sector. Guest: Multiplayer > Find Local Servers > select the host > Join Server. The isolated LAN keeps the two ports separate. Native controllers move separate ships."
+}

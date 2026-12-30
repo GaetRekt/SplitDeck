@@ -1,0 +1,30 @@
+{
+  "spec_ver": 3,
+  "name": "Railroads Online (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Two players build and run railroads on the same server, each with their own screen and controller.",
+  "path_gameroot": "",
+  "steam_appid": 1696460,
+  "exec": "arr/Binaries/Win64/arr-Win64-Shipping.exe",
+  "args": "-windowed -ResX=$WIDTH -ResY=$HEIGHT",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=1696460 SteamGameId=1696460 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=n,b;onlinefix64=n",
+  "use_goldberg": true,
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    960,
+    600
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": ".",
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_api_paths": [
+    "Engine/Binaries/ThirdParty/Steamworks/Steamv147/Win64/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "Engine/Binaries/ThirdParty/Steamworks/Steamv147/Win64/steam_api64.dll",
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_notes": "Online-Fix edition (Unreal 4, early access build of 2021, GameDeck rc834; GameDeck asks for the executable, arr.exe chosen) tested with GE11. The executable is protected by SteamStub: with the isolated Steam API alone it stops on \u00ab Application load error 3:0000065432 \u00bb. The edition's own Online-Fix loader (winmm.dll + OnlineFix64.dll + StubDRM64.dll in arr/Binaries/Win64, loaded with winmm=n,b) removes the protection, while the per-player emulated Steam API still carries the network. Host: PLAY > Host Server (Lea's Server) > Start Server! Guest: PLAY > Find Server lists Lea's Server 1/32, Join (the button sits at the right edge of the list). The Tab player list shows both players. Keyboard and mouse game: controller translation not set yet. Trains, building and saves together untested."
+}

@@ -1,0 +1,40 @@
+{
+  "spec_ver": 3,
+  "name": "Independence War 2: Edge of Chaos (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Two pilots in the same LAN space battle, each with their own screen and controller.",
+  "path_gameroot": "",
+  "steam_appid": 359630,
+  "exec": "IW2/game_info/data/bin/release/loader.exe",
+  "args": "",
+  "env": "PROTON_USE_XALIA=0",
+  "use_goldberg": false,
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "IW2/game_info/data",
+  "splitdeck_game_overlay": true,
+  "splitdeck_share_steam_client": false,
+  "splitdeck_isolated_network": true,
+  "splitdeck_prefix_components": [
+    "directplay"
+  ],
+  "splitdeck_directplay_exit": true,
+  "splitdeck_ini_values": {
+    "IW2/game_info/data/flux.ini": {
+      "FcGame": {
+        "network_device": "dxnet.fcNetworkDeviceDP"
+      },
+      "FcServer": {
+        "internet_visible": "0"
+      }
+    }
+  },
+  "splitdeck_notes": "RuTracker edition F14.6 in a portable Wine wrapper (Kron4ek), tested on 13 December 2026. The game is started through bin/release/loader.exe (EdgeOfChaos.exe is a launcher that exits). Microsoft DirectPlay is installed in each player's prefix; flux.ini switches the network device from DirectPlay 8 (which stalls under Wine when hosting) to DirectPlay 4, and hides the server from GameSpy. Each player has their own network. Menus: d-pad and A, one press at a time. Host: Multiplayer > Create game > START (the game's own cursor, mouse). Guest: Multiplayer > LAN game lists « Templar's Lair », select it and press Enter. Both fly in the same match; exit through Escape > Exit on each side."
+}

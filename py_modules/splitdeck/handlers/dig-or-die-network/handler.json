@@ -1,0 +1,33 @@
+{
+  "spec_ver": 3,
+  "name": "Dig or Die (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "path_gameroot": "",
+  "steam_appid": 315460,
+  "exec": "DigOrDie.exe",
+  "args": "",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=315460 SteamGameId=315460 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api=n",
+  "use_goldberg": true,
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": ".",
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_api_paths": [
+    "steam_api.dll",
+    "DigOrDie_Data/Plugins/steam_api.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "DigOrDie_Data/Plugins/steam_api.dll",
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "info": "Two independent survivors in one network world.",
+  "splitdeck_notes": "Tested SteamRIP 1.11 build 864, GE11. Launcher: windowed 1280x800 > Play. Host Multiplayer > New/Load Game; guest Refresh > select host > Join. Left stick move, A jump, right stick pointer, RT fire/click, LT dig, X use, Y inventory, B item mode, RB previous item, D-pad slots 1-4, Start pause. Menus use pointer + RT. Exit guest before host. Other editions and external DeckLink joins unverified.",
+  "splitdeck_input_map": "digordie",
+  "splitdeck_steam_build_id": 2933409
+}

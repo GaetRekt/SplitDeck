@@ -1,0 +1,21 @@
+{
+  "spec_ver": 3,
+  "name": "Veloren (network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Official Linux client and local server installed through GameDeck. Native controllers in game; mouse required for connection, character creation and exit menus.",
+  "path_gameroot": "~/Games/Veloren",
+  "exec": "veloren-voxygen",
+  "args": "--server $SERVER",
+  "env": "VELOREN_USERDATA=\"$PROFILEDIR/home/veloren\"",
+  "max_players": 2,
+  "pause_between_starts": 10,
+  "splitdeck_render_size": [960, 600],
+  "splitdeck_needs_mouse": true,
+  "splitdeck_server": "/usr/bin/env VELOREN_USERDATA=\"$SERVERHOME/veloren\" $GAMEDIR/veloren-server-cli --no-auth --non-interactive",
+  "splitdeck_join": {"protocol": "tcp", "port": 14004},
+  "splitdeck_profile_defaults": {
+    "veloren/voxygen/settings.ron": "(show_disclaimer: false, networking: (username: \"$PROFILE\", servers: [\"127.0.0.1:14004\"], default_server: \"127.0.0.1:14004\", enable_discord_integration: false), graphics: (terrain_view_distance: 4, entity_view_distance: 4, max_fps: Max(30)))\n"
+  },
+  "splitdeck_notes": "Linux build 6c99b292 (10 November 2026), GameDeck official free-network source. Two players tested on the test machine. Choose Multiplayer, keep the separate profile names and connect; create characters and select the SAME starting area (leftmost slider position was Orneowen in the test world). Native left stick moves, right stick looks, A jumps, Start opens the menu. Menus require a mouse; the pointer can be invisible in nested Gamescope and controller clicks are incomplete. This is not a controller-only setup. Quit Game closes each client normally. Local server has authentication disabled: use only with trusted players, do not expose its port publicly. DeckLink LAN presence is advertised; an external guest and Internet joining are not verified. Client profiles and the server world are retained separately."
+}

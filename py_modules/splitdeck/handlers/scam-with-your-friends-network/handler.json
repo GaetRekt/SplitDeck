@@ -1,0 +1,36 @@
+{
+  "spec_ver": 3,
+  "name": "Scam With Your Friends (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "path_gameroot": "",
+  "steam_appid": 4954910,
+  "exec": "Scam With Your Friends/Scam With Your Friends.exe",
+  "args": "-screen-fullscreen 0 -screen-width $WIDTH -screen-height $HEIGHT",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=4954910 SteamGameId=4954910 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=n,b;onlinefix64=n",
+  "use_goldberg": true,
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "Scam With Your Friends",
+  "splitdeck_steam_api_paths": [
+    "Scam With Your Friends/Scam With Your Friends_Data/Plugins/x86_64/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "Scam With Your Friends/Scam With Your Friends_Data/Plugins/x86_64/steam_api64.dll",
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_ini_values": {
+    "Scam With Your Friends/OnlineFix.ini": {
+      "Main": {
+        "FakeAppId": "4954910"
+      }
+    }
+  },
+  "info": "Two scammers in the same call center, each with their own screen, through an isolated Steam API per player.",
+  "splitdeck_notes": "Online-Fix edition 0.1.82 (Unity Mono, executable protected by SteamStub, Steam lobbies; GameDeck rc860). Found by the automatic setup (variant api-loader) and confirmed in a session: the Online-Fix loader is kept against SteamStub, and its OnlineFix.ini copy presents the real App ID. The game's generated callers come from the publisher's online service: each player accepts the game's notice once. Host: Play, Host a game, Public (the lobby stays on the emulator's local network). Guest: Play, Join public, pick « Lea's Call Center ». Both stand in the call center's locker room."
+}

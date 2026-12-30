@@ -1,0 +1,52 @@
+{
+  "spec_ver": 3,
+  "name": "Half-Life (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Two players in the same deathmatch: the first player's game hosts bounce, the second joins it on its own.",
+  "path_gameroot": "",
+  "steam_appid": 70,
+  "exec": "hl.exe",
+  "args": "-game valve -windowed -w $WIDTH -h $HEIGHT +joystick 1 +name $PROFILE +connect $SERVER",
+  "splitdeck_host_args": "-game valve -windowed -w $WIDTH -h $HEIGHT +joystick 1 +name $PROFILE +sv_lan 1 +maxplayers 4 +allow_spectators 1 +map bounce",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=70 SteamGameId=70 UMU_ID=0 UMU_USE_STEAM=0",
+  "use_goldberg": true,
+  "max_players": 2,
+  "pause_between_starts": 25,
+  "splitdeck_join": {
+    "protocol": "udp",
+    "port": 27015
+  },
+  "splitdeck_join_lan": true,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": ".",
+  "splitdeck_game_overlay": true,
+  "splitdeck_console": {
+    "key": "grave",
+    "window": "half-life",
+    "close": true,
+    "host": {
+      "delay": 15,
+      "commands": [
+        "name $PROFILE"
+      ]
+    },
+    "guest": {
+      "delay": 15,
+      "commands": [
+        "name $PROFILE"
+      ]
+    }
+  },
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_api_paths": [
+    "steam_api.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "steam_api.dll",
+  "splitdeck_notes": "RuTracker package (25th anniversary build 10210 with its own Steam emulator, GameDeck rc884), isolated Steam API per player. Qualified on 20 December 2026: the first player's game hosts a deathmatch on bounce (+sv_lan 1 +maxplayers 4), the second connects to it on its own (+connect $SERVER, UDP 27015), then SplitDeck types name <player> in each console: the game keeps the name saved in valve/config.cfg over the one on its command line, and each player has their own copy of the game folder. The package's steam_settings/configs.user.ini (account Goldberg) is hidden so each player's own Steam name applies. Each player's controller moves only their view (+joystick 1), with their own keyboard and mouse. Spectators are allowed (console: spectate, then spec_mode 1 to follow the other player). Console: ` key. Type quit there to leave."
+}

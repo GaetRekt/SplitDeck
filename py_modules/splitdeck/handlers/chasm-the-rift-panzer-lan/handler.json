@@ -1,0 +1,23 @@
+{
+  "spec_ver": 3,
+  "name": "Chasm: The Rift (PanzerChasm, LAN)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Starts a private LAN match and connects the second player automatically.",
+  "path_gameroot": "",
+  "exec": "ChasmTheRift/PanzerChasm",
+  "splitdeck_gamedeck_executable": "ChasmTheRift/run.sh",
+  "splitdeck_workdir": "ChasmTheRift",
+  "steam_appid": 2061230,
+  "args": "--exec \"connect $SERVER_HOST:6666\"",
+  "splitdeck_host_args": "--exec runserver",
+  "splitdeck_isolated_network": true,
+  "splitdeck_game_overlay": true,
+  "splitdeck_input_map": "openarena",
+  "splitdeck_input_map_only": true,
+  "splitdeck_render_size": [960, 600],
+  "splitdeck_fps_limit": 30,
+  "max_players": 2,
+  "pause_between_starts": 8,
+  "splitdeck_notes": "GameDeck Linux PanzerChasm with the original CSM.BIN. SplitDeck supplies a windowed software-rendering configuration in each player's copy. Both players spawn in the same LAN deathmatch automatically. The left stick moves and the right stick aims through SplitDeck's controller mapping. F10 followed by Enter quits the game."
+}

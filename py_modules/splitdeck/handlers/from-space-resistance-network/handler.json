@@ -1,0 +1,32 @@
+{
+  "spec_ver": 3,
+  "name": "From Space (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Open Horde Mode, set Network Mode to Friends Only and choose Play Resistance. Invite from the camp and use X on the deploy pad to travel.",
+  "path_gameroot": "",
+  "exec": "FromSpace.exe",
+  "args": "-screen-fullscreen 0 -screen-width $WIDTH -screen-height $HEIGHT -screen-quality \"Very Low\"",
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    960,
+    600
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": ".",
+  "steam_appid": 1502190,
+  "use_goldberg": true,
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_steam_api_paths": [
+    "FromSpace_Data/Plugins/x86_64/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "FromSpace_Data/Plugins/x86_64/steam_api64.rne",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=1502190 SteamGameId=1502190 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b DXVK_CONFIG=dxgi.maxDeviceMemory=1024;dxgi.maxSharedMemory=1024",
+  "splitdeck_steam_auto_send_invite": true,
+  "splitdeck_steam_auto_accept_invite": true,
+  "splitdeck_notes": "GameDeck 1.1.2160 with Horde Mode. Dismiss the first-run content cards. Start Horde Mode and set Network Mode to Friends Only, then choose Play Resistance. In Camp use Pause > Invite Friends. The guest loads into the session automatically and presses A to join from the spectator screen. Gather on the deploy pad and press X to travel. Both native gamepads move and fire in the first wave of Octagon. Pause > Quit returns to the main menu, where Quit closes the game."
+}

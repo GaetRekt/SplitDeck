@@ -1,0 +1,34 @@
+{
+ "spec_ver": 3,
+ "name": "Rogue Masters (Windows, network)",
+ "author": "SplitDeck",
+ "version": "1",
+ "info": "Online co-op horde action: the first player presses Play, declines the tutorial (Q), opens Host game (R) and starts it (R); the second player presses Play, refreshes the server list (F) and joins the room (E). Both stand in the same lobby before the first wave. The game reads the mouse and keyboard.",
+ "path_gameroot": "",
+ "exec": "Rogue Masters/Rogue Masters.exe",
+ "args": "-screen-fullscreen 0 -screen-width $WIDTH -screen-height $HEIGHT",
+ "max_players": 4,
+ "pause_between_starts": 12,
+ "splitdeck_proton": "GE-Proton11-12-x86_64",
+ "splitdeck_render_max": [
+  1920,
+  1080
+ ],
+ "splitdeck_fps_limit": 30,
+ "splitdeck_workdir": "Rogue Masters",
+ "steam_appid": 1063590,
+ "use_goldberg": true,
+ "splitdeck_share_steam_client": false,
+ "splitdeck_steam_allow_internet": true,
+ "splitdeck_steam_overlay": true,
+ "splitdeck_steam_api_paths": [
+  "Rogue Masters/Rogue Masters_Data/Plugins/x86_64/steam_api64.dll"
+ ],
+ "splitdeck_steam_interfaces_source": "Rogue Masters/Rogue Masters_Data/Plugins/x86_64/steam_api64.dll",
+ "env": "PROTON_USE_XALIA=0 SteamAppId=1063590 SteamGameId=1063590 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b;onlinefix64=d",
+ "splitdeck_render_size": [
+  960,
+  600
+ ],
+ "splitdeck_notes": "Online-Fix build 0.1.4 (Unity IL2CPP, Mirror over the Steam transport, GameDeck), Steam app 1063590. Qualified on 25 December 2026. The menu has no local multiplayer entry (a « Split Screen » string in the files is not offered). First run: settings and character screens with Space, title with E. Lea: Play › Q (no tutorial) › R Host game › R (room « Lea's Room », Horde, Fort Katreos). Tom: Play › Q › E › F « Lea's Room 1/6 » › E: « 0/2 players ready » on both, Tom sees « LEA », Lea sees « Tom »; Lea walks and turns while Tom's view stays still. Session stopped cleanly."
+}

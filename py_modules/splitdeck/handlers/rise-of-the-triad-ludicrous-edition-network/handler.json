@@ -1,0 +1,30 @@
+{
+  "spec_ver": 3,
+  "name": "Rise of the Triad: Ludicrous Edition (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Host a COMM-BAT LAN game and join manually from the second seat using the address 127.0.0.1.",
+  "path_gameroot": "",
+  "exec": "RottEX.exe",
+  "args": "+set r_fullscreen 0 +set r_mode -1 +set r_customwidth $WIDTH +set r_customheight $HEIGHT",
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    960,
+    600
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": ".",
+  "steam_appid": 1421490,
+  "use_goldberg": true,
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_steam_api_paths": [
+    "steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "steam_settings/steam_interfaces.txt",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=1421490 SteamGameId=1421490 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b",
+  "splitdeck_notes": "GameDeck 1.1.2952 (72576). Join Game by Address requires game version 1.1 or later. Host: Comm-Bat Game > Play LAN Game > Host Game > Start Lobby. Guest: Comm-Bat Game > Play LAN Game > Join Game by Address, enter 127.0.0.1 and confirm. When both players are in the lobby, the host selects Start Game. Each player controls their own character with a controller."
+}

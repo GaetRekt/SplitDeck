@@ -1,0 +1,24 @@
+{
+  "spec_ver": 3,
+  "author": "SplitDeck",
+  "version": "1",
+  "use_goldberg": false,
+  "max_players": 2,
+  "pause_between_starts": 4,
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "name": "Tremulous (Linux, GrangerHub)",
+  "exec": "tremulous",
+  "args": "+set fs_homepath \"$PROFILEDIR/home/.tremulous\" +set fs_game gpp +set name $PROFILE +set r_fullscreen 0 +set r_mode -1 +set r_customwidth 1280 +set r_customheight 800 +set com_maxfps 60 +set cl_allowDownload 0 +connect $SERVER",
+  "env": "",
+  "splitdeck_input_map": "unvanquished",
+  "splitdeck_server": "\"$GAMEDIR/tremded\" +set dedicated 1 +set fs_game gpp +set fs_basepath \"$GAMEDIR\" +set net_port 30720 +set sv_master1 \"\" +set sv_master2 \"\" +set sv_master3 \"\" +set sv_maxclients 4 +map atcs",
+  "splitdeck_join": {
+    "protocol": "udp",
+    "port": 30720
+  },
+  "info": "Official1.3.0-alpha.0.15.2 Linux64, gpp data. Two human Rifle players on atcs verified locally.",
+  "splitdeck_notes": "Dedicated private UDP30720 server. RT opens the team picker: choose Humans/OK, RT again then Rifle/OK. Left stick moves, right aims, RT fires, A jumps, X reloads. Start opens menus; Exit > Quit > Yes ends each client. Menus require pointer/keyboard. Human movement/firing/reload and native exits tested; aliens, construction and external DeckLink guests unverified."
+}

@@ -1,0 +1,39 @@
+{
+  "spec_ver": 3,
+  "name": "Pizza House Simulator (network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Online co-op: the first player opens her pizzeria; the second joins it with her invite code.",
+  "path_gameroot": "",
+  "exec": "Pizza House Simulator/PizzaHouseSimulator/Binaries/Win64/PizzaHouseSimulator-Win64-Shipping.exe",
+  "args": "-windowed -ResX=$WIDTH -ResY=$HEIGHT -ExecCmds=\"sg.ResolutionQuality 50,sg.ViewDistanceQuality 0,sg.AntiAliasingQuality 0,sg.ShadowQuality 1,sg.PostProcessQuality 0,sg.TextureQuality 0,sg.EffectsQuality 0,sg.FoliageQuality 0\"",
+  "max_players": 4,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_max": [
+    1920,
+    1080
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "Pizza House Simulator/PizzaHouseSimulator/Binaries/Win64",
+  "steam_appid": 4132330,
+  "use_goldberg": true,
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_steam_api_paths": [
+    "Pizza House Simulator/Engine/Binaries/ThirdParty/Steamworks/Steamv157/Win64/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "Pizza House Simulator/Engine/Binaries/ThirdParty/Steamworks/Steamv157/Win64/steam_api64.dll",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=4132330 SteamGameId=4132330 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b;onlinefix64=d;directml=d DXVK_CONFIG=dxgi.maxDeviceMemory=1024;dxgi.maxSharedMemory=1024;dxvk.maxMemoryBudget=3396",
+  "splitdeck_eos_paths": [
+    "Pizza House Simulator/PizzaHouseSimulator/Binaries/Win64/RedpointEOS/EOSSDK-Win64-Shipping.dll"
+  ],
+  "splitdeck_steam_join_lobby": true,
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_notes": "SteamRIP « + Co-op » edition, build 24899055 (GameDeck, Unreal Engine 5), game version v1.008, Steam app 4132330 (RealAppId of OnlineFix.ini; the Online-Fix layer stays unloaded, onlinefix64=d). The game signs in to EOS anonymously per device (EOSAuthWrapper DeviceIdAuth), served per player by EOS Reimagined. Low settings with UE5 shadows at 1, rendered at 1280×800. Qualified on 23 December 2026. Menus answer the mouse once the game window has focus. Lea: Continue on the welcome page, Play, New Game (Skip Tutorials), Next, Play, or Load Game and her save; the guest waits for her lobby before starting. In the pizzeria Lea presses C (Copy Invite Code). Tom: Continue, Play, Join Game, types the six-digit code, Search: he appears in the same pizzeria with the same day, level and cash, each screen shows the other with a name tag and each player moves with his own controller. Once, the guest stopped at start with a Direct3D 11 error (DXGI_ERROR_INVALID_CALL) while Lea's map was loading; the next start was clean. Leave by ending the session.",
+  "splitdeck_share_clipboard": true
+}

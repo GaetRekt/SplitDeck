@@ -1,0 +1,25 @@
+{
+  "spec_ver": 3,
+  "author": "SplitDeck",
+  "version": "1",
+  "env": "",
+  "use_goldberg": false,
+  "max_players": 2,
+  "pause_between_starts": 4,
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "name": "Nexuiz Classic (Linux packages)",
+  "info": "Classic free 2.5.2 and nexuiz-server Linux packages. Not the 2012 commercial game.",
+  "path_gameroot": "/usr/games",
+  "exec": "nexuiz",
+  "args": "-window -width $WIDTH -height $HEIGHT +set _cl_name $PROFILE +joy_enable 0 +connect $SERVER",
+  "splitdeck_input_map": "openarena",
+  "splitdeck_join": {
+    "protocol": "udp",
+    "port": 26000
+  },
+  "splitdeck_server": "/usr/games/nexuiz-server +sv_public 0 +port 26000 +maxplayers 4 +net_connectfloodblockingtimeout 0 +net_challengefloodblockingtimeout 0 +map aggressor",
+  "splitdeck_notes": "Official Classic2.5.2 only. Both clients auto-connect; A/Enter leaves spectator mode and jumps. Left stick moves, right aims, RT fires, LT secondary. Start opens menu. Movement, shots, jump and guest-first clean exits tested. Native console Shift+Escape, then quit exits cleanly; menu-only controller exit not yet qualified. No external DeckLink join verified."
+}

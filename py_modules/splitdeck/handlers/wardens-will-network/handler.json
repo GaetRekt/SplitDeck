@@ -1,0 +1,34 @@
+{
+  "spec_ver": 3,
+  "name": "Warden's Will",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Redpoint EOS game: the guest starts in the host's Steam lobby, EOS Reimagined carries the session.",
+  "path_gameroot": "",
+  "exec": "Warden's Will/WardensWill/Binaries/Win64/LyraGame-Win64-Shipping.exe",
+  "args": "-windowed -ResX=$WIDTH -ResY=$HEIGHT",
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "Warden's Will/WardensWill/Binaries/Win64",
+  "steam_appid": 1689640,
+  "use_goldberg": true,
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_steam_api_paths": [
+    "Warden's Will/Engine/Binaries/ThirdParty/Steamworks/Steamv153/Win64/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "Warden's Will/Engine/Binaries/ThirdParty/Steamworks/Steamv153/Win64/steam_api64.dll",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=1689640 SteamGameId=1689640 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b;onlinefix64=d",
+  "splitdeck_eos_paths": [
+    "Warden's Will/WardensWill/Binaries/Win64/RedpointEOS/EOSSDK-Win64-Shipping.dll"
+  ],
+  "splitdeck_steam_join_lobby": true,
+  "splitdeck_render_size": [
+    960,
+    600
+  ],
+  "splitdeck_notes": "Verified on GameDeck Online-Fix 1.0.0g with EOS Reimagined splitdeck.5. Host: skip the intro (A, Start), Play Online (a second press may be needed) to reach the Nether hub. The guest waits for the host's lobby and joins it by itself. Both stand in the hub, see each other's name and move independently; stepping into the Rift shows « Ready 1/2 ». Quit: stop the session from SplitDeck."
+}

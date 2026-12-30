@@ -1,0 +1,17 @@
+name = "SplitDeck"
+master = false
+max_players = 4
+max_connections_per_ip = 4
+port = 32887
+network_interface = ""
+ip_getter = ""
+scripts = []
+rotation = ["classicgen"]
+random_rotation = false
+game_mode = "ctf"
+[status_server]
+enabled = false
+[ssh]
+enabled = false
+[irc]
+enabled = false

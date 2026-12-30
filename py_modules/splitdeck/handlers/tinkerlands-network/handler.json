@@ -1,0 +1,24 @@
+{
+  "spec_ver": 3,
+  "name": "Tinkerlands (Windows, TCP/IP)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Two separate characters explore one island over TCP/IP.",
+  "path_gameroot": "",
+  "steam_appid": 2617700,
+  "exec": "tinkerlands.exe",
+  "args": "",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=480 SteamGameId=480 WINEDLLOVERRIDES=onlinefix64=n;steam_api64=n",
+  "use_goldberg": false,
+  "max_players": 2,
+  "pause_between_starts": 8,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_share_steam_client": true,
+  "splitdeck_workdir": ".",
+  "splitdeck_notes": "Tested SteamRIP Build 18660796, in-game v45806.66, using its GameDeck launch recipe and a running Steam client. Multiplayer > TCP/IP > Host Game: create a character and island. Complete the short host tutorial (move, loot the chest, talk to the survivor) before joining. Guest: Multiplayer > TCP/IP > Join Game, 127.0.0.1, Connect, choose a distinct character. Initial world transfer can take a few minutes. Native left sticks move each character, right sticks aim, RT uses the selected tool; X switches tool hands, B closes inventory, Start pauses. Both avatars, independent movements/tool animations and guest stone collection verified. Setup and Save & Exit > Yes were tested with the pointer. Exit > Yes closes each process normally. TCP 9495 observed locally, but no external DeckLink or Internet join verified. Long progression and save reload are untested."
+}

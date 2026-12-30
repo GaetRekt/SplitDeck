@@ -1,0 +1,34 @@
+{
+  "spec_ver": 3,
+  "name": "Aquapark Tycoon (network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Local network co-op: the first player creates a « Local LAN only » game; the second finds it in the Local tab and joins.",
+  "path_gameroot": "",
+  "exec": "Aquapark Tycoon/bin/TycoonGame.exe",
+  "args": "--watermark",
+  "max_players": 4,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_max": [
+    1920,
+    1080
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "Aquapark Tycoon",
+  "steam_appid": 2819470,
+  "use_goldberg": true,
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_steam_api_paths": [
+    "Aquapark Tycoon/bin/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "Aquapark Tycoon/bin/steam_api64_o.dll",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=2819470 SteamGameId=2819470 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b",
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_notes": "SteamRIP edition, build 24370706 (GameDeck), game version 0.5.2, Steam app 2819470 (bin/steam_settings/steam_appid.txt). Started like the game's own START.bat: bin/TycoonGame.exe --watermark from the game folder (from bin/ it stops on « Could not load Aquapark Tycoon data files »). Rendered at 1280×800. Qualified on 23 December 2026. Steam server type: the guest lists the host among friends but stays on « Connecting (P2P) » through Steam networking sockets. Local LAN only works: Lea, Multiplayer, Create, Server Type « Local LAN only », Create Free-Play, Apply Settings, Create Game. Tom: Multiplayer, Local, Refresh, the park, Join Game: Lea's screen shows « Tom joined the game! », both parks show the same date, Lea sees Tom's cursor and each player moves their own camera and cursor. Menus answer the mouse once the game window has focus. Leave by ending the session."
+}

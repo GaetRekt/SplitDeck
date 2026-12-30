@@ -1,0 +1,38 @@
+{
+  "spec_ver": 3,
+  "name": "Serpent's Gaze (network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Steam lobby game: the first player starts; the second player's game joins the first one's party by itself.",
+  "path_gameroot": "",
+  "exec": "Serpent's Gaze/NinjaGarden/Binaries/Win64/NinjaGarden-Win64-Shipping.exe",
+  "args": "-windowed -ResX=$WIDTH -ResY=$HEIGHT",
+  "max_players": 4,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_max": [
+    1920,
+    1080
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "Serpent's Gaze/NinjaGarden/Binaries/Win64",
+  "steam_appid": 3069050,
+  "use_goldberg": true,
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_steam_api_paths": [
+    "Serpent's Gaze/Engine/Binaries/ThirdParty/Steamworks/Steamv157/Win64/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "Serpent's Gaze/Engine/Binaries/ThirdParty/Steamworks/Steamv157/Win64/steam_api64.dll",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=3069050 SteamGameId=3069050 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b;onlinefix64=d;directml=d",
+  "splitdeck_eos_paths": [
+    "Serpent's Gaze/Engine/Binaries/Win64/EOSSDK-Win64-Shipping.dll"
+  ],
+  "splitdeck_steam_join_lobby": true,
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_notes": "Online-Fix edition (GameDeck) 1.0.15075, Steam app 3069050, Unreal Engine with Epic Online Services (Online-Fix steamfix+eosfix). Qualified on 22 December 2026 with SplitDeck's Steam API isolated per player and its local EOS stand-in. Unreal refuses 1280x400, hence the 1280x800 render scaled into each half. The first start compiles shaders (about 2 minutes) and plays an intro; the first player then lands in a tutorial yard with a checklist. SplitDeck waits for her Steam lobby and starts Tom's game with +connect_lobby: Tom appears in the same yard, each sees the other's name and health in the party list and the other's character. Each controller moves its own character (prompts switch to controller icons). Leave from the pause menu (guest first)."
+}

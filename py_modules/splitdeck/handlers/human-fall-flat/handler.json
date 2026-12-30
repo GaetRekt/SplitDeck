@@ -1,0 +1,17 @@
+{
+  "spec_ver": 3,
+  "name": "Human Fall Flat",
+  "author": "SplitDeck",
+  "version": "2",
+  "info": "Windows build under Proton. Uses the game’s built-in split screen with one instance and two selected controllers.",
+  "path_gameroot": "",
+  "steam_appid": 477160,
+  "runtime": "",
+  "exec": "Human.exe",
+  "args": "-screen-fullscreen 0 -screen-width $WIDTH -screen-height $HEIGHT",
+  "env": "PROTON_USE_XALIA=0",
+  "use_goldberg": false,
+  "splitdeck_native_split": true,
+  "max_players": 2,
+  "splitdeck_notes": "Hold Menu/Start on the second controller to join, then Play > Local. Both players use the first player’s game profile. Internet and multi-instance hosting are not validated. Tested v1092002: separate movement/cameras, A jump, LT/RT hands, first door and Load Checkpoint for both players. Full level completion and save reload after restarting the game remain unverified."
+}

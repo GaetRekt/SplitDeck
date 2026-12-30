@@ -1,0 +1,25 @@
+{
+  "spec_ver": 3,
+  "name": "Tick Tock: A Tale for Two (Windows, two copies)",
+  "author": "SplitDeck",
+  "version": "1",
+  "path_gameroot": "",
+  "steam_appid": 790740,
+  "exec": "Tick Tock.exe",
+  "args": "-screen-fullscreen 0 -screen-width $WIDTH -screen-height $HEIGHT",
+  "env": "PROTON_USE_XALIA=0",
+  "use_goldberg": false,
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": ".",
+  "splitdeck_unity_dialog": true,
+  "splitdeck_keep_window": true,
+  "info": "Two players, two copies of the same story, side by side: each picks a different player and they talk to solve the puzzles.",
+  "splitdeck_notes": "Online-Fix edition 24062021 (Unity Mono; GameDeck rc860). The game has no network at all: it is designed for two devices and two people talking to each other, so two instances side by side are the whole recipe. Found by the automatic setup (variant lan) and confirmed in a session. Unity's resolution dialog is answered for each player. Each player: Start, the three explanation screens, then Choose Player: Lea takes Player 1, Tom Player 2, Start playing. Each player's progress stays in their own prefix."
+}

@@ -1,0 +1,32 @@
+{
+ "spec_ver": 3,
+ "name": "Aground (Windows, network)",
+ "author": "SplitDeck",
+ "version": "1",
+ "info": "Online co-op crafting adventure, Steam build: the first player opens Multiplayer, keeps « Add to joinable games list » and presses Host Game, then picks a save slot; the second player opens Multiplayer › Join and picks the host, who accepts with Yes. Both play on the same island. Rendered at 1280×720 so the bottom menu stays within reach.",
+ "path_gameroot": "",
+ "exec": "Aground/Aground.exe",
+ "args": "",
+ "max_players": 4,
+ "pause_between_starts": 12,
+ "splitdeck_proton": "GE-Proton11-12-x86_64",
+ "splitdeck_fps_limit": 30,
+ "splitdeck_workdir": "Aground",
+ "splitdeck_input_map": "generic",
+ "splitdeck_input_map_only": true,
+ "steam_appid": 876650,
+ "use_goldberg": true,
+ "splitdeck_share_steam_client": false,
+ "splitdeck_steam_allow_internet": true,
+ "splitdeck_steam_overlay": true,
+ "splitdeck_steam_api_paths": [
+  "Aground/steam_api.dll"
+ ],
+ "splitdeck_steam_interfaces_source": "Aground/steam_api.of",
+ "env": "PROTON_USE_XALIA=0 SteamAppId=876650 SteamGameId=876650 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api=n;winmm=b;onlinefix=d",
+ "splitdeck_render_size": [
+  1280,
+  720
+ ],
+ "splitdeck_notes": "Online-Fix build 2.1.1b (Haxe/Lime, Steam networking, GameDeck), Steam app 876650. Qualified on 25 December 2026. The game opens a 1280×720 window whatever its cell, so at 960×600 the bottom buttons were out of the pointer's reach (clicks seemed ignored): rendered at 1280×720. The GOG build 2.1.2 (Galaxy) has no Steam networking for the emulator. Lea: Multiplayer › Host Game › empty slot › character Ok › intro. Tom: Multiplayer › Join › « Lea » › Lea answers Yes › character Ok › intro: both on the starting island, names « Lea » and « Tom » shown, Lea walks right while Tom stays still. Session stopped cleanly."
+}

@@ -1,0 +1,35 @@
+{
+  "spec_ver": 3,
+  "name": "Dawson Oaks Trailer Park (network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Online party game: the first player hosts a lobby and copies its code; the second pastes it and joins.",
+  "path_gameroot": "",
+  "exec": "Dawson Oaks Trailer Park/Dawson Oaks Trailer Park.exe",
+  "args": "-screen-fullscreen 0 -screen-width $WIDTH -screen-height $HEIGHT",
+  "max_players": 4,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_max": [
+    1920,
+    1080
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "Dawson Oaks Trailer Park",
+  "steam_appid": 3640200,
+  "use_goldberg": true,
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_steam_api_paths": [
+    "Dawson Oaks Trailer Park/Dawson Oaks Trailer Park_Data/Plugins/x86_64/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "Dawson Oaks Trailer Park/Dawson Oaks Trailer Park_Data/Plugins/x86_64/steam_api64.dll",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=3640200 SteamGameId=3640200 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b;onlinefix64=d",
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_notes": "SteamRIP « + Online » edition, build 25441948 (GameDeck, Unity IL2CPP, Mirror over Steam networking), game version 1.0.4, Steam app 3640200 (RealAppId of OnlineFix.ini; the Online-Fix layer stays unloaded, onlinefix64=d). SplitDeck's Steam API is isolated per player. Rendered at 1280×800. Qualified on 23 December 2026. The first start of each player opens the character editor: type a name, Save (it greys out once saved), the back arrow, then Close on the tutorial offer. Lea: Play, I Understand, Host Lobby, then the copy icon next to the four-letter lobby code: SplitDeck shares it with the other players' clipboards. Tom: Play, I Understand, the code field, Ctrl+V, Join: both appear in the lobby; Ready on both screens starts a round in the community center, each screen shows the other player with a name tag and each player moves with their own controller. Text fields drop fast synthetic typing; menus answer the mouse once the game window has focus. Leave by ending the session.",
+  "splitdeck_share_clipboard": true
+}

@@ -1,0 +1,27 @@
+{
+  "spec_ver": 3,
+  "name": "Risk of Rain 2 (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Two separate clients join one public lobby through the native browser. Native controls in game; pointer assistance for lobby selection.",
+  "path_gameroot": "",
+  "steam_appid": 632360,
+  "exec": "Risk of Rain 2.exe",
+  "args": "-screen-fullscreen 0 -screen-width $WIDTH -screen-height $HEIGHT",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=632360 SteamGameId=632360 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b",
+  "use_goldberg": true,
+  "max_players": 2,
+  "pause_between_starts": 8,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": false,
+  "splitdeck_steam_api_paths": [
+    "steam_api64.dll"
+  ],
+  "splitdeck_notes": "Tested Windows1.5.0 acquired through GameDeck, original SDK b8246e1a629b945fe526b24c3e4f002c4f6eb86aa1b5ed9744399f22a0d2ca9f. Create a separate profile on each first launch (B leaves name entry, Right then A creates). Host: Multiplayer > Create Multiplayer Game > Public > Start Game. Guest: Join Multiplayer Game > Refresh, open the host row with 1/4 players, Join Lobby. A pointer may be needed for browser rows. Choose Drizzle, select survivors and X/Ready on both sides; X exits the capsule, sticks move/look, RT/LT attack. Shared Huntress combat confirmed by both players damage and kills; no claim that every survivor was qualified. Exit each client with Start > Quit To Desktop. Long progression, teleporter completion, four players and external DeckLink joins unverified. Local presence only; no join endpoint advertised."
+}

@@ -1,0 +1,30 @@
+{
+  "spec_ver": 3,
+  "name": "10 Miles to Safety (Windows, co-op)",
+  "author": "SplitDeck",
+  "version": "1",
+  "path_gameroot": "",
+  "steam_appid": 1015140,
+  "exec": "TenMilesToSafety/Binaries/Win64/TenMilesToSafety-Win64-Shipping.exe",
+  "args": "-windowed -ResX=$WIDTH -ResY=$HEIGHT",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=1015140 SteamGameId=1015140 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b;onlinefix64=d",
+  "use_goldberg": true,
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    960,
+    600
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": ".",
+  "splitdeck_share_steam_client": false,
+  "splitdeck_notes": "Tested Online-Fix 1.0 (Unreal 4, Steamworks v147) with GE11 and the isolated Steam API. Host: New Game > character > Tutorial OFF > Start > Public Game. Guest: Join Game > character > Start; the host's game is listed (Suburbs, Players 1/4): select it. Both survivors appear in the group list on both screens, in the same map. Menus by controller or pointer (in the 960x600 game window). Full run to the end, four players and remote friends untested.",
+  "splitdeck_steam_api_paths": [
+    "Engine/Binaries/ThirdParty/Steamworks/Steamv147/Win64/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "Engine/Binaries/ThirdParty/Steamworks/Steamv147/Win64/steam_api64.dll",
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "info": "Two survivors of the same public session fight their way through the same city, each on their own screen."
+}

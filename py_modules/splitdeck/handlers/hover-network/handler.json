@@ -1,0 +1,40 @@
+{
+ "spec_ver": 3,
+ "name": "Hover (Windows, network)",
+ "author": "SplitDeck",
+ "version": "1",
+ "info": "Online parkour city: each player first plays the opening laboratory alone once (online stays off there) until Hover City. Then the first player sets Online in the pause menu and the second player loads into the city as well: Photon puts both in the same room. The game reads the mouse and keyboard.",
+ "path_gameroot": "",
+ "exec": "Hover/Hover.exe",
+ "args": "-screen-fullscreen 0 -screen-width $WIDTH -screen-height $HEIGHT",
+ "max_players": 4,
+ "pause_between_starts": 90,
+ "splitdeck_proton": "GE-Proton11-12-x86_64",
+ "splitdeck_render_max": [
+  1920,
+  1080
+ ],
+ "splitdeck_fps_limit": 30,
+ "splitdeck_workdir": "Hover",
+ "steam_appid": 280180,
+ "use_goldberg": true,
+ "splitdeck_share_steam_client": false,
+ "splitdeck_steam_allow_internet": true,
+ "splitdeck_steam_overlay": true,
+ "splitdeck_steam_api_paths": [
+  "Hover/steam_api64.dll"
+ ],
+ "splitdeck_steam_interfaces_source": "Hover/steam_api64.dll",
+ "env": "PROTON_USE_XALIA=0 SteamAppId=280180 SteamGameId=280180 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b;onlinefix64=d MONO_XMLSERIALIZER_THS=no",
+ "splitdeck_photon_server": true,
+ "splitdeck_steam_auto_send_invite": true,
+ "splitdeck_steam_auto_accept_invite": true,
+ "splitdeck_render_size": [
+  960,
+  600
+ ],
+ "splitdeck_input_map": "generic",
+ "splitdeck_input_map_only": true,
+ "splitdeck_game_overlay": true,
+ "splitdeck_notes": "Online-Fix build 1.7.2 (Unity 5.6 Mono, PUN classic, GameDeck), Steam app 280180. Qualified on 25 December 2026 with Photon served locally. The opening « tuto » scene sets ClientSync.disableOnlineOnThisScene, so no Photon connection is ever made there (« You must be connected to invite friend »); a character leaves it when the laboratory is escaped (zero_suit false in its save). With both saves in Hover City: Lea « Creating Random Room… », Tom joins the same room (« Lea (0) Host / Tom (0) », « Tom teleported to the server »); Lea walks into Tom's view, named, while his camera stays still. Session stopped cleanly."
+}

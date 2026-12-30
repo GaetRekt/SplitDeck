@@ -1,0 +1,30 @@
+{
+  "spec_ver": 3,
+  "name": "Return to Castle Wolfenstein (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Two soldiers on the same server: the first player's game hosts Beach Invasion, the second joins it on its own.",
+  "path_gameroot": "",
+  "steam_appid": 9010,
+  "exec": "WolfMP.exe",
+  "args": "+set r_fullscreen 0 +set r_mode 6 +set name $PROFILE +connect $SERVER",
+  "splitdeck_host_args": "+set r_fullscreen 0 +set r_mode 6 +set name $PROFILE +set sv_maxclients 4 +set g_gametype 2 +map mp_beach",
+  "env": "PROTON_USE_XALIA=0 __GL_ExtensionStringVersion=17700 MESA_EXTENSION_MAX_YEAR=2003",
+  "use_goldberg": false,
+  "max_players": 2,
+  "pause_between_starts": 25,
+  "splitdeck_join": {
+    "protocol": "udp",
+    "port": 27960
+  },
+  "splitdeck_join_lan": true,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": ".",
+  "splitdeck_share_steam_client": false,
+  "splitdeck_notes": "GOG package 1.41 (no Steam; GameDeck rc852, DODI source). The first player's game starts an objective server on mp_beach; the second connects to it on its own (+connect $SERVER, UDP 27960). The Quake III engine crashes on today's long OpenGL extension string: the environment limits it (__GL_ExtensionStringVersion on NVIDIA, MESA_EXTENSION_MAX_YEAR on Mesa). Window in 1024x768 (r_mode 6). Both players arrive in the Limbo menu of the same match: both are listed in the scoreboard (Tab) and see each other's chat. Pick a team (Axis or Allies) and a class in the Limbo menu (L) with the mouse, then wait for the next reinforcement wave."
+}

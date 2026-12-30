@@ -1,0 +1,32 @@
+{
+ "spec_ver": 3,
+ "name": "Folklore Hunter (Windows, network)",
+ "author": "SplitDeck",
+ "version": "1",
+ "info": "Online co-op cryptid hunt: the first player opens Play Game, picks a map, Start game, and skips the intro with Esc; the second player starts after the host's Steam lobby exists and receives its invitation, then arrives in the same cabin. The game reads the mouse and keyboard.",
+ "path_gameroot": "",
+ "exec": "Folklore Hunter/FolkloreHunter/Binaries/Win64/FolkloreHunter-Win64-Shipping.exe",
+ "args": "-windowed -ResX=$WIDTH -ResY=$HEIGHT",
+ "max_players": 4,
+ "pause_between_starts": 12,
+ "splitdeck_proton": "GE-Proton11-12-x86_64",
+ "splitdeck_fps_limit": 30,
+ "splitdeck_workdir": "Folklore Hunter/FolkloreHunter/Binaries/Win64",
+ "steam_appid": 696220,
+ "use_goldberg": true,
+ "splitdeck_share_steam_client": false,
+ "splitdeck_steam_allow_internet": true,
+ "splitdeck_steam_overlay": true,
+ "splitdeck_steam_api_paths": [
+  "Folklore Hunter/Engine/Binaries/ThirdParty/Steamworks/Steamv147/Win64/steam_api64.dll"
+ ],
+ "splitdeck_steam_interfaces_source": "Folklore Hunter/Engine/Binaries/ThirdParty/Steamworks/Steamv147/Win64/steam_api64.of",
+ "env": "PROTON_USE_XALIA=0 SteamAppId=696220 SteamGameId=696220 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b;onlinefix64=d",
+ "splitdeck_render_size": [
+  1280,
+  720
+ ],
+ "splitdeck_steam_lobby_invite": true,
+ "splitdeck_steam_lobby_invite_after": 180,
+ "splitdeck_notes": "Online-Fix build 0.6 (Unreal Engine 4, Steam lobbies, GameDeck), Steam app 696220. Qualified on 25 December 2026. The game's own Multiplayer page says the server browser is disabled and players join by Steam invitation to the host's lobby. Lea: Play Game › Night of the Wendigo › Start game › Esc (cabin). Tom starts once Lea's lobby exists and receives its invitation 180 s later: same cabin and same in-game clock on both screens; Tom backs away while Lea's view stays still and sees « Lea » in front of him. Session stopped cleanly."
+}

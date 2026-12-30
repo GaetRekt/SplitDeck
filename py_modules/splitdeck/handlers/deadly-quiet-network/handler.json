@@ -1,0 +1,32 @@
+{
+  "spec_ver": 3,
+  "name": "Deadly Quiet (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Two players in the same room, through a Photon server started on this console.",
+  "path_gameroot": "",
+  "steam_appid": 3419130,
+  "exec": "Deadly Quiet.exe",
+  "args": "-screen-fullscreen 0 -screen-width $WIDTH -screen-height $HEIGHT",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=3419130 SteamGameId=3419130 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b;onlinefix64=d",
+  "use_goldberg": true,
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": ".",
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_api_paths": [
+    "Deadly Quiet_Data/Plugins/x86_64/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "Deadly Quiet_Data/Plugins/x86_64/steam_api64.dll",
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_photon_server": true,
+  "splitdeck_input_map": "muck",
+  "splitdeck_notes": "Online-Fix edition 1.0.3 (Unity IL2CPP, Photon PUN 2; GameDeck rc849) tested with GE11, the isolated Steam API and the local Photon server; the Online-Fix loader (winmm, OnlineFix64, Custom.dll) is left out. Continue the warning and microphone screens. Both players: PLAY ONLINE (the lobby shows \u00ab Online: 2 \u00bb). Host: FIND ROOMS > CREATE LOBBY, name, Public, CREATE LOBBY. Guest: FIND ROOMS, the host's lobby is listed (CO-OP 1/4), select it. Both stand in the host's room; the host's ready button loads the apartment where both players see each other. The game is played with keyboard and mouse: the generic pad translation (left stick WASD, right stick look) is applied, not yet checked in play. Voice chat (Vivox) was not tested."
+}

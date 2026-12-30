@@ -1,0 +1,30 @@
+{
+  "spec_ver": 3,
+  "name": "9-Bit Armies: A Bit Too Far (Windows, LAN)",
+  "author": "SplitDeck",
+  "version": "1",
+  "path_gameroot": "",
+  "steam_appid": 1439750,
+  "exec": "ClientLauncherG64.exe",
+  "args": "-screen-fullscreen 0 -screen-width $WIDTH -screen-height $HEIGHT",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=1439750 SteamGameId=1439750 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b;onlinefix64=d",
+  "use_goldberg": true,
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    960,
+    600
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": ".",
+  "splitdeck_share_steam_client": false,
+  "splitdeck_notes": "Tested Online-Fix (Petroglyph engine) with GE11 and the isolated Steam API. Host: Versus > LAN (a lobby opens with the host in slot 1). Guest: Versus > LAN, the host's lobby is listed (map, 1/2): select it and Join; the guest is ready at once. Host: Start. Both commanders play the same match, each with their own base, money and build queue. Menus and the game by pointer (in the 960x600 game window): a real-time strategy game, the controller alone is not enough. Full match, four players and remote friends untested.",
+  "splitdeck_steam_api_paths": [
+    "steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "steam_api64.dll",
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "info": "Two commanders face each other on the same map, each on their own screen."
+}

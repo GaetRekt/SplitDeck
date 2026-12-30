@@ -1,0 +1,25 @@
+{
+  "spec_ver": 3,
+  "name": "Far Cry 2 (Windows, LAN)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Two mercenaries in the same LAN match, each player in a network of their own on the console.",
+  "path_gameroot": "",
+  "steam_appid": 19900,
+  "exec": "bin/farcry2.exe",
+  "args": "",
+  "env": "PROTON_USE_XALIA=0",
+  "use_goldberg": false,
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "bin",
+  "splitdeck_share_steam_client": false,
+  "splitdeck_isolated_network": true,
+  "splitdeck_notes": "Fortune's Edition 1.03 without Steam (GOG package delivered by a SteamRIP source; GameDeck rc852). LAN multiplayer: each player runs in a network of their own (splitdeck_isolated_network), so both instances can host and browse the LAN. Press a key on the title, MULTIPLAYER, then create an Offline profile once per player (Create > Offline > name > Create, then Load). The game cursor follows relative mouse motion only. Host: LAN > Create Match, set Minimum Players to 1 or 2, Launch Match. Guest: LAN > Join Match, the host's server is listed (1/10), select it and Join. Both are listed in the lobby; Ready on both sides, then the match starts and each player sees the other in the scoreboard."
+}

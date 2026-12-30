@@ -1,0 +1,28 @@
+{
+  "spec_ver": 3,
+  "version": "1",
+  "author": "SplitDeck",
+  "path_gameroot": "/usr/games",
+  "env": "",
+  "use_goldberg": false,
+  "max_players": 2,
+  "pause_between_starts": 4,
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_input_map": "torchlight2",
+  "name": "OpenTTD (Linux, OpenGFX)",
+  "exec": "openttd",
+  "args": "-r $WIDTHx$HEIGHT -I OpenGFX -n $SERVER#255",
+  "info": "Ubuntu OpenTTD 15.1 and free OpenGFX assets. Dedicated private world with native exit save and automatic reload.",
+  "splitdeck_profile_defaults": {
+    ".config/openttd/openttd.cfg": "[network]\nclient_name = $PROFILE\n[gui]\nautosave_on_network_disconnect = true\n"
+  },
+  "splitdeck_join": {
+    "protocol": "tcp",
+    "port": 3979
+  },
+  "splitdeck_server": "python3 $SPLITDECKDIR/openttd_server.py $GAMEDIR/openttd",
+  "splitdeck_notes": "Requires openttd and openttd-opengfx. New profiles receive their own names and join as spectators; choose New Company or an existing company. Sticks point, A/RT clicks or drags, B/LT scrolls the map. Rail construction with two companies tested. Exit via the game menu; server saves after both leave and reloads exit.sav next time, with backups. World: SplitDeck server-home/.local/share/splitdeck-openttd. Existing profiles keep their settings. External DeckLink joins unverified."
+}

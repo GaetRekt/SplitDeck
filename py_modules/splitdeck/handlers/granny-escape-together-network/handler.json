@@ -1,0 +1,30 @@
+{
+  "spec_ver": 3,
+  "name": "Granny: Escape Together (Windows, co-op)",
+  "author": "SplitDeck",
+  "version": "1",
+  "path_gameroot": "",
+  "steam_appid": 3070520,
+  "exec": "GrannyEscapeTogether/Binaries/Win64/GrannyEscapeTogether-Win64-Shipping.exe",
+  "args": "-windowed -ResX=$WIDTH -ResY=$HEIGHT",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=3070520 SteamGameId=3070520 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b;onlinefix64=d",
+  "use_goldberg": true,
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    960,
+    600
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": ".",
+  "splitdeck_share_steam_client": false,
+  "splitdeck_notes": "Tested Online-Fix 1.0.2 (Unreal Engine, Steamworks v157) with GE11 and the isolated Steam API: each player has its own Steam identity and the lobby stays between the two instances. Host: PLAY > Multiplayer > Create Lobby (2 vs AI) > Start, optionally turn Intro off. Guest: PLAY > Multiplayer > Refresh > Join, then Ready; host presses Start. Both players spawn in the same bedroom and see each other; sticks move/look with the game's native controller support. Pause > Main Menu > Yes, then QUIT on each player. Menus are pointer-assisted. Shared house, mutual avatars, independent controls and normal exits verified; replicated movement after leaving the bedroom, escape objectives, Granny encounters, saves and external friends untested.",
+  "splitdeck_steam_api_paths": [
+    "Engine/Binaries/ThirdParty/Steamworks/Steamv157/Win64/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "Engine/Binaries/ThirdParty/Steamworks/Steamv157/Win64/steam_api64.dll",
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "info": "Two players wake up in Granny's house together with separate controllers and profiles."
+}

@@ -1,0 +1,30 @@
+{
+  "spec_ver": 3,
+  "name": "Keplerth (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Two players share a direct-IP world with separate controller translations.",
+  "path_gameroot": "",
+  "steam_appid": 747200,
+  "exec": "Keplerth.exe",
+  "args": "-screen-fullscreen 0 -screen-width $WIDTH -screen-height $HEIGHT",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=747200 SteamGameId=747200 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n",
+  "use_goldberg": true,
+  "max_players": 2,
+  "pause_between_starts": 8,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_share_steam_client": false,
+  "splitdeck_workdir": ".",
+  "splitdeck_input_map": "keplerth",
+  "splitdeck_steam_overlay": false,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_api_paths": [
+    "Keplerth_Data/Plugins/x86_64/steam_api64.dll"
+  ],
+  "splitdeck_notes": "Windows 1.1.9 with GE-Proton11-12-x86_64, 1280x800 and 30 FPS per player. Select the nested KEPLERTH/Keplerth.exe. Host Multiplayer > Host > port7777 > character > world. WAIT until the host can move in the world, then guest Multiplayer > Join Via IP > character >127.0.0.1 >7777. Joining while the host loads can hide its avatar from the guest; return the guest to title and reconnect after loading. Wait for guest terrain to load too. Left stick moves, right stick points, A/RT clicks and attacks, X/LT right-clicks, B opens doors, Y inventory, Back map, Start pause, L3 crafting, R3 genes, LB/RB skills, D-pad slots1-4. Names and IP require keyboard input. Save & Exit closes the guest; the host may return to title and then needs Exit. Separate Steam identities and read-only regular API mount. Movement, inventories, door and crate interactions verified in a short shared session. Full progression, advanced crafting, voice, more players and external DeckLink joins unverified."
+}

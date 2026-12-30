@@ -1,0 +1,32 @@
+{
+  "spec_ver": 3,
+  "name": "Far Far West (Windows, Steam)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "The guest joins automatically from the title after Invite Steam Friend. Two controllers move independently in the same saloon.",
+  "path_gameroot": "",
+  "exec": "Far Far West/FarFarWest/Binaries/Win64/FarFarWest-Win64-Shipping.exe",
+  "args": "-windowed -ResX=$WIDTH -ResY=$HEIGHT",
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    960,
+    600
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "Far Far West/FarFarWest/Binaries/Win64",
+  "steam_appid": 3124540,
+  "use_goldberg": true,
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_steam_api_paths": [
+    "Far Far West/Engine/Binaries/ThirdParty/Steamworks/Steamv157/Win64/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "Far Far West/Engine/Binaries/ThirdParty/Steamworks/Steamv157/Win64/steam_api64.dll",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=3124540 SteamGameId=3124540 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b;onlinefix64=d",
+  "splitdeck_steam_auto_send_invite": true,
+  "splitdeck_steam_auto_accept_invite": true,
+  "splitdeck_notes": "GameDeck 0.2.0.4. Create Session, Solo or with Steam Friends, then Current Session and Invite Steam Friend. Shader compilation can delay the first load."
+}

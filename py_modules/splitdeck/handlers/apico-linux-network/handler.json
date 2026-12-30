@@ -1,0 +1,24 @@
+{
+  "spec_ver": 3,
+  "name": "APICO (Linux, BeeNet)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Two native instances join the same BeeNet world.",
+  "path_gameroot": "",
+  "steam_appid": 1390190,
+  "exec": "APICO",
+  "args": "",
+  "env": "LC_ALL=C LD_LIBRARY_PATH=./assets LD_PRELOAD=\"./assets/libs/libcrypto.so.1.0.0 ./assets/libs/libssl.so.1.0.0\" SteamAppId=1390190 SteamGameId=1390190",
+  "use_goldberg": false,
+  "max_players": 2,
+  "pause_between_starts": 8,
+  "splitdeck_min_height": 720,
+  "splitdeck_share_steam_client": false,
+  "splitdeck_fps_limit": 60,
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_notes": "Linux Crystallum 4.5.1 observed. Select game/APICO from this edition, with its supplied assets/libs SSL and crypto libraries. These two libraries are preloaded; the complete bundled library directory requires missing libunistring.so.2 on the test VM. Keep the game in Keyboard + Mouse mode (Use a controller/gamepad disabled); SplitDeck maps each pad separately. Left stick moves, right stick points, A/RT clicks or acts, B/Back closes menus or opens settings, X/Start opens inventory, Y opens the guide, LB/RB scroll, D-pad selects hotbar slots. Host: Multiplayer > Host World, note code, Select World. Guest: Multiplayer > host code > Join World, then character selection. Code/name entry needs keyboard. Save + Quit returns to title, then Quit exits. Supplied mapped handler replay verified a saved common world, reciprocal avatars, separate movement/inventory, harvest using A/RT, host save and normal exits. BeeNet availability required; remote guests, LAN server and complete progression unverified.",
+  "splitdeck_input_map": "apico"
+}

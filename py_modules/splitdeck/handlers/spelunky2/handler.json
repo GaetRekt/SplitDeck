@@ -1,0 +1,28 @@
+{
+  "spec_ver": 3,
+  "name": "Spelunky 2",
+  "author": "SplitDeck",
+  "version": "2",
+  "info": "Native local shared-screen co-op. Windows 1.27 edition tested.",
+  "path_gameroot": "",
+  "steam_appid": 418530,
+  "runtime": "",
+  "exec": "Spel2.exe",
+  "args": "",
+  "env": "PROTON_USE_XALIA=0",
+  "use_goldberg": false,
+  "splitdeck_native_split": true,
+  "max_players": 2,
+  "splitdeck_share_steam_client": true,
+  "splitdeck_profile_dirs": [
+    "Profile"
+  ],
+  "splitdeck_profile_workdir": [
+    "savegame.sav",
+    "savegame.bak",
+    "settings.cfg",
+    "input.cfg",
+    "local.cfg"
+  ],
+  "splitdeck_notes": "Play > Adventure: A on each controller, choose and confirm both adventurers. RB enters doors, A jumps/climbs ledges, X whips, down + A drops through supported platforms. Two players replayed through the tutorial sprint section; no complete run qualified. Shared camera follows the first player. Save/config files are copied once into the first profile working directory; original installation preserved. Four players and remote guests unverified."
+}

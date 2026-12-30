@@ -1,0 +1,37 @@
+{
+  "spec_ver": 3,
+  "name": "Pioneers of Pagonia (network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Online co-op: the first player starts a game and the second joins it automatically through the Steam lobby invite.",
+  "path_gameroot": "",
+  "exec": "Pioneers.of.Pagonia.Echoes.of.Aldramar/Pioneers of Pagonia.exe",
+  "args": "-NoProtonInformation",
+  "max_players": 4,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_max": [
+    1920,
+    1080
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "Pioneers.of.Pagonia.Echoes.of.Aldramar",
+  "steam_appid": 2155180,
+  "use_goldberg": true,
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_steam_api_paths": [
+    "Pioneers.of.Pagonia.Echoes.of.Aldramar/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "Pioneers.of.Pagonia.Echoes.of.Aldramar/steam_api64.rne",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=2155180 SteamGameId=2155180 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b",
+  "splitdeck_eos_paths": [
+    "Pioneers.of.Pagonia.Echoes.of.Aldramar/EOSSDK-Win64-Shipping.dll"
+  ],
+  "splitdeck_steam_lobby_invite": true,
+  "splitdeck_proton_defaults": {
+    "AppData/Local/Pioneers of Pagonia/settings.ini": "[GRAPHIC]\r\nAAQUALITY= 0\r\nANIMATIONQUALITY= 0\r\nBLOOM= False\r\nDISTANCEFOGQUALITY= 0\r\nGRASS= False\r\nLIGHTING QUALITY= 0\r\nSHADOWMAPQUALITY= 0\r\nTERRAINQUALITY= 0\r\nTEXTUREFILTERQUALITY= 0\r\nTEXTUREQUALITY= 0\r\nVIDEOPRESET= Custom\r\nVIEW DISTANCE= 300\r\nVSYNC= False\r\n[STARTUP]\r\nSHOWSTARTINTROVIDEO= False\r\n[VIDEO]\r\nLOD= 0\r\nSSAOQUALITY= 0\r\n"
+  },
+  "splitdeck_notes": "SteamRIP edition, build 25478634 (game 1.5.0, GameDeck), Steam app 2155180, Direct3D 12. Qualified on 22 December 2026 with SplitDeck's Steam API isolated per player and EOS Reimagined: without the local EOS the co-op entry stays greyed (« Game must be connected to internet to play multiplayer »). « -NoProtonInformation » skips the game's own « running on Proton » window, which is not a Windows dialog and cannot be answered from the prefix. Each player starts with the lowest graphics settings: with the defaults two instances filled the 8 GB of video memory and Steam's interface crashed. Lea: Start New Game, Custom Game, Sandbox, a template, Starting units « New Beginnings (extended for Co-op) », Generate Map and Start Game. Tom waits for her lobby and joins on his own (« Player Tom joined the game »): both share the settlement and its stock, and each screen shows the other's building preview live. The game is played with the pointer. Leave with the menu, Quit to Desktop, Confirm (guest first)."
+}

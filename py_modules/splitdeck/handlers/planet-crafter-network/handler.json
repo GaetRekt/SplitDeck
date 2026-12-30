@@ -1,0 +1,28 @@
+{
+  "spec_ver": 3,
+  "name": "The Planet Crafter (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Two isolated local players in one cooperative planet, with native controllers.",
+  "path_gameroot": "",
+  "exec": "Planet Crafter.exe",
+  "args": "-screen-fullscreen 0 -screen-width $WIDTH -screen-height $HEIGHT",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=1284190 SteamGameId=1284190 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n",
+  "steam_appid": 1284190,
+  "use_goldberg": true,
+  "max_players": 2,
+  "pause_between_starts": 8,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_notes": "Windows v2.103 (4:1-351), catalog Build25296421. Requires the original steam_api64.rne supplied beside Planet Crafter_Data/Plugins/x86_64/steam_api64.dll; mounted read-only without replacing the installation. Host Play, load or create a world, Start, Display and copy invitation code. Guest Play, enter the code, Join. Native sticks move/look; D-pad Up opens inventory, A interacts with a targeted container, B closes panels, Y opens chat, Start opens the menu. Preparation/code entry may need keyboard or pointer. Save on the host before leaving. Short shared exploration and separate inventories verified with the bundled handler, including saved-world reload and normal exits. External DeckLink guests and Internet between separate networks not verified.",
+  "splitdeck_file_overrides": {
+    "Planet Crafter_Data/Plugins/x86_64/steam_api64.dll": "Planet Crafter_Data/Plugins/x86_64/steam_api64.rne"
+  },
+  "splitdeck_share_clipboard": true
+}

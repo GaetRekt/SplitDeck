@@ -1,0 +1,30 @@
+{
+  "spec_ver": 3,
+  "name": "SHRED A BILLION (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "The guest joins automatically. Both players move independently in the same vault.",
+  "path_gameroot": "",
+  "exec": "ShredABillion.exe",
+  "args": "-screen-fullscreen 0 -screen-width $WIDTH -screen-height $HEIGHT",
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": ".",
+  "steam_appid": 5472080,
+  "use_goldberg": true,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_steam_api_paths": [
+    "ShredABillion_Data/Plugins/x86_64/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "ShredABillion_Data/Plugins/x86_64/steam_api64.dll",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=5472080 SteamGameId=5472080 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b",
+  "splitdeck_steam_join_lobby": true,
+  "splitdeck_notes": "GameDeck edition 1.0.23. Host selects Play With Friends, Host a Game and a slot. Guest joins the lobby automatically. Host selects Start."
+}

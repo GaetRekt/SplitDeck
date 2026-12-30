@@ -1,0 +1,21 @@
+{
+  "spec_ver": 3,
+  "name": "YOKAI EVICTION (Linux, LAN)",
+  "author": "SplitDeck",
+  "version": "1",
+  "path_gameroot": "~/Games/YOKAI EVICTION",
+  "exec": "YOKAI_EVICTION.x86_64",
+  "args": "--resolution $RESOLUTION",
+  "max_players": 2,
+  "splitdeck_workdir": ".",
+  "splitdeck_render_size": [
+    960,
+    600
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_isolated_network": true,
+  "splitdeck_input_map": "generic",
+  "splitdeck_input_map_only": true,
+  "info": "Two movers in the same LAN session with independent hands and cameras.",
+  "splitdeck_notes": "Official itch.io Linux demo 5.38.2, imported through GameDeck. SplitDeck isolates the game networks while forwarding local room discovery. Host: select Public in the LAN lobby. Guest: Join and select the room, then Ready. The host chooses Start Moving."
+}

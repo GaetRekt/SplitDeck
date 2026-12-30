@@ -1,0 +1,24 @@
+{
+  "spec_ver": 3,
+  "name": "Sons Of The Forest (Windows, source multiplayer)",
+  "author": "SplitDeck",
+  "version": "1",
+  "path_gameroot": "",
+  "steam_appid": 1326470,
+  "exec": "SonsOfTheForest.exe",
+  "args": "-screen-fullscreen 0 -screen-width $WIDTH -screen-height $HEIGHT",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=480 SteamGameId=480 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=onlinefix64=n;steam_api64=n;steamoverlay64=n;winmm=n,b",
+  "use_goldberg": false,
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "UMU-Proton-10.0-4",
+  "splitdeck_render_size": [
+    960,
+    600
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": ".",
+  "splitdeck_share_steam_client": true,
+  "splitdeck_notes": "Tested GameDeck Online-Fix build03102025 only, reproducing the configured GameDeck UMU10 launcher and original source DLLs. Requires the source multiplayer files and running Steam client; not a generic Steam edition recipe. Choose Ultra Low and Apply in BOTH native Graphics menus. Host: Multiplayer, Host, New Game, Peaceful, two slots, Friends Only off. Guest: Multiplayer, Join, Peer-to-peer, Friends Only off, Refresh, select the host server, Join. Host starts after guest joins. Lobby may show 1/2 and the same Steam name although both avatars enter the world. Shared Steam identity is NOT isolated; durable saves/reload and external joins unverified. Separate native sticks and A interaction/looting demonstrated; D-pad Down inventory, B close, hold Y to skip cinematics, Start pause. Menus assisted by keyboard/pointer, not a controller-only flow. Extremely memory intensive: A 16 GiB test machine needed 12GiB temporary swap with about9GiB used, long transitions and stalls; no sustained performance claim and no automatic swap setup. No automatic join endpoint advertised. Native guest then host Quit/Yes, wait for title, Exit: both exit0 without forced Stop; keyboard/pointer assistance used.",
+  "info": "Two source-multiplayer clients on one beach with separate native controls. Edition-specific, shared Steam identity and heavy memory constraints; see the guide before use."
+}

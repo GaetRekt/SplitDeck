@@ -1,0 +1,31 @@
+{
+ "spec_ver": 3,
+ "name": "Dagger Directive (Windows, network)",
+ "author": "SplitDeck",
+ "version": "1",
+ "info": "Online co-op through Steam lobbies (SplitDeck's emulator; Netcode with Steam transport). The menus use the game's own cursor, moved with the left stick, A clicks. Answer Reset on the input notice. The first player opens Multiplayer, Create Server, Create Public; the second opens Multiplayer, Server Browser, dismisses the out-of-date notice, selects the host's server and presses Join. Both start in the same briefing room.",
+ "path_gameroot": "",
+ "exec": "Dagger Directive.exe",
+ "args": "-screen-fullscreen 0 -screen-width $WIDTH -screen-height $HEIGHT",
+ "max_players": 4,
+ "pause_between_starts": 12,
+ "splitdeck_proton": "GE-Proton11-12-x86_64",
+ "splitdeck_render_max": [
+  1920,
+  1080
+ ],
+ "splitdeck_fps_limit": 30,
+ "splitdeck_workdir": ".",
+ "steam_appid": 2437670,
+ "use_goldberg": true,
+ "splitdeck_share_steam_client": false,
+ "splitdeck_steam_allow_internet": true,
+ "splitdeck_steam_overlay": true,
+ "splitdeck_steam_api_paths": [
+  "Dagger Directive_Data/Plugins/x86_64/steam_api64.dll"
+ ],
+ "splitdeck_steam_interfaces_source": "Dagger Directive_Data/Plugins/x86_64/steam_settings/steam_interfaces.txt",
+ "env": "PROTON_USE_XALIA=0 SteamAppId=2437670 SteamGameId=2437670 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b",
+ "splitdeck_min_height": 540,
+ "splitdeck_notes": "FitGirl edition 1.0.0 build 989 (GameDeck), Steam app 2437670. Qualified on 28 December 2026 by the automatic setup's first choice: the host's « Lea_lobby » listed and joined (« Lea Connected, Tom Connected »), both in the same base, the first player sees the second one's soldier, each controller moves its own view. The game warns that the version is out of date; joining still works between two players of the same edition. The session stops in 6 s."
+}

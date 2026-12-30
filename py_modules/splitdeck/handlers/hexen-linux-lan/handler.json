@@ -1,0 +1,33 @@
+{
+  "spec_ver": 3,
+  "name": "Hexen: Beyond Heretic (Linux, LAN)",
+  "version": "1",
+  "path_gameroot": "",
+  "exec": "HHexen/hhexen-sdl",
+  "steam_appid": 2360,
+  "splitdeck_workdir": ".",
+  "args": "-iwad \"$GAMEDIR/HHexen/hexen.wad\" -window -width $WIDTH -height $HEIGHT -config \"$PROFILEDIR/home/.config/hexen/default.cfg\" -extraconfig \"$PROFILEDIR/home/.config/hexen/chocolate.cfg\" -connect $SERVER -nomusic -class 1",
+  "splitdeck_host_args": "-iwad \"$GAMEDIR/HHexen/hexen.wad\" -window -width $WIDTH -height $HEIGHT -config \"$PROFILEDIR/home/.config/hexen/default.cfg\" -extraconfig \"$PROFILEDIR/home/.config/hexen/chocolate.cfg\" -privateserver -port $SERVER_PORT -nodes 2 -warp 1 -skill 2 -nomusic -class 0",
+  "splitdeck_join": {
+    "protocol": "udp",
+    "port": 2342
+  },
+  "splitdeck_isolated_network": true,
+  "splitdeck_render_size": [
+    960,
+    600
+  ],
+  "max_players": 2,
+  "pause_between_starts": 7,
+  "splitdeck_profile_defaults": {
+    ".config/hexen/default.cfg": "use_joystick 1\njoyb_fire 0\njoyb_strafe -1\njoyb_speed -1\njoyb_use 1\n",
+    ".config/hexen/chocolate.cfg": "fullscreen 0\nwindow_width 960\nwindow_height 600\nplayer_name \"$PROFILE\"\nuse_gamepad 1\njoystick_guid \"030000005e0400008e02000014010000\"\njoystick_index 0\nuse_analog 1\njoystick_x_axis 2\njoystick_y_axis 1\njoystick_strafe_axis 0\njoystick_look_axis 3\njoyb_menu_activate 6\njoyb_useartifact 2\nshow_endoom 0\n"
+  },
+  "env": "SDL_RENDER_DRIVER=software",
+  "splitdeck_keep_window": true,
+  "author": "SplitDeck",
+  "splitdeck_native_engine": "chocolate-hexen",
+  "splitdeck_gamedeck_executable": "HHexen/start.sh",
+  "info": "Uses the original GameDeck IWAD with Chocolate Hexen and automatically starts a private co-op game.",
+  "splitdeck_notes": "Original GameDeck Linux edition. Requires the system Chocolate Hexen 3.1.1 engine. Both seats join Winnowing Hall automatically as Fighter and Cleric. The native sticks move and aim independently; A attacks, B uses objects, and Start opens the menu. Choose Quit Game and press A to confirm. The bundled HHexen executable does not implement network play."
+}

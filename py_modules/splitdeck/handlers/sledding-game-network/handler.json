@@ -1,0 +1,25 @@
+{
+  "spec_ver": 3,
+  "name": "Sledding Game (Windows, online)",
+  "author": "SplitDeck",
+  "version": "1",
+  "path_gameroot": "",
+  "steam_appid": 3438850,
+  "exec": "Sledding Game.exe",
+  "args": "-screen-fullscreen 0 -screen-width $WIDTH -screen-height $HEIGHT",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=480 SteamGameId=480 UMU_ID=0 UMU_USE_STEAM=1 WINEDLLOVERRIDES=onlinefix64=n;steam_api64=n;steamoverlay64=n;winmm=n,b PATH=\"$HOSTHOME/Games/GameDeck/Runtime/web:/usr/local/bin:/usr/bin:/bin\"",
+  "use_goldberg": false,
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    960,
+    600
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": ".",
+  "splitdeck_share_steam_client": true,
+  "splitdeck_notes": "Tested Online-Fix 30042026 (game 0.1.21) with GE-Proton11-12, the provider's DLLs and the shared Steam client; each player gets its own Epic device identity from its own Proton prefix. The isolated Steam API is refused by this edition (Failed to get OnlineFix interface, then EOS_Connect_CreateDeviceId InvalidParameters). Online service required. Answer the voice/text chat prompts and Continue on each player. Host: host > I understand > Lobby Settings, tick require password and enter one, CREATE. Pause the host and use copy lobby code. Guest: join, type the code in the search field, REFRESH, JOIN, enter the password. Both players appear at the lodge; sticks move/look with the game's native controller support. Pause > quit to desktop > YES on each player. Menus, code and password entry need the pointer/keyboard. Shared lodge, mutual avatars, replicated movement, independent controls and normal exits verified. Sledding runs, saves, voice chat and external friends untested.",
+  "info": "Two players meet at the ski lodge of the same online lobby with separate controllers.",
+  "splitdeck_share_clipboard": true
+}

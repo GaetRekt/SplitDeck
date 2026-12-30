@@ -1,0 +1,37 @@
+{
+  "spec_ver": 3,
+  "name": "Brazilian Drug Dealer 3 (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Two players immediately join the same campaign through the local game server.",
+  "path_gameroot": "",
+  "exec": "BRAZILIAN DRUG DEALER 3/AVIAO3GAME.exe",
+  "args": "+name $PROFILE +connect $SERVER",
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    960,
+    600
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "BRAZILIAN DRUG DEALER 3",
+  "splitdeck_game_overlay": true,
+  "steam_appid": 3191050,
+  "use_goldberg": true,
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_steam_api_paths": [
+    "BRAZILIAN DRUG DEALER 3/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "BRAZILIAN DRUG DEALER 3/steam_api.dll.bak",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=3191050 SteamGameId=3191050 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b",
+  "splitdeck_host_args": "+name $PROFILE +maxplayers 2 +deathmatch 0 +coop 1 +map start",
+  "splitdeck_join": {
+    "protocol": "udp",
+    "port": 26000
+  },
+  "splitdeck_gamedeck_executable": "BRAZILIAN DRUG DEALER 3/AVIAO3.exe",
+  "splitdeck_notes": "GameDeck build 26340582. Start the SplitDeck profile to host the start map and connect the second player automatically over UDP 26000."
+}

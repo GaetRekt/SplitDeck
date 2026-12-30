@@ -1,0 +1,32 @@
+{
+ "spec_ver": 3,
+ "name": "School Labyrinth (Windows, network)",
+ "author": "SplitDeck",
+ "version": "1",
+ "info": "Online co-op horror in a looping school: the first player opens Multi Player › Create room and reads the room ID at the top; the second player opens Multi Player › Search room, enters that ID and joins; the host picks Game Start. The game reads each player's controller; the room ID is typed with a keyboard.",
+ "path_gameroot": "",
+ "exec": "School Labyrinth/SchoolLabyrinth/Binaries/Win64/UI_Test-Win64-Shipping.exe",
+ "args": "-windowed -ResX=$WIDTH -ResY=$HEIGHT",
+ "max_players": 4,
+ "pause_between_starts": 12,
+ "splitdeck_proton": "GE-Proton11-12-x86_64",
+ "splitdeck_render_max": [
+  1920,
+  1080
+ ],
+ "splitdeck_fps_limit": 30,
+ "splitdeck_workdir": "School Labyrinth/SchoolLabyrinth/Binaries/Win64",
+ "steam_appid": 2423300,
+ "use_goldberg": true,
+ "splitdeck_share_steam_client": false,
+ "splitdeck_steam_allow_internet": true,
+ "splitdeck_steam_overlay": true,
+ "splitdeck_steam_unknown_stats": true,
+ "splitdeck_steam_api_paths": [
+  "School Labyrinth/Engine/Binaries/ThirdParty/Steamworks/Steamv153/Win64/steam_api64.dll"
+ ],
+ "splitdeck_steam_interfaces_source": "School Labyrinth/Engine/Binaries/ThirdParty/Steamworks/Steamv153/Win64/steam_api64.of",
+ "env": "PROTON_USE_XALIA=0 SteamAppId=2423300 SteamGameId=2423300 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b;onlinefix64=d",
+ "splitdeck_min_height": 720,
+ "splitdeck_notes": "Online-Fix build 1.0.5 (Unreal Engine 5, Steam sockets, GameDeck), Steam app 2423300; the executable is named UI_Test. Qualified on 27 December 2026 with the first automatic recipe. Lea: Multi Player › Create room (ID shown top left). Tom: Multi Player › Search room › Room ID › Join. Both names in the room; Lea starts the tutorial stage, both arrive in the same classroom: Lea sees Tom walk to the lockers while her view stays still, Tom turns and sees « Lea » walk to the door. Session stopped cleanly."
+}

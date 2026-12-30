@@ -1,0 +1,18 @@
+{
+  "spec_ver": 3,
+  "name": "Borderlands: The Pre-Sequel",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Steam app 261640, Windows build under Proton. Only the copy installed by Steam on this console is used.",
+  "path_gameroot": "",
+  "steam_appid": 261640,
+  "runtime": "",
+  "exec": "Binaries/Win32/BorderlandsPreSequel.exe",
+  "args": "-windowed -ResX=$WIDTH -ResY=$HEIGHT -NoStartupMovies -nolauncher",
+  "env": "",
+  "use_goldberg": true,
+  "pause_between_starts": 5.0,
+  "game_null_paths": [],
+  "max_players": 4,
+  "splitdeck_notes": "Co-op up to 4 through Steam: each player gets their own emulated Steam; one player opens a game, the others join it from the menu."
+}

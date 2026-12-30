@@ -1,0 +1,21 @@
+{
+  "spec_ver": 3,
+  "name": "POSTAL Redux (Linux, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Host a Co-op game on one seat and select it through Browse Games on the other.",
+  "path_gameroot": "",
+  "exec": "game/PostalREDUX/Binaries/Linux/PostalREDUX-Linux-Shipping",
+  "splitdeck_gamedeck_executable": "start",
+  "splitdeck_workdir": "game",
+  "args": "-windowed -ResX=$WIDTH -ResY=$HEIGHT",
+  "steam_appid": 401680,
+  "use_goldberg": true,
+  "splitdeck_steam_api_paths": ["game/Engine/Binaries/ThirdParty/Steamworks/Steamv132/Linux/libsteam_api.so"],
+  "env": "LC_ALL=C SteamAppId=401680 SteamGameId=401680",
+  "splitdeck_render_size": [960, 600],
+  "splitdeck_fps_limit": 30,
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_notes": "GameDeck Linux 4.3.0. Host: Start > Multiplayer > Host Game, change Game Type to Co-op and host. Guest: Join Game > Browse Games, select the host. Both check Ready. The host chooses Start. The two sticks move and aim. Start > Quit to Main, then Quit at the title."
+}

@@ -1,0 +1,33 @@
+{
+  "spec_ver": 3,
+  "name": "Junk Jack (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Two controllers in one Adventure world via direct IP.",
+  "path_gameroot": "",
+  "exec": "Junk Jack v3.2.5/bin/x64/JunkJack.exe",
+  "args": "",
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    960,
+    600
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "Junk Jack v3.2.5/bin/x64",
+  "steam_appid": 414190,
+  "use_goldberg": true,
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_steam_api_paths": [
+    "Junk Jack v3.2.5/bin/x64/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "Junk Jack v3.2.5/bin/x64/steam_api64.dll1",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=414190 SteamGameId=414190 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b",
+  "splitdeck_windata_dirs": [
+    "AppData/Roaming/Junk Jack"
+  ],
+  "splitdeck_notes": "GameDeck 3.2.5. SplitDeck creates the Windows settings directory for each player. Create characters and an Adventure world on the first run. Host: Multiplayer > Direct Multiplayer > Host > Start Game > world > Play. Guest: Multiplayer > Direct Multiplayer > Connect to IP > enter the device IPv4 address > Start Game. The host listens on UDP 12345. Both players move with their native controllers."
+}

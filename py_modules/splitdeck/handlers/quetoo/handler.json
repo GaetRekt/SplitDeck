@@ -1,0 +1,24 @@
+{
+  "spec_ver": 3,
+  "name": "Quetoo (Linux)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Official1.0.148 engine portable bundle plus official1.0.77 data under share/quetoo. Both engine and data are required.",
+  "exec": "bin/quetoo",
+  "args": "+set r_fullscreen 0 +set r_windowWidth 1280 +set r_windowHeight 800 +set name $PROFILE +connect $SERVER",
+  "env": "SDL_ENABLE_STEAM_SCREEN_KEYBOARD=0",
+  "use_goldberg": false,
+  "max_players": 2,
+  "pause_between_starts": 4,
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_input_map": "muck",
+  "splitdeck_server": "\"$GAMEDIR/bin/quetoo-dedicated\" +set sv_public 0 +set sv_statsUrl 0 +set sv_voice 0 +set sv_maxClients 4 +set sv_minClients 0 +map edge",
+  "splitdeck_join": {
+    "protocol": "udp",
+    "port": 1998
+  },
+  "splitdeck_notes": "Two clients automatically join a private UDP1998 server on edge. Left stick moves, right aims, A jumps, RT fires, Back scoreboard; Start then Quit exits. Names and HOME settings isolated. Native 1.0.148 bundle tested, other engine/data versions unverified. SDL3 Steam keyboard invocation disabled inside isolated profiles to avoid starting a separate Steam installer. Supplied fresh-profile replay passed: shared movement/fire/jump and native0/0 exits, no Steam installer dialog with SDL keyboard hint disabled. No external DeckLink join verified."
+}

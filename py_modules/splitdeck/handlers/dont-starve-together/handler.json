@@ -1,0 +1,19 @@
+{
+  "spec_ver": 3,
+  "name": "Don't Starve Together",
+  "author": "SplitDeck",
+  "version": "2",
+  "info": "Windows 64-bit client under Proton. Tested build: 722900. Uses an already installed copy.",
+  "path_gameroot": "",
+  "steam_appid": 322330,
+  "runtime": "",
+  "exec": "bin64/dontstarve_steam_x64.exe",
+  "splitdeck_workdir": "bin64",
+  "args": "",
+  "env": "PROTON_USE_XALIA=0 PROTON_USE_WINED3D=1",
+  "use_goldberg": false,
+  "max_players": 2,
+  "pause_between_starts": 8,
+  "splitdeck_min_height": 720,
+  "splitdeck_notes": "Build 722900: two players tested in one offline LAN world with isolated controllers. Use top/bottom layout. Enable each controller; host a Local Only offline world without caves, then Browse Games > LAN on the other client. Select the server and press Start to join. Online accounts, caves and DeckLink joining are not verified. Other editions may require different settings. Resumed Wilson/Wickerbottom world and gathered grass/twigs separately. A picks nearby resources, LT opens crafting, LB rotates the camera. After mouse selection, move the stick to restore controller focus before Start/confirmation. Initial black/loading screens can last over a minute. Night survival and crafted items remain unverified."
+}

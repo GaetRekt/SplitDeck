@@ -1,0 +1,21 @@
+{
+  "spec_ver": 3,
+  "name": "Roboquest",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Windows 1.6.2-51812: two local instances joined by session code, with independent native controller inputs.",
+  "path_gameroot": "",
+  "steam_appid": 692890,
+  "exec": "RoboQuest-Win64-Shipping.exe",
+  "args": "",
+  "env": "PROTON_USE_XALIA=0",
+  "use_goldberg": false,
+  "max_players": 2,
+  "pause_between_starts": 8,
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_notes": "Select the Shipping executable in RoboQuest/Binaries/Win64. First launch: Start Adventure, hold B to skip the movie, then Start > Skip Tutorial > Yes. At Basecamp, Start > Multiplayer > Copy ID on the host; enter that code in Join by ID on the guest, then Join. Text entry/paste requires keyboard or pointer. Native controls: left stick move, right stick aim, A jump, RT fire, X reload, Y interact/ready. Both players must face the starting vehicle nearby and press Y to start Canyons. Shared camp, independent movement and firing, mission loading and separate Main Menu exits tested. No remote DeckLink join or full combat run verified. Original client launch replayed successfully without an added offline client.",
+  "splitdeck_share_clipboard": true
+}

@@ -1,0 +1,27 @@
+{
+  "spec_ver": 3,
+  "name": "Sniper Elite 3 (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Two snipers in the same match, each with their own screen.",
+  "path_gameroot": "",
+  "steam_appid": 238090,
+  "exec": "Sniper Elite 3/bin/SniperElite3.exe",
+  "args": "",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=238090 SteamGameId=238090 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api=n;winmm=b",
+  "use_goldberg": true,
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "Sniper Elite 3",
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": false,
+  "splitdeck_steam_window": true,
+  "splitdeck_notes": "Package 14102019 (Steam executable protected by SteamStub, CreamAPI, no Online-Fix loader; GameDeck rc852). Qualified by the automatic setup (9 December 2026), variant steamclient: the game's own steam_api.dll with an emulated Steam client per player, started through Proton's steam.exe (splitdeck_steam_window), which gets SteamStub through. The game starts in its root folder, where steam_api.dll is (bin/ holds only the executable). Menus in Russian (language in cream_api.ini). Host: Сетевая игра (network game) > Создать игру, keep Team Deathmatch, Создать игру; Готов then Начать игру. Guest: Сетевая игра, the host's lobby is listed, Войти, then Готов. Both players arrive in the same match, one per team."
+}

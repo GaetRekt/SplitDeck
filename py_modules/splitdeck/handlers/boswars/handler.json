@@ -1,0 +1,23 @@
+{
+  "spec_ver": 3,
+  "version": "1",
+  "author": "SplitDeck",
+  "use_goldberg": false,
+  "max_players": 2,
+  "pause_between_starts": 4,
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_input_map": "boswars",
+  "env": "",
+  "name": "Bos Wars (Linux, 2.8)",
+  "exec": "boswars",
+  "path_gameroot": "/usr/games",
+  "args": "-d /usr/share/games/boswars -W -v 1280x800 -P 6660",
+  "splitdeck_profile_defaults": {
+    ".boswars/preferences.lua": "preferences = { VideoWidth=1280, VideoHeight=800, VideoFullScreen=false, PlayerName=\"$PROFILE\", FogOfWar=true, ShowCommandKey=true, GroupKeys=\"0123456789`\", GameSpeed=30, EffectsEnabled=true, EffectsVolume=128, MusicEnabled=true, MusicVolume=96, StratagusTranslation=\"\", GameTranslation=\"\", TipNumber=0, ShowTips=false, GrabMouse=false, UseOpenGL=false, MaxOpenGLTexture=512 }\n"
+  },
+  "info": "Official Ubuntu BosWars2.8 package and data. Native UDP port allocation, per-profile preferences and names.",
+  "splitdeck_notes": "Open Multiplayer on player1 before player2: host gets UDP6660 and the guest automatically binds6661. Keep -P6660 for both; the join menu accepts an IP only, no port. Host creates bridge; guest joins localhost, checks Ready; host Start after readiness arrives. Sticks point, A selects, B orders, Dpad camera, Start F10 menu. EndGame > ExitBosWars > ExitProgram; remaining host may show Results > Continue > Quit. Two armies, movement, Dpad camera and Start menu tested with bundled handler. No automatic DeckLink invitation or external guest verified."
+}

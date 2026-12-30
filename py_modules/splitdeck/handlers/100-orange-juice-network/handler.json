@@ -1,0 +1,31 @@
+{
+  "spec_ver": 3,
+  "name": "100% Orange Juice (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Two players at the same board game table, each with their own screen, hand of cards and controller pointer.",
+  "path_gameroot": "",
+  "exec": "100orange.exe",
+  "args": "--skip-launcher",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=282800 SteamGameId=282800 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b;onlinefix64=d",
+  "steam_appid": 282800,
+  "use_goldberg": true,
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    960,
+    600
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": ".",
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_api_paths": [
+    "steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "steam_api64.dll",
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_input_map": "buckshot",
+  "splitdeck_notes": "Online-Fix 3.13.7.2393 tested with GE11 and the isolated Steam API. --skip-launcher is required: the settings launcher hands over to the game in a way that aborts the nested gamescope. The game only reads the mouse (its controller support is a Steam Input layout), so SplitDeck maps each controller to its own pointer: left stick moves it, right stick fine adjustment, A or RT left click, B or LT right click. First launch per player: save slot, name entry, character, tutorial (close). Host: Online > Create > OK, lobby waits. Guest: Online > Refresh, the host's lobby is listed (green star) > Join > Ready. Host: Begin. Both reach the deck builder then the same board, each player marked YOU on their own screen. A player who stays idle on their turn is removed and replaced by a CPU. Full match, four players and remote friends untested."
+}

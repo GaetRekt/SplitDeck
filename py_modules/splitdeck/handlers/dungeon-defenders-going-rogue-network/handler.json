@@ -1,0 +1,55 @@
+{
+ "spec_ver": 3,
+ "name": "Dungeon Defenders: Going Rogue (Windows, network)",
+ "author": "SplitDeck",
+ "version": "1",
+ "info": "Online co-op roguelite tower defense: both players press E at the title and sign in to the local PlayFab; the first player opens Play and waits in the tavern; the second player receives the host's Steam lobby invitation and arrives in the same tavern. Ready on both sides starts the run. The game reads the mouse and keyboard.",
+ "path_gameroot": "",
+ "exec": "DDS/Binaries/Win64/DDS-Win64-Shipping.exe",
+ "args": "-windowed -ResX=$WIDTH -ResY=$HEIGHT",
+ "max_players": 4,
+ "pause_between_starts": 12,
+ "splitdeck_proton": "GE-Proton11-12-x86_64",
+ "splitdeck_fps_limit": 30,
+ "splitdeck_workdir": "DDS/Binaries/Win64",
+ "steam_appid": 1815530,
+ "use_goldberg": true,
+ "splitdeck_share_steam_client": false,
+ "splitdeck_steam_allow_internet": true,
+ "splitdeck_steam_overlay": true,
+ "splitdeck_steam_api_paths": [
+  "Engine/Binaries/ThirdParty/Steamworks/Steamv147/Win64/steam_api64.dll"
+ ],
+ "splitdeck_steam_interfaces_source": "Engine/Binaries/ThirdParty/Steamworks/Steamv147/Win64/steam_api64.dll",
+ "env": "PROTON_USE_XALIA=0 SteamAppId=1815530 SteamGameId=1815530 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b",
+ "splitdeck_render_size": [
+  1280,
+  720
+ ],
+ "splitdeck_isolated_network": true,
+ "splitdeck_playfab": {
+  "cloudscript": {
+   "CanUserLogIn": {
+    "CanLogIn": true,
+    "TimeBeforeNextLogin": 0
+   },
+   "UpdateLoginTicket": {
+    "Success": true
+   },
+   "GenerateSaveTicket": {
+    "Ticket": "splitdeck-save"
+   },
+   "SetServerData": {
+    "Ticket": "splitdeck-save",
+    "IsHacker": false
+   },
+   "SetServerState": {
+    "Ticket": "splitdeck-save",
+    "IsHacker": false
+   }
+  }
+ },
+ "splitdeck_steam_lobby_invite": true,
+ "splitdeck_steam_lobby_invite_after": 150,
+ "splitdeck_notes": "FitGirl build 0.9.34625EA (Unreal Engine 4, PlayFab sign-in, Steam sessions, GameDeck), Steam app 1815530. Qualified on 25 December 2026. Without PlayFab both players stay offline (« Connection to PlayFab failed »); the local PlayFab needs a full AccountInfo (the login handler reads PrivateInfo unchecked) and three CloudScript answers: CanUserLogIn {CanLogIn: true}, UpdateLoginTicket, GenerateSaveTicket {Ticket}. Lea: E › Play (tavern). Tom starts after Lea's lobby exists and receives its invitation 150 s later: « Lea / Tom » on both screens; Ready on both › Ancient Mines, wave 1/3, each with the other's health bar and minimap marker; Lea walks off while Tom's view stays still and Tom sees Lea's knight. Session stopped cleanly."
+}

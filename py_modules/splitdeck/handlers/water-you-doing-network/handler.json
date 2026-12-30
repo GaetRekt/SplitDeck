@@ -1,0 +1,35 @@
+{
+  "spec_ver": 3,
+  "name": "Water You Doing?",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Online co-op: the first player picks Play, a save slot and Play with « Open For Friends »; the second player joins automatically.",
+  "path_gameroot": "",
+  "exec": "WYDRO/Binaries/Win64/WYDRO-Win64-Shipping.exe",
+  "args": "-windowed -ResX=$WIDTH -ResY=$HEIGHT",
+  "max_players": 4,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_max": [
+    1920,
+    1080
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "WYDRO/Binaries/Win64",
+  "steam_appid": 4429930,
+  "use_goldberg": true,
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_steam_api_paths": [
+    "WYDRO/Plugins/SteamCorePro/Source/ThirdParty/SteamLibrary/redistributable_bin/win64/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "WYDRO/Plugins/SteamCorePro/Source/ThirdParty/SteamLibrary/redistributable_bin/win64/steam_settings/steam_interfaces.txt",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=4429930 SteamGameId=4429930 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b;directml=d",
+  "splitdeck_steam_join_lobby": true,
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_notes": "RuTracker edition, build 25019382 (GameDeck), Steam app 4429930. Unreal Engine 5: WYDRO/Binaries/Win64/WYDRO-Win64-Shipping.exe started directly, Steam API replaced in the SteamCorePro plugin folder, DirectML off. Rendered at 1280×800. Qualified on 23 December 2026. The first launch asks for a language and settings (English, Proceed). Lea: Play, Slot 1, Session « Open For Friends », Play. Tom's instance waits for Lea's Steam lobby, starts and joins her on the Nurwa dock by itself. Each player sees the other walk, and both move and look with their own pad using the game's controller support. Video memory runs close to full with two instances. Leave by ending the session."
+}

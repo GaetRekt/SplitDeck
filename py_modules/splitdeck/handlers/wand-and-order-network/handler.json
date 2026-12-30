@@ -1,0 +1,33 @@
+{
+  "spec_ver": 3,
+  "name": "Wand & Order: Tidy Up the Magic Shop! (Windows, Steam)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Both players enter the Archives and move independently with their controllers.",
+  "path_gameroot": "",
+  "exec": "Wand.and.Order.Tidy.up.the.magic.shop.Build.25984406/Wand & Order Tidy up the magic shop!.exe",
+  "args": "-screen-fullscreen 0 -screen-width $WIDTH -screen-height $HEIGHT",
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "Wand.and.Order.Tidy.up.the.magic.shop.Build.25984406",
+  "steam_appid": 4981570,
+  "use_goldberg": true,
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_steam_api_paths": [
+    "Wand.and.Order.Tidy.up.the.magic.shop.Build.25984406/Wand & Order Tidy up the magic shop!_Data/Plugins/x86_64/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "Wand.and.Order.Tidy.up.the.magic.shop.Build.25984406/Wand & Order Tidy up the magic shop!_Data/Plugins/x86_64/steam_api64.dll.bak",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=4981570 SteamGameId=4981570 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b",
+  "splitdeck_photon_server": true,
+  "splitdeck_steam_auto_send_invite": true,
+  "splitdeck_steam_auto_accept_invite": true,
+  "splitdeck_notes": "GameDeck build 25984406. Host: Multiplayer, Create Game, New Game, create the lobby, Invite, then Start Game."
+}

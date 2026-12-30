@@ -1,0 +1,37 @@
+{
+  "spec_ver": 3,
+  "name": "Planet Centauri (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Online co-op 2D sandbox: the first player opens Multiplayer › Host Server [Steam], makes a character and a world; the second player opens Multiplayer › Join [Steam], picks the host and makes a character. The game reads the mouse and keyboard; menus take a held click.",
+  "path_gameroot": "",
+  "exec": "Planet Centauri/PlanetCentauri.exe",
+  "args": "",
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_max": [
+    1920,
+    1080
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "Planet Centauri",
+  "splitdeck_game_overlay": true,
+  "steam_appid": 385380,
+  "use_goldberg": true,
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_steam_api_paths": [
+    "Planet Centauri/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "Planet Centauri/steam_api64.of",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=385380 SteamGameId=385380 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b;onlinefix64=d",
+  "splitdeck_render_size": [
+    960,
+    600
+  ],
+  "splitdeck_input_map": "generic",
+  "splitdeck_input_map_only": true,
+  "splitdeck_notes": "Online-Fix 0.13.13 (OpenGL, GameDeck), Steam app 385380; the Online-Fix layer stays unloaded. Qualified on 24 December 2026. The game keeps config.ini in its own folder: each player gets their own copy of the game folder (splitdeck_game_overlay). In an earlier pass without it, the guest closed while loading the host's world. Rendered at 960×600. Lea: Multiplayer › Host Server [Steam] › New Character › name › Confirm › Confirm › New World › name › Ok. Tom: Multiplayer › Join [Steam] (active once Lea hosts) › « Lea » › New Character › name › Confirm: both stand by the same green crystal; Tom walks right and Lea sees him reach the waterfall while she stays still. Leave by ending the session. Four players and remote friends untested."
+}

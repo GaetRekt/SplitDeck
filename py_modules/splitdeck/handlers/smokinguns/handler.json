@@ -1,0 +1,24 @@
+{
+  "spec_ver": 3,
+  "name": "Smokin’ Guns (Linux)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Official1.1 Linux32 client and dedicated server; libsdl1.2debian:i386 required. Ensure both ELF executables have execute permission after extracting ZIP.",
+  "exec": "smokinguns.i386",
+  "args": "+set fs_homepath \"$PROFILEDIR/home/.smokinguns\" +set name $PROFILE +set r_fullscreen 0 +set r_mode -1 +set r_customwidth 1280 +set r_customheight 800 +set com_maxfps 60 +set in_joystick 0 +set cl_allowDownload 0 +connect $SERVER",
+  "env": "",
+  "use_goldberg": false,
+  "max_players": 2,
+  "pause_between_starts": 3,
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_input_map": "unvanquished",
+  "splitdeck_server": "\"$GAMEDIR/smokinguns_dedicated.i386\" +set dedicated 1 +set fs_basepath \"$GAMEDIR\" +set net_port 27965 +set sv_master1 \"\" +set sv_master2 \"\" +set sv_master3 \"\" +set sv_maxclients 4 +set bot_enable 0 +set g_gametype 0 +map dm_dry",
+  "splitdeck_join": {
+    "protocol": "udp",
+    "port": 27965
+  },
+  "splitdeck_notes": "A jump, X reload, Y last weapon, RT primary/LT secondary, left stick movement/right aim; Back scoreboard. Native default SPACE and R bindings used. Start menu; Shift+Escape opens console, /quit then Enter exits cleanly (bare quit is chat in this edition). Supplied fresh-profile replay passed: shared dm_dry movement/fire, X reload (reserve24 to21 each), native0/0 exits. Server uses its isolated HOME. No external DeckLink join verified."
+}

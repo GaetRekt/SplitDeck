@@ -1,0 +1,35 @@
+{
+  "spec_ver": 3,
+  "name": "Hand Simulator: Survival (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Online co-op survival on an island: the first player opens Create Game, names the server and creates it; the second player opens Join Game and joins it; the host presses Start. Left stick walks, right stick looks and moves the menu pointer, A clicks.",
+  "path_gameroot": "",
+  "exec": "Hand Simulator Survival/Hand Simulator Survival.exe",
+  "args": "-screen-fullscreen 0 -screen-width $WIDTH -screen-height $HEIGHT",
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_max": [
+    1920,
+    1080
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "Hand Simulator Survival",
+  "steam_appid": 924140,
+  "use_goldberg": true,
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_steam_api_paths": [
+    "Hand Simulator Survival/Hand Simulator Survival_Data/Plugins/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "Hand Simulator Survival/Hand Simulator Survival_Data/Plugins/steam_api64.rne",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=924140 SteamGameId=924140 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b",
+  "splitdeck_photon_server": true,
+  "splitdeck_keep_window": true,
+  "splitdeck_input_map": "generic",
+  "splitdeck_input_map_only": true,
+  "splitdeck_unity_dialog": true,
+  "splitdeck_notes": "SteamRIP build 4503372 (Unity 2019, Photon, GameDeck), Steam app 924140. Qualified on 24 December 2026. Photon on the local server started by SplitDeck. Unity's resolution dialog is answered by SplitDeck (splitdeck_unity_dialog with splitdeck_keep_window): a click or key sent into that dialog made gamescope abort (« gamescope_ei: Unhandled libei event », code -6). The camera answers only the mouse: generic mapping. Press any key on the title. Tom: Create Game, Island, server name typed with the keyboard, Create Game; Lea: Join Game lists « tom » › Join; Tom Start. « 2 ALIVE » on both screens; Tom turns and sees Lea, then watches her turn until she faces him and sees his name. Leave by ending the session. Four players and remote friends untested."
+}

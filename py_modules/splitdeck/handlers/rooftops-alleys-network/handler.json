@@ -1,0 +1,31 @@
+{
+  "spec_ver": 3,
+  "name": "Rooftops & Alleys (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "path_gameroot": "",
+  "steam_appid": 2703850,
+  "exec": "RooftopsandAlleys.exe",
+  "args": "-windowed -ResX=$WIDTH -ResY=$HEIGHT",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=2703850 SteamGameId=2703850 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=onlinefix64=n;steam_api64=n;winmm=n,b",
+  "use_goldberg": true,
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_share_steam_client": false,
+  "splitdeck_workdir": ".",
+  "splitdeck_notes": "Tested Online-Fix 1.1 with source onlinefix64/winmm helpers, GE11 and experimental isolated Steam API, fresh profiles. Native pads: Play > Online > Host > Steel Yard / Freeplay; guest Online > Join > Refresh after host loads, select host row and Join. Sticks move/look independently, hold/release A to jump, RT sprint. Shared avatars and guest jump replicated. Start > Main Menu, then Exit > Yes on each instance. Menus and short freeplay verified with native gamepads. Advanced parkour, other modes, progression reload and external friends untested.",
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_steam_api_paths": [
+    "Engine/Binaries/ThirdParty/Steamworks/Steamv157/Win64/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "Engine/Binaries/ThirdParty/Steamworks/Steamv157/Win64/steam_api64.dll",
+  "splitdeck_steam_api_variant": "experimental",
+  "info": "Two isolated parkour players in one shared map."
+}

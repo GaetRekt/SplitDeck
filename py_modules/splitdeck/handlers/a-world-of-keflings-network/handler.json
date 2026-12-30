@@ -1,0 +1,32 @@
+{
+  "spec_ver": 3,
+  "name": "A World of Keflings (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "The guest joins the host’s online story automatically.",
+  "path_gameroot": "",
+  "exec": "A.World.of.Keflings.Build.26490489/awok.exe",
+  "args": "",
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    960,
+    600
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "A.World.of.Keflings.Build.26490489",
+  "splitdeck_game_overlay": true,
+  "steam_appid": 3238580,
+  "use_goldberg": true,
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_steam_api_paths": [
+    "A.World.of.Keflings.Build.26490489/steam_api.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "A.World.of.Keflings.Build.26490489/steam_api.dll.bak",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=3238580 SteamGameId=3238580 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api=n;winmm=b",
+  "splitdeck_steam_join_lobby": true,
+  "splitdeck_notes": "GameDeck build 26490489. Host selects Play Game > Host Online Game > A Tale of 3 Kingdoms, then advances the intro. The guest joins automatically."
+}

@@ -1,0 +1,31 @@
+{
+  "spec_ver": 3,
+  "name": "Portal Dungeon (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "The guest starts in the Steam lobby automatically when the host selects Multiplayer Game.",
+  "path_gameroot": "",
+  "exec": "Portal Dungeon/Portal Dungeon.exe",
+  "args": "-screen-fullscreen 0 -screen-width $WIDTH -screen-height $HEIGHT",
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    960,
+    600
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "Portal Dungeon",
+  "steam_appid": 1679220,
+  "use_goldberg": true,
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_steam_api_paths": [
+    "Portal Dungeon/Portal Dungeon_Data/Plugins/x86_64/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "Portal Dungeon/Portal Dungeon_Data/Plugins/x86_64/steam_api64.dll",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=1679220 SteamGameId=1679220 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b;onlinefix64=d",
+  "splitdeck_steam_join_lobby": true,
+  "splitdeck_notes": "GameDeck 0.9892. Host selects Multiplayer Game. Both players press X to mark Ready; host presses Start."
+}

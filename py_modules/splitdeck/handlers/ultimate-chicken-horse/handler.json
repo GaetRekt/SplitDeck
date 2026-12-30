@@ -1,0 +1,18 @@
+{
+  "spec_ver": 3,
+  "name": "Ultimate Chicken Horse",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Native local shared-screen play. Windows 1.13.13 tested.",
+  "path_gameroot": "",
+  "steam_appid": 386940,
+  "runtime": "",
+  "exec": "UltimateChickenHorse.exe",
+  "args": "-screen-fullscreen 0 -screen-width $WIDTH -screen-height $HEIGHT",
+  "env": "PROTON_USE_XALIA=0",
+  "use_goldberg": false,
+  "splitdeck_native_split": true,
+  "max_players": 2,
+  "splitdeck_notes": "Two selected controllers, one game instance and the first SplitDeck profile. Play Local, select one character per controller, then jump onto the same level board. Party mode, separate item selection/placement and character movement tested on The Farm with GE-Proton11-12. The tested edition needs access to the running Steam client; without it local loading stalls. Full matches, four players and remote guests are not validated.",
+  "splitdeck_share_steam_client": true
+}

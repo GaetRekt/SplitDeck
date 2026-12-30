@@ -1,0 +1,32 @@
+{
+  "spec_ver": 3,
+  "name": "Carrier Command 2 (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Two players crew the same carrier and its units, each with their own screen and controller.",
+  "path_gameroot": "",
+  "steam_appid": 1489630,
+  "exec": "carrier_command.exe",
+  "args": "",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=1489630 SteamGameId=1489630 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api=n;onlinefix=d",
+  "use_goldberg": true,
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": ".",
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_api_paths": [
+    "steam_api.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "steam_api.of",
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_input_map": "carriercommand",
+  "splitdeck_input_map_only": true,
+  "splitdeck_notes": "Online-Fix build 05052023 (32-bit, Geometa engine, as Stormworks) tested with GE11 and the isolated Steam API (interfaces from the original steam_api.of). The game has no controller support in play: SplitDeck translates the pad, right stick aims the view and the pointer on the console screens, A clicks, X interacts (E), B/Start pause, left stick walks. Host: aim at GAME > HOST > NEW GAME > CAMPAIGN. Guest: GAME > JOIN > STEAM FRIENDS > Lea; the server page shows Lea in team 1, JOIN puts the guest on the carrier bridge while the host is aboard. Steam network links between both instances verified. Fleet orders, units and saves together untested; pointer aiming is sensitive."
+}

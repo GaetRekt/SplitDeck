@@ -1,0 +1,34 @@
+{
+ "spec_ver": 3,
+ "name": "iDigging (Windows, network)",
+ "author": "SplitDeck",
+ "version": "1",
+ "info": "Online co-op through EOS sessions, with EOS Reimagined in place of the game's EOS library and SplitDeck's Steam API isolated per player. Menus are clicked with the pointer (the d-pad works in the pause menu). The first player opens Play Game, Host Game, then Accept on the Create Server page; the second opens Play Game, Find Game, Refresh, then Connect on the host's server. Connected players shows 2; the first player presses Start.",
+ "path_gameroot": "",
+ "exec": "Windows/iDigging/Binaries/Win64/iDigging-Win64-Shipping.exe",
+ "args": "-windowed -ResX=$WIDTH -ResY=$HEIGHT",
+ "max_players": 4,
+ "pause_between_starts": 12,
+ "splitdeck_proton": "GE-Proton11-19-x86_64",
+ "splitdeck_render_max": [
+  1920,
+  1080
+ ],
+ "splitdeck_fps_limit": 30,
+ "splitdeck_workdir": "Windows/iDigging/Binaries/Win64",
+ "steam_appid": 3447690,
+ "use_goldberg": true,
+ "splitdeck_share_steam_client": false,
+ "splitdeck_steam_allow_internet": true,
+ "splitdeck_steam_overlay": true,
+ "splitdeck_steam_api_paths": [
+  "Windows/Engine/Binaries/ThirdParty/Steamworks/Steamv157/Win64/steam_api64.dll"
+ ],
+ "splitdeck_steam_interfaces_source": "Windows/Engine/Binaries/ThirdParty/Steamworks/Steamv157/Win64/steam_api64.dll",
+ "env": "PROTON_USE_XALIA=0 SteamAppId=3447690 SteamGameId=3447690 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b",
+ "splitdeck_eos_paths": [
+  "Windows/Engine/Binaries/Win64/EOSSDK-Win64-Shipping.dll"
+ ],
+ "splitdeck_min_height": 720,
+ "splitdeck_notes": "FitGirl edition 1.0.1 (GameDeck), Steam app 3447690, Unreal Engine 5. Qualified on 28 December 2026 with the automatic setup's third choice (api+eosr): the host's server listed (1/5) and joined, both in the same garden, each sees the other with the name above the head, each controller moves its own player. The plain recipe and the lobby join at start left each player in a lobby of their own. The session stops in 5 s."
+}

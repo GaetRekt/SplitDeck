@@ -1,0 +1,33 @@
+{
+ "spec_ver": 3,
+ "name": "Niffelheim (Windows, network)",
+ "author": "SplitDeck",
+ "version": "1",
+ "info": "Online co-op through SplitDeck's local Photon server. Skip the intro with B. The first player opens Multiplayer, Host, a New Game slot, presses Start (public server), A on a clan slot, Start, then A on a character and Start. Once the first player is in the world, the second opens Multiplayer, Servers, refreshes with X, picks « Lea World » and presses Start, then Start in the same clan, A on a character and Start. Both arrive at the same mound and each controller moves its own viking (read natively, left stick in menus).",
+ "path_gameroot": "",
+ "exec": "Niffelheim/Niffelheim.exe",
+ "args": "-screen-fullscreen 0 -screen-width $WIDTH -screen-height $HEIGHT",
+ "max_players": 4,
+ "pause_between_starts": 12,
+ "splitdeck_proton": "GE-Proton11-12-x86_64",
+ "splitdeck_render_max": [
+  1920,
+  1080
+ ],
+ "splitdeck_fps_limit": 30,
+ "splitdeck_workdir": "Niffelheim",
+ "steam_appid": 351100,
+ "use_goldberg": true,
+ "splitdeck_share_steam_client": false,
+ "splitdeck_steam_allow_internet": true,
+ "splitdeck_steam_overlay": true,
+ "splitdeck_steam_unknown_stats": true,
+ "splitdeck_steam_api_paths": [
+  "Niffelheim/Niffelheim_Data/Plugins/steam_api.dll"
+ ],
+ "splitdeck_steam_interfaces_source": "Niffelheim/Niffelheim_Data/Plugins/steam_api.dll",
+ "env": "PROTON_USE_XALIA=0 SteamAppId=351100 SteamGameId=351100 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api=n;winmm=b;onlinefix=d",
+ "splitdeck_photon_server": true,
+ "splitdeck_min_height": 540,
+ "splitdeck_notes": "Online-Fix edition (GameDeck), Steam app 351100, Unity Mono 32-bit with Photon PUN. Qualified on 27 December 2026 with SplitDeck's Steam API isolated per player and the local Photon server. The server is listed only once the host is in the world. Leave with the session stop."
+}

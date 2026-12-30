@@ -1,0 +1,30 @@
+{
+  "spec_ver": 3,
+  "name": "Fast Food Simulator (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Two isolated local players share one restaurant with native sticks and adapted actions.",
+  "path_gameroot": "",
+  "exec": "ProjectBakery/Binaries/Win64/ProjectBakery-Win64-Shipping.exe",
+  "args": "-windowed -ResX=$WIDTH -ResY=$HEIGHT",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=2916430 SteamGameId=2916430 WINEDLLOVERRIDES=steam_api64=n UMU_ID=0 UMU_USE_STEAM=0",
+  "steam_appid": 2916430,
+  "use_goldberg": true,
+  "max_players": 2,
+  "pause_between_starts": 8,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_notes": "Windows 0.5.2-EA. Requires the supplied original steam_api64_o.dll beside the SteamCorePro steam_api64.dll; mounted read-only per instance. Host Multiplayer > Create > save slot > Private Lobby > Play > Play. Guest Multiplayer > Join Private Game. Host Start > Session > Copy; paste that invitation on guest and Join. Native sticks move/look; RT primary action/click, LT secondary action, X interaction3, Y object details, A jump, B crouch, LB sprint, Back chat, Start menu. Hold RB + D-pad for menu pointer; allow menu transition to finish before pointing. Preparation/code entry and tutorial skip (hold T) may need keyboard/pointer. Short shared exploration, doors and ingredient-container pickup/return verified; full cooking service, all actions and remote DeckLink guests unverified.",
+  "splitdeck_file_overrides": {
+    "ProjectBakery/Plugins/SteamCorePro/Source/ThirdParty/SteamLibrary/redistributable_bin/win64/steam_api64.dll": "ProjectBakery/Plugins/SteamCorePro/Source/ThirdParty/SteamLibrary/redistributable_bin/win64/steam_api64_o.dll"
+  },
+  "splitdeck_workdir": "ProjectBakery/Binaries/Win64",
+  "splitdeck_input_map": "fastfood",
+  "splitdeck_share_clipboard": true
+}

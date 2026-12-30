@@ -1,0 +1,30 @@
+{
+  "spec_ver": 3,
+  "name": "Mall Rivals (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "path_gameroot": "",
+  "steam_appid": 4090330,
+  "exec": "Mall Rivals/MallRivals.exe",
+  "args": "-screen-fullscreen 0 -screen-width $WIDTH -screen-height $HEIGHT",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=4090330 SteamGameId=4090330 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b;onlinefix64=d",
+  "use_goldberg": true,
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "Mall Rivals",
+  "splitdeck_steam_api_paths": [
+    "Mall Rivals/MallRivals_Data/Plugins/x86_64/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "Mall Rivals/MallRivals_Data/Plugins/x86_64/steam_api64.dll",
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_steam_join_lobby": true,
+  "info": "Two shopkeepers in the same mall, each with their own screen: the guest's game starts in the host's Steam lobby.",
+  "splitdeck_notes": "Online-Fix edition 0.4.2.005 (Unity, Steam lobbies; GameDeck rc860). Recipe from the automatic setup on its first attempt (api+lobby). Host: Play, New Game, Host Session, type a session name (the placeholder is refused), Create Session. The guest's game waits for that lobby and starts in it with +connect_lobby: Players (2/8). Each player clicks their NOT READY badge, then the host Start Game. Both stand in the same mall."
+}

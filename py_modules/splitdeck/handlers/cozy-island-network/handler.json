@@ -1,0 +1,30 @@
+{
+  "spec_ver": 3,
+  "name": "Cozy Island (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Open a Steam Net island for two players. The second player joins the host’s island automatically.",
+  "path_gameroot": "",
+  "exec": "Cozy Island/CozyIsland.exe",
+  "args": "-screen-fullscreen 0 -screen-width $WIDTH -screen-height $HEIGHT",
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    960,
+    600
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "Cozy Island",
+  "steam_appid": 2918500,
+  "use_goldberg": true,
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_steam_api_paths": [
+    "Cozy Island/CozyIsland_Data/Plugins/x86_64/steam_api64.dll"
+  ],
+  "splitdeck_steam_join_lobby": true,
+  "env": "PROTON_USE_XALIA=0 SteamAppId=2918500 SteamGameId=2918500 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b;onlinefix64=d",
+  "splitdeck_notes": "GameDeck 16102025. Host: Start Game > Steam Net > New Island, name the island and choose Create Island, or choose Load Island and open an existing island. The guest joins automatically from SplitDeck. Both players move around the same island with their own controllers. If the guest reaches the title, use Join Game, enter the Room (Public) ID shown in the host’s pause menu and select Join Public Island."
+}

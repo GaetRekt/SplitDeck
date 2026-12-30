@@ -1,0 +1,34 @@
+{
+ "spec_ver": 3,
+ "name": "Your Only Move is Hustle",
+ "author": "SplitDeck",
+ "version": "1",
+ "info": "Édition Online-Fix 1.3.0 : Direct Connect en local, manette convertie en pointeur",
+ "path_gameroot": "",
+ "exec": "Your Only Move is HUSTLE/YourOnlyMoveIsHUSTLE.exe",
+ "args": "--windowed --resolution $WIDTHx$HEIGHT",
+ "max_players": 4,
+ "pause_between_starts": 12,
+ "splitdeck_proton": "GE-Proton11-12-x86_64",
+ "splitdeck_render_max": [
+  1920,
+  1080
+ ],
+ "splitdeck_fps_limit": 30,
+ "splitdeck_workdir": "Your Only Move is HUSTLE",
+ "steam_appid": 2212330,
+ "use_goldberg": true,
+ "splitdeck_share_steam_client": false,
+ "splitdeck_steam_allow_internet": true,
+ "splitdeck_steam_overlay": true,
+ "splitdeck_steam_unknown_stats": true,
+ "splitdeck_steam_api_paths": [
+  "Your Only Move is HUSTLE/steam_api64.dll"
+ ],
+ "splitdeck_steam_interfaces_source": "Your Only Move is HUSTLE/steam_api64.of",
+ "env": "PROTON_USE_XALIA=0 SteamAppId=2212330 SteamGameId=2212330 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b;onlinefix64=d",
+ "splitdeck_min_height": 540,
+ "splitdeck_input_map": "generic",
+ "splitdeck_input_map_only": true,
+ "splitdeck_notes": "29/12/2026, Online-Fix 1.3.0 (Godot). Menu Direct Connect : chacun saisit son nom, Lea Host, Tom Join sur 127.0.0.1:52450 (réglage du jeu), Lea Start ; les deux listes affichent Lea et Tom. Choix du personnage, même combat : « You » au-dessus de son personnage, l'autre visible, tour résolu à l'identique chez les deux (horloge 3600 → 3597). Manette générique : stick droit = pointeur, A = clic (choisir un coup), X = Espace (Lock In) ; Tom a choisi Warp Stance et validé à la manette, Lea a validé à la sienne. Sortie : arrêt de session, code 0."
+}

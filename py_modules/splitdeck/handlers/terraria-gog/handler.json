@@ -1,0 +1,18 @@
+{
+  "spec_ver": 3,
+  "name": "Terraria (GOG Windows)",
+  "author": "SplitDeck",
+  "version": "2",
+  "info": "GOG 1.4.5.8 tested with two IP clients under Proton. Other editions need separate validation.",
+  "path_gameroot": "",
+  "steam_appid": 105600,
+  "runtime": "",
+  "exec": "Terraria.exe",
+  "args": "",
+  "env": "PROTON_USE_XALIA=0",
+  "use_goldberg": false,
+  "max_players": 2,
+  "splitdeck_min_height": 720,
+  "pause_between_starts": 8,
+  "splitdeck_notes": "Tested with GOG Windows 1.4.5.8. Host: Multiplayer > Host & Play, choose character and world, submit password with RT. Guest: Multiplayer > Join, choose character, enter 127.0.0.1 and port 7777. Names and address used keyboard input in testing. Y opens inventory; Start there opens Settings > Save & Exit. Characters are separate; the host owns the world. No shared Steam client needed. Four players and Internet guests are not validated. Tree chopping, mining and the modified world reloaded with both players were tested. Menus do not pause LAN play. One host froze at the title after Save & Exit with a runtime thread error; stopping and restarting SplitDeck recovered the saved world without resetting its profile."
+}

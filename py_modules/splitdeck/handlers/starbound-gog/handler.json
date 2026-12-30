@@ -1,0 +1,25 @@
+{
+  "spec_ver": 3,
+  "name": "Starbound (GOG Windows)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "GOG Windows 1.4.4: two characters joined the same host ship over IP with isolated storage and controller inputs.",
+  "path_gameroot": "",
+  "steam_appid": 211820,
+  "exec": "win64/starbound.exe",
+  "args": "",
+  "env": "PROTON_USE_XALIA=0",
+  "use_goldberg": false,
+  "max_players": 2,
+  "pause_between_starts": 8,
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_workdir": "win64",
+  "splitdeck_profile_dirs": [
+    "storage"
+  ],
+  "splitdeck_input_map": "starbound",
+  "splitdeck_notes": "Host: Start Game, create/select character, Options > Connect via IP > Accept. Guest: Join Game, select a distinct character, 127.0.0.1 port 21025 (TCP). Invite the exact guest character name using the party icon; accept on the other view. New characters must reboot S.A.I.L. and accept Getting Started before Beam to Ship is enabled. Left stick moves, right stick aims/pointer; RT click/attack, LT alternate, A jump, X interact, Y inventory, Start menu, D-pad hotbar 1\u20134. Names/address require text entry. Shared ship, jumps, interactions and separate Save & Quit tested. Remote DeckLink TCP route and planetary combat unverified."
+}

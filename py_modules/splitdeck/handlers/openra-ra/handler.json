@@ -1,0 +1,23 @@
+{
+  "spec_ver": 3,
+  "name": "OpenRA Red Alert (Linux AppImage)",
+  "author": "SplitDeck",
+  "version": "2",
+  "info": "Official OpenRA Red Alert release20250330 AppImage extracted with --appimage-extract. Bind squashfs-root/AppRun; use the native Quick Install for required original freeware content.",
+  "path_gameroot": "",
+  "exec": "AppRun",
+  "args": "Graphics.Mode=Windowed Graphics.WindowedSize=$WIDTH,$HEIGHT Player.Name=$PROFILE",
+  "env": "",
+  "use_goldberg": false,
+  "max_players": 2,
+  "pause_between_starts": 4,
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_input_map": "openra",
+  "splitdeck_profile_defaults": {
+    ".config/openra/settings.yaml": "Player:\n\tName: $PROFILE\nServer:\n\tAdvertiseOnline: False\nDebug:\n\tSendSystemInformation: False\n"
+  },
+  "splitdeck_notes": "Red Alert release20250330, one client per player. First start: Quick Install official game data and complete initial settings and choose distinct names (the wizard may reset the initial name). Host Multiplayer > Create, leave Advertise Online off, TCP1234; guest Direct IP >127.0.0.1:1234. Start game after both join. Sticks move cursor, A selects, B orders; X deploys selected MCV (native F key); Y stops it. H/Home on keyboard refocus base/selection. Revision 2 public replay: fresh profiles, private server settings preserved, two MCVs moved independently on Dustbowl Battle and both construction yards deployed with X. If Quick Install stalls, Cancel and retry can select another official mirror; the installer checks its pinned hash. Quit via Escape > Abort Mission > Leave, then Back and Quit at title. Long match, save reload and external DeckLink joins unverified."
+}

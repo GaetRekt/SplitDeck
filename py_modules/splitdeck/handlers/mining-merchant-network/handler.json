@@ -1,0 +1,36 @@
+{
+  "spec_ver": 3,
+  "name": "Mining Merchant (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "The guest joins the private lobby automatically after Invite Friends.",
+  "path_gameroot": "",
+  "exec": "Mining.Merchant.Build.26167185/Mining Merchant.exe",
+  "args": "",
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    960,
+    600
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "Mining.Merchant.Build.26167185",
+  "splitdeck_game_overlay": true,
+  "steam_appid": 3744080,
+  "use_goldberg": true,
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_steam_api_paths": [
+    "Mining.Merchant.Build.26167185/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "Mining.Merchant.Build.26167185/steam_api64.dll.bak",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=3744080 SteamGameId=3744080 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b",
+  "splitdeck_steam_auto_send_invite": true,
+  "splitdeck_steam_auto_accept_invite": true,
+  "splitdeck_proton_defaults": {
+    "AppData/Local/Mining_Merchant/settings.ini": "[settings]\r\nfullscreen=\"0.000000\"\r\nborderless_fullscreen=\"0.000000\"\r\n"
+  },
+  "splitdeck_notes": "GameDeck build 26167185. Host Multiplayer > New Game > Create Lobby > Invite Friends, then Start Lobby."
+}

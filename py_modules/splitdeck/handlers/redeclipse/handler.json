@@ -1,0 +1,25 @@
+{
+  "spec_ver": 3,
+  "name": "Red Eclipse 1.6 (Linux packages)",
+  "version": "1",
+  "path_gameroot": "/usr/games",
+  "exec": "redeclipse",
+  "args": "-df0 -dw$WIDTH -dh$HEIGHT -x\"name $PROFILE; setinfo $PROFILE 0 0 [] [4 5] [0 0]; showloadoutmenu 0; maxfps 60; bind RETURN [jump]; bind Q [reload]; sleep 2000 [connect $SERVER_HOST $SERVER_PORT]\"",
+  "env": "",
+  "use_goldberg": false,
+  "max_players": 2,
+  "pause_between_starts": 4,
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_input_map": "openarena",
+  "splitdeck_join": {
+    "protocol": "udp",
+    "port": 28801
+  },
+  "splitdeck_server": "/usr/games/redeclipse-server -ss1 -si0.0.0.0 -sp28801 -smlocalhost -slbath",
+  "author": "SplitDeck",
+  "info": "Requires Red Eclipse 1.6 client/server packages; two separate Linux clients on a private local server.",
+  "splitdeck_notes": "Ubuntu 1.6 tested, bath CTF with default bots. First run: read/accept the game's network guidelines, then join active play with X or LT. Starter loadout configured. Move/aim with sticks, A jump, RT fire, RB reload; Start menu, right stick/RT selects Quit. Separate movement, firing and clean exits verified. The private server does not register with the public master. Other versions, a completed match and external DeckLink joins unverified."
+}

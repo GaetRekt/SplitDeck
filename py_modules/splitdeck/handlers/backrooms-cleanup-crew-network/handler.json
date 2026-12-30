@@ -1,0 +1,34 @@
+{
+  "spec_ver": 3,
+  "name": "Backrooms Cleanup Crew (network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Steam lobby game: the first player creates a public lobby, the second joins it from the public lobby list.",
+  "path_gameroot": "",
+  "exec": "Backrooms Cleanup Crew/BackroomsCleanupCrew/Binaries/Win64/BackroomsCleanupCrew-Win64-Shipping.exe",
+  "args": "-windowed -ResX=$WIDTH -ResY=$HEIGHT",
+  "max_players": 4,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_max": [
+    1920,
+    1080
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "Backrooms Cleanup Crew/BackroomsCleanupCrew/Binaries/Win64",
+  "steam_appid": 3140990,
+  "use_goldberg": true,
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_steam_api_paths": [
+    "Backrooms Cleanup Crew/Engine/Binaries/ThirdParty/Steamworks/Steamv157/Win64/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "Backrooms Cleanup Crew/Engine/Binaries/ThirdParty/Steamworks/Steamv157/Win64/steam_api64.dll",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=3140990 SteamGameId=3140990 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b;onlinefix64=d",
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_notes": "Online-Fix edition 20042025 (GameDeck, root launcher BackroomsCleanupCrew.exe), Steam app 3140990, Unreal Engine 5. Qualified on 21 December 2026 with SplitDeck's Steam API isolated per player. Each game renders at 1280x800 (below that it refuses with « The current resolution is too low »). Two copies need about 12 GiB of memory: on a 16 GiB console keep a swap file. Lea presses Escape, Multiplayer, Create Lobby (Public), Create; Tom presses Escape, Multiplayer, Join Public Lobby, Refresh, then « Lea's Crew 1/4 ». Both are in the same safe room (2/4 Players: Lea, Tom on both screens), each sees the other and each controller moves its own player (read natively). Leave with Escape, Quit (host first; the guest falls back to a single-player lobby, then Escape, Quit)."
+}

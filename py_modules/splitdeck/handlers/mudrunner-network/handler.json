@@ -1,0 +1,30 @@
+{
+  "spec_ver": 3,
+  "name": "MudRunner (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Two drivers on the same map, each with their own screen and controller.",
+  "path_gameroot": "",
+  "steam_appid": 675010,
+  "exec": "MudRunner/MudRunner.exe",
+  "args": "",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=675010 SteamGameId=675010 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b;onlinefix64=d",
+  "use_goldberg": true,
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "MudRunner",
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_api_paths": [
+    "MudRunner/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "MudRunner/steam_api64.of",
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_notes": "Online-Fix edition 07042021 (American Wilds, ver 25.02.21; GameDeck rc844). Qualified by the automatic setup (9 December 2026): isolated Steam API (interfaces from steam_api64.of), game started in its own folder (it reads Config.xml there). Native controllers. Skip the tutorial (Start > Main Menu). Host: MULTIPLAYER > Create public lobby, then Start Game once the guest is ready. Guest: MULTIPLAYER, refresh (X), select the host's lobby (1/4 players) and join, then tick Vote to start. Both trucks arrive on the same map, each player listed and visible on both screens."
+}

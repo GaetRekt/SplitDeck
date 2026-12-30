@@ -1,0 +1,47 @@
+{
+  "spec_ver": 3,
+  "name": "Ricochet (Linux, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Two players in the same arena: the first player's game hosts rc_arena, the second joins it on its own.",
+  "path_gameroot": "",
+  "steam_appid": 60,
+  "exec": "game/steam-runtime/run.sh",
+  "args": "./ric.sh -windowed -w $WIDTH -h $HEIGHT +name $PROFILE +connect $SERVER",
+  "splitdeck_host_args": "./ric.sh -windowed -w $WIDTH -h $HEIGHT +name $PROFILE +ip 0.0.0.0 +sv_lan 1 +maxplayers 4 +map rc_arena",
+  "env": "LC_ALL=C SteamAppId=60 SteamGameId=60",
+  "use_goldberg": false,
+  "max_players": 2,
+  "pause_between_starts": 25,
+  "splitdeck_join": {
+    "protocol": "udp",
+    "port": 27015
+  },
+  "splitdeck_join_lan": true,
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_fps_limit": 60,
+  "splitdeck_input_map": "unvanquished",
+  "splitdeck_workdir": "game",
+  "splitdeck_game_overlay": true,
+  "splitdeck_console": {
+    "key": "grave",
+    "window": "",
+    "close": true,
+    "host": {
+      "delay": 15,
+      "commands": [
+        "name $PROFILE"
+      ]
+    },
+    "guest": {
+      "delay": 15,
+      "commands": [
+        "name $PROFILE"
+      ]
+    }
+  },
+  "splitdeck_notes": "Half-Life Power Pack (Linux, Torrminatorr/LinuxRuleZ package, GameDeck rc884): native Linux GoldSrc games started through the package's steam-runtime/run.sh, with the package's own Steam emulator. The package has no Steam App ID in GameDeck: choose the game folder once (SplitDeck installation). The first player's game hosts rc_arena (+ip 0.0.0.0 +sv_lan 1 +maxplayers 4), the second connects to it on its own (+connect $SERVER, UDP 27015), then SplitDeck types name <player> in each console (the package names everybody Rutracker). Each player's controller is translated to keyboard and mouse in their own window (sticks move and aim, RT fires). Each player has their own copy of the game folder. Console: ` key, quit to leave. Qualified on 20 December 2026: both are in arena 1 (2 players) and each sees the other on the opposite disc."
+}

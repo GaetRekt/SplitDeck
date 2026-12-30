@@ -1,0 +1,32 @@
+{
+  "spec_ver": 3,
+  "name": "Brick by Brick: Tidy Up the Small Town! (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "The guest automatically accepts the host invitation. Both controllers move independently in the same town.",
+  "path_gameroot": "",
+  "exec": "Brick.by.Brick.Tidy.Up.the.Small.Town.Build.26138704/BrickByBrick.exe",
+  "args": "-screen-fullscreen 0 -screen-width $WIDTH -screen-height $HEIGHT",
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "Brick.by.Brick.Tidy.Up.the.Small.Town.Build.26138704",
+  "steam_appid": 5228920,
+  "use_goldberg": true,
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_steam_api_paths": [
+    "Brick.by.Brick.Tidy.Up.the.Small.Town.Build.26138704/BrickByBrick_Data/Plugins/x86_64/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "Brick.by.Brick.Tidy.Up.the.Small.Town.Build.26138704/BrickByBrick_Data/Plugins/x86_64/steam_api64.dll.bak",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=5228920 SteamGameId=5228920 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b",
+  "splitdeck_steam_auto_send_invite": true,
+  "splitdeck_steam_auto_accept_invite": true,
+  "splitdeck_notes": "GameDeck build 26138704 (title screen 1.4.0). Host selects Play With Friends, then Invite Friends to send the invitation. Select a save and start the game."
+}

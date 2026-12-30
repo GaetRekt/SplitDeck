@@ -1,0 +1,32 @@
+{
+  "spec_ver": 3,
+  "name": "Echo Point Nova (Windows, Steam)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "The guest joins from the in-game friends server list. Both controllers move independently at the Crash Site.",
+  "path_gameroot": "",
+  "exec": "Echo Point Nova/Greylock/Binaries/Win64/Greylock-Win64-Shipping.exe",
+  "args": "-windowed -ResX=$WIDTH -ResY=$HEIGHT",
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    960,
+    600
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "Echo Point Nova/Greylock/Binaries/Win64",
+  "steam_appid": 1836730,
+  "use_goldberg": true,
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_steam_api_paths": [
+    "Echo Point Nova/Engine/Binaries/ThirdParty/Steamworks/Steamv151/Win64/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "Echo Point Nova/Engine/Binaries/ThirdParty/Steamworks/Steamv151/Win64/steam_api64.dll",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=1836730 SteamGameId=1836730 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b;onlinefix64=d",
+  "splitdeck_steam_auto_send_invite": true,
+  "splitdeck_steam_auto_accept_invite": true,
+  "splitdeck_notes": "GameDeck 1.1. Play, select a profile, then Host Co-op on the host. The guest selects the host from Join Co-op."
+}

@@ -1,0 +1,23 @@
+{
+  "spec_ver": 3,
+  "name": "OpenHV (Linux AppImage)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Official OpenHV20250725 standalone game; bind extracted squashfs-root/AppRun.",
+  "path_gameroot": "",
+  "exec": "AppRun",
+  "args": "Graphics.Mode=Windowed Graphics.WindowedSize=$WIDTH,$HEIGHT Player.Name=$PROFILE",
+  "env": "",
+  "use_goldberg": false,
+  "max_players": 2,
+  "pause_between_starts": 4,
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_input_map": "openra",
+  "splitdeck_profile_defaults": {
+    ".config/openra/settings.yaml": "Player:\n\tName: $PROFILE\nServer:\n\tAdvertiseOnline: False\nDebug:\n\tSendSystemInformation: False\n"
+  },
+  "splitdeck_notes": "OpenHV20250725, two native clients. Complete first-start setup and choose distinct names. Multiplayer > Create with Advertise Online off, TCP1234; guest Direct IP localhost:1234. Turncoat Trail trial: each player built a Power Plant and Module, trained a Rifleman and issued independent movement orders. Sticks move pointer, A selects/builds, B orders, Y stops; L3 selects units, R3 centers base. Start > Abort Mission > Leave, then Back and Quit. Save reload, full battle and external DeckLink joins unverified. No original-game assets are required."
+}

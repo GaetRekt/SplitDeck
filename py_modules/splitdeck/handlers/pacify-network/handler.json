@@ -1,0 +1,26 @@
+{
+  "spec_ver": 3,
+  "name": "Pacify (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Co-op Dolls mission with two independent characters, movement, cameras and flashlights. Short courtyard exploration tested; no completed mission.",
+  "path_gameroot": "",
+  "exec": "Pacify/Binaries/Win64/Pacify-Win64-Shipping.exe",
+  "args": "",
+  "env": "PROTON_USE_XALIA=0 WINEDLLOVERRIDES=steam_api64=n UMU_ID=0 UMU_USE_STEAM=0",
+  "steam_appid": 967050,
+  "use_goldberg": true,
+  "max_players": 2,
+  "pause_between_starts": 8,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "Pacify/Binaries/Win64",
+  "splitdeck_file_overrides": {
+    "Engine/Binaries/ThirdParty/Steamworks/Steamv146/Win64/steam_api64.dll": "Engine/Binaries/ThirdParty/Steamworks/Steamv146/Win64/steam_api64.of"
+  },
+  "splitdeck_notes": "Requires the tested 08042024 edition including its original steam_api64.of backup and the separately installed local Steam client emulator. The original API is mounted read-only only inside the session; no installed file is replaced. Host Game > Co-op > Accept, then Join Game on the other player and Start Session on the host. Setup uses the pointer. Native pads: left stick moves, right stick looks, X toggles flashlight, A jumps, RT interacts, LT sprints, Start pauses. Guest Quit returns to the title; host Quit returns to the lobby, then Leave Lobby and Quit. Only short Dolls courtyard exploration qualified; no full mission or external DeckLink guest tested."
+}

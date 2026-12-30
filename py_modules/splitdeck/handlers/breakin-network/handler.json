@@ -1,0 +1,26 @@
+{
+  "spec_ver": 3,
+  "name": "The Break-In (Windows nonVR, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "path_gameroot": "",
+  "steam_appid": 1397390,
+  "exec": "The Break In.exe",
+  "args": "-screen-fullscreen 0 -screen-width $WIDTH -screen-height $HEIGHT",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=480 SteamGameId=480 UMU_ID=0 UMU_USE_STEAM=1 WINEDLLOVERRIDES=onlinefix64=n;steam_api64=n;steamoverlay64=n;winmm=n,b PATH=\"$HOSTHOME/Games/GameDeck/Runtime/web:/usr/local/bin:/usr/bin:/bin\"",
+  "use_goldberg": false,
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    960,
+    600
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": ".",
+  "splitdeck_share_steam_client": true,
+  "splitdeck_notes": "Tested Online-Fix 07122023 nonVR with GE-Proton11-12. Keep source DLLs and GameDeck runtime; online service required. Select nonVR/The Break In.exe. Approach Find a Team, X (E), then Connect. Host: Create Lobby, name, Private; guest: Join Private, exact name. Both approach mission board, X, Ready. Lobby text and board clicks need pointer assistance. Sticks move/look, X interacts, Start opens Options; Exit To Desktop on both. Short shared mission verified; VR, extraction/progression, external DeckLink/LAN and Internet peers untested.",
+  "splitdeck_input_map": "muck",
+  "splitdeck_input_map_only": true,
+  "info": "Two nonVR clients share the original online lobby and mission with translated controllers."
+}

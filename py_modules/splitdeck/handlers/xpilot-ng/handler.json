@@ -1,0 +1,24 @@
+{
+  "spec_ver": 3,
+  "name": "XPilot NG (Linux X11, 4.7.3)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Official XPilot NG 4.7.3 X11 client and matching server/data required. One ship per isolated client; private UDP15345 server.",
+  "exec": "xpilot-ng-x11",
+  "path_gameroot": "",
+  "args": "-join -name $PROFILE -geometry 1280x800 -port $SERVER_PORT -keyTurnLeft a -keyTurnRight d -keyThrust w -keyFireShot space -keyShield Control_L -keyYes Tab $SERVER_HOST",
+  "max_players": 2,
+  "use_goldberg": false,
+  "pause_between_starts": 2,
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_input_map": "muck",
+  "splitdeck_server": "\"$GAMEDIR/xpilot-ng-server\" +reportToMetaServer -noQuit -maxRobots 0 -minRobots 0 -port 15345",
+  "splitdeck_join": {
+    "protocol": "udp",
+    "port": 15345
+  },
+  "splitdeck_notes": "Automatically joins the private server. Left stick horizontal turns, up thrusts; A fires, B shields. Start then Y confirms native quit. The two clients need the same game version and installed data. Bundled handler replay: fresh profiles, two pilots connected automatically, independent propulsion/rotation and shots. Native Start then Y exits both clients. The initial private replay also showed a replicated kill. remote DeckLink guest and the extra UDP game ports remain unverified."
+}

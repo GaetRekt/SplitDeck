@@ -1,0 +1,32 @@
+{
+ "spec_ver": 3,
+ "name": "Collapsed (Windows, network)",
+ "author": "SplitDeck",
+ "version": "1",
+ "info": "Online co-op through the game's own Steam friends list, under UMU-Proton 10 (under GE-Proton 11 the second player froze or crashed when both reached the base). Each player presses Start game, picks a save slot and a Warden, and lands on the base. Both walk right to the ring statue (the last one before the wall): the second player sees « Lea — Ready to connect » and presses A (Connect); the first player stands in their own ring until « Connected » appears. Both are then on the same base and each controller moves its own Warden (read natively).",
+ "path_gameroot": "",
+ "exec": "Collapsed/Collapsed.exe",
+ "args": "-screen-fullscreen 0 -screen-width $WIDTH -screen-height $HEIGHT",
+ "max_players": 4,
+ "pause_between_starts": 12,
+ "splitdeck_proton": "UMU-Proton-10.0-4",
+ "splitdeck_render_max": [
+  1920,
+  1080
+ ],
+ "splitdeck_fps_limit": 30,
+ "splitdeck_workdir": "Collapsed",
+ "steam_appid": 1074610,
+ "use_goldberg": true,
+ "splitdeck_share_steam_client": false,
+ "splitdeck_steam_allow_internet": true,
+ "splitdeck_steam_overlay": true,
+ "splitdeck_steam_unknown_stats": true,
+ "splitdeck_steam_api_paths": [
+  "Collapsed/Collapsed_Data/Plugins/steam_api.dll"
+ ],
+ "splitdeck_steam_interfaces_source": "Collapsed/Collapsed_Data/Plugins/steam_api.dll",
+ "env": "PROTON_USE_XALIA=0 SteamAppId=1074610 SteamGameId=1074610 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api=n;winmm=b;onlinefix=d",
+ "splitdeck_min_height": 540,
+ "splitdeck_notes": "Online-Fix edition (GameDeck), Steam app 1074610, Unity Mono 32-bit, Steamworks.NET with Steam P2P. Qualified on 27 December 2026 with SplitDeck's Steam API isolated per player under UMU-Proton 10. Leave with the session stop."
+}

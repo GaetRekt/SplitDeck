@@ -1,0 +1,22 @@
+{
+  "spec_ver": 3,
+  "name": "Barony (GOG Windows)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Native local split-screen, tested with GOG 5.0.2 under Proton. One shared campaign.",
+  "path_gameroot": "",
+  "steam_appid": 371970,
+  "runtime": "",
+  "exec": "barony.exe",
+  "args": "-windowed -size=$WIDTHx$HEIGHT",
+  "env": "PROTON_USE_XALIA=0",
+  "use_goldberg": false,
+  "splitdeck_native_split": true,
+  "splitdeck_profile_dirs": [
+    "savegames",
+    "config",
+    "scores"
+  ],
+  "max_players": 2,
+  "splitdeck_notes": "Play Game > New > Local Adventure. Press A on each controller, choose a character, then Ready on both. Start > Quit to Main Menu saves progress before the current dungeon level. Continue reloads the campaign; join with each controller. Saves, settings and scores belong to the first profile, copied once from the installation. Four players, LAN and Internet guests are not validated."
+}

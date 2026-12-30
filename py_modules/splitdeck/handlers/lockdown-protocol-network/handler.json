@@ -1,0 +1,26 @@
+{
+  "spec_ver": 3,
+  "name": "LOCKDOWN Protocol (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Two isolated local players in one Beginner session, with native sticks and adapted action buttons.",
+  "path_gameroot": "",
+  "exec": "LockdownProtocol/Binaries/Win64/LockdownProtocol-Win64-Shipping.exe",
+  "args": "-windowed -ResX=$WIDTH -ResY=$HEIGHT -ExecCmds=\"sg.TextureQuality 0,sg.GlobalIlluminationQuality 0,sg.ReflectionQuality 0,sg.ViewDistanceQuality 1,sg.ShadingQuality 1,r.Streaming.PoolSize 600\"",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=480 SteamGameId=480 WINEDLLOVERRIDES=onlinefix64=n;steam_api64=n;winmm=n,b UMU_ID=0 UMU_USE_STEAM=0",
+  "steam_appid": 2780980,
+  "use_goldberg": true,
+  "max_players": 2,
+  "pause_between_starts": 8,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_notes": "Windows 1.3.0. Host Start > Lobby, choose Friends, Create Lobby; guest opens Lobby and joins the host. Host Rules > Beginner > Start the Session. Native sticks move/look; Y opens the tablet, X inventory, Start menu; RT clicks or uses primary action, LT secondary action. Hold RB + D-pad for menu pointer. A jump, B crouch, LB sprint, Back free look. Tested at 1280x800 with render scale 70%, depth of field Low, fog Low, shadows Off and VSync Off set in each game's Graphics menu. Low texture/GI/reflection launch settings included; performance depends on hardware. Two Employees verified, not balanced social deduction, full tasks, voice or remote DeckLink guests.",
+  "splitdeck_workdir": "LockdownProtocol/Binaries/Win64",
+  "splitdeck_input_map": "lockdown"
+}

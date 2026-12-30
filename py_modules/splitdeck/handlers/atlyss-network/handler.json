@@ -1,0 +1,33 @@
+{
+  "spec_ver": 3,
+  "name": "ATLYSS (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "path_gameroot": "",
+  "steam_appid": 2768430,
+  "exec": "ATLYSS.exe",
+  "args": "-screen-fullscreen 0 -screen-width $WIDTH -screen-height $HEIGHT",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=2768430 SteamGameId=2768430 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b",
+  "use_goldberg": true,
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_steam_api_paths": [
+    "ATLYSS_Data/Plugins/x86_64/steam_api64.dll"
+  ],
+  "splitdeck_input_map": "atlyss",
+  "splitdeck_notes": "Tested GameDeck SteamRIP Build16507886, actual Beta1.0.0b, GE11 and separate Steam identities. ATLYSS_Data/profileCollections isolated per player, original installation preserved. Settings > Input > Analog Stick Axis Type: WASD (8 Directional). Host: Multiplayer > Host, Public, PvE, two slots > Host Lobby. Character creation: name and allocate all SIX points in Traits (shield icon), then Create Character and Select Character. Guest: Multiplayer > Join, own character, Select Character, Refresh > Join own host. Short shared Sanctum gameplay with independent left-stick movement, right-stick camera, A jump, B dash, Start pause. RT attack, LT right mouse, X interact, Y weapon swap, LB strafe, RB charged attack, Back tabs, L3 sit, R3 camera reset, D-pad slots are mapped; combat, quests and these additional actions not qualified. Menus assisted by pointer/keyboard. Guest: Start > Disconnect, title Quit. Host: Ctrl+F12 native disconnect shortcut then title Quit; pause-menu click did not work in this replay. Characters loaded from previous pass and saved separately. Full progression, other editions, external DeckLink joins unverified; no automatic join endpoint.",
+  "info": "Two characters in a shared Sanctum, separate movement/view/jump/dash. Assisted menus and host disconnect shortcut; see the guide.",
+  "splitdeck_workdir": ".",
+  "splitdeck_share_steam_client": false,
+  "splitdeck_profile_dirs": [
+    "ATLYSS_Data/profileCollections"
+  ]
+}

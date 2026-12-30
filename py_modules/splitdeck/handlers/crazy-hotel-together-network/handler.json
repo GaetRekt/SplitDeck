@@ -1,0 +1,35 @@
+{
+  "spec_ver": 3,
+  "name": "Crazy Hotel Together (network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Online co-op: the first player creates a session; the second joins her lobby on his own.",
+  "path_gameroot": "",
+  "exec": "Crazy Hotel Together/HotHell/Binaries/Win64/HotHell-Win64-Shipping.exe",
+  "args": "-windowed -ResX=$WIDTH -ResY=$HEIGHT -ExecCmds=\"sg.ResolutionQuality 50,sg.ViewDistanceQuality 0,sg.AntiAliasingQuality 0,sg.ShadowQuality 0,sg.PostProcessQuality 0,sg.TextureQuality 0,sg.EffectsQuality 0,sg.FoliageQuality 0\"",
+  "max_players": 4,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_max": [
+    1920,
+    1080
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "Crazy Hotel Together/HotHell/Binaries/Win64",
+  "steam_appid": 4244880,
+  "use_goldberg": true,
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_steam_api_paths": [
+    "Crazy Hotel Together/Engine/Binaries/ThirdParty/Steamworks/Steamv157/Win64/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "Crazy Hotel Together/Engine/Binaries/ThirdParty/Steamworks/Steamv157/Win64/steam_api64.dll",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=4244880 SteamGameId=4244880 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b;onlinefix64=d DXVK_CONFIG=dxgi.maxDeviceMemory=1024;dxgi.maxSharedMemory=1024;dxvk.maxMemoryBudget=3396",
+  "splitdeck_steam_join_lobby": true,
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_notes": "Online-Fix edition 1.1.19 (GameDeck, Unreal), Steam app 4244880. Qualified on 22 December 2026 with SplitDeck's Steam API isolated per player. At the default quality the two instances filled the 8 GB of video memory and both pictures froze on the welcome window; the lowest Unreal settings (sg.* at 0, resolution 50 %) and a DXVK memory budget fixed it. The game has no join menu: friends join through Steam's lobby, so the guest waits for the host's lobby and starts on it. Lea closes the welcome window, Create Session: Tom appears in her lobby. Both press Ready, Lea names the hotel and presses Start: both are in the same hotel, each screen shows the other, and each controller moves its own player. The menus are played with the pointer; the first click on a button is sometimes lost. Leave with Start, Quit, Confirm, then Quit on the main menu (guest first)."
+}

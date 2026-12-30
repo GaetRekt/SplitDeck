@@ -1,0 +1,29 @@
+{
+  "spec_ver": 3,
+  "name": "No Asteroids (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Two players explore the same ship with independent controllers. Join through the in-game list of open sessions.",
+  "path_gameroot": "",
+  "exec": "No Asteroids [by etiska]/No Asteroids.exe",
+  "args": "",
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "No Asteroids [by etiska]",
+  "steam_appid": 5527800,
+  "use_goldberg": true,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_steam_api_paths": [
+    "No Asteroids [by etiska]/resources/app.asar.unpacked/node_modules/steamworks.js/dist/win64/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "No Asteroids [by etiska]/resources/app.asar.unpacked/node_modules/steamworks.js/dist/win64/steam_api64.dll",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=5527800 SteamGameId=5527800 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b",
+  "splitdeck_notes": "GameDeck edition 1.0.11. The host chooses Co-op, Host a Session and New Game. The guest selects the host in Open Sessions before the host starts a run."
+}

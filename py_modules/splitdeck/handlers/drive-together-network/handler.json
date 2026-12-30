@@ -1,0 +1,29 @@
+{
+  "spec_ver": 3,
+  "name": "Drive Together (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Two players move independently in a shared garage. The guest joins through the in-game browser.",
+  "path_gameroot": "",
+  "exec": "Drive Together/DriveTogether/Binaries/Win64/DriveTogether-Win64-Shipping.exe",
+  "args": "-windowed -ResX=$WIDTH -ResY=$HEIGHT",
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "Drive Together/DriveTogether/Binaries/Win64",
+  "steam_appid": 4117320,
+  "use_goldberg": true,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_steam_api_paths": [
+    "Drive Together/Engine/Binaries/ThirdParty/Steamworks/Steamv157/Win64/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "Drive Together/Engine/Binaries/ThirdParty/Steamworks/Steamv157/Win64/steam_api64.dll",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=4117320 SteamGameId=4117320 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b;onlinefix64=d",
+  "splitdeck_notes": "GameDeck Online-Fix 18032026. Host creates a game, selects Parkour, Tokyo and two players, then a car and character. Guest joins the host via Join Game."
+}

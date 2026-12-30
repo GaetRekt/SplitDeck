@@ -1,0 +1,53 @@
+{
+  "spec_ver": 3,
+  "name": "Heretic II (Linux, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Two players in the same co-op game: the first player's game hosts a co-op game (ssdocks), the second joins it on its own.",
+  "path_gameroot": "",
+  "steam_appid": null,
+  "exec": "game/start.sh",
+  "args": "+set vid_fullscreen 0 +set name $PROFILE +connect $SERVER",
+  "splitdeck_host_args": "+set vid_fullscreen 0 +set name $PROFILE +set coop 1 +set maxclients 4 +map ssdocks",
+  "env": "LC_ALL=C SDL_NOEVDEV=1 SDL_NO_RAWKBD=1 SDL_VIDEO_X11_DGAMOUSE=0 SDL_JOYSTICK_DISABLE=1",
+  "use_goldberg": false,
+  "max_players": 2,
+  "pause_between_starts": 15,
+  "splitdeck_join": {
+    "protocol": "udp",
+    "port": 28910
+  },
+  "splitdeck_isolated_network": true,
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_fps_limit": 60,
+  "splitdeck_input_map": "unvanquished",
+  "splitdeck_workdir": "game",
+  "splitdeck_game_overlay": true,
+  "splitdeck_console": {
+    "key": "grave",
+    "window": "",
+    "close": true,
+    "host": {
+      "delay": 15,
+      "commands": [
+        "name $PROFILE",
+        "exec autoexec.cfg"
+      ]
+    },
+    "guest": {
+      "delay": 15,
+      "commands": [
+        "name $PROFILE",
+        "exec autoexec.cfg"
+      ]
+    }
+  },
+  "splitdeck_gamedeck_executable": "start",
+  "splitdeck_notes": "Loki Linux port 1.06c (Torrminatorr/LinuxRuleZ package, GameDeck rc884), started through game/start.sh with the environment of the package's start script (whose chmod -R would copy the whole game into each player's folder). No Steam App ID: choose the game folder once. Qualified on 20 December 2026: the first player's game hosts a co-op game on ssdocks (+set coop 1), the second connects to it on its own (+connect $SERVER, UDP 28910, each player on their own network); both spawn on the docks and see each other, the campaign's creatures attack both. SplitDeck types name <player> and exec autoexec.cfg in each console: the game's defaults bind W/A/S/D to spells and chat, so each player's ~/.loki/heretic2/autoexec.cfg binds them to movement (typing an s in this console opens the chat). The package disables SDL joysticks: each controller is translated to keyboard and mouse in its player's window (left stick moves, right stick turns, RT attacks). Console: ` key, quit to leave.",
+  "splitdeck_profile_defaults": {
+    ".loki/heretic2/autoexec.cfg": "bind w \"+forward\"\nbind s \"+back\"\nbind a \"+moveleft\"\nbind d \"+moveright\"\n"
+  }
+}

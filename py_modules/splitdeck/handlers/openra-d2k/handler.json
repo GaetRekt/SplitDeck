@@ -1,0 +1,23 @@
+{
+  "spec_ver": 3,
+  "name": "OpenRA Dune 2000 (Linux AppImage)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Official OpenRA Dune 2000 release20250330 AppImage, extracted with --appimage-extract. Install required content using the native Quick Install.",
+  "path_gameroot": "",
+  "exec": "AppRun",
+  "args": "Graphics.Mode=Windowed Graphics.WindowedSize=$WIDTH,$HEIGHT Player.Name=$PROFILE",
+  "env": "",
+  "use_goldberg": false,
+  "max_players": 2,
+  "pause_between_starts": 4,
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_input_map": "openra",
+  "splitdeck_profile_defaults": {
+    ".config/openra/settings.yaml": "Player:\n\tName: $PROFILE\nServer:\n\tAdvertiseOnline: False\nDebug:\n\tSendSystemInformation: False\n"
+  },
+  "splitdeck_notes": "Dune 2000 release20250330: two native clients with isolated HOME. Quick Install official content, finish setup and choose distinct names; the wizard may reset the initial name. Host Multiplayer > Create with Advertise Online off, TCP1234; guest Direct IP localhost:1234. Sticks point, A selects, B orders, X deploys selected MCV on clear rock, Y stops; L3 selects army, R3 centers base, Start menu. Public replay on Halleck’s Ridge: both MCVs moved independently and deployed into Construction Yards. Native Abort Mission > Leave, Back > Quit exits both clients with code 0. Full battle, save reload and external DeckLink joining remain unverified."
+}

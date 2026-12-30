@@ -1,0 +1,16 @@
+{
+  "spec_ver": 3,
+  "name": "Din's Legacy (Windows, LAN)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Create or select a character on each seat. Start a Local Server, then find and join it from the other seat.",
+  "path_gameroot": "",
+  "exec": "DinsLegacy.exe",
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_render_size": [960, 600],
+  "splitdeck_fps_limit": 30,
+  "steam_appid": 911550,
+  "env": "PROTON_USE_XALIA=0",
+  "splitdeck_notes": "GameDeck 1.013 (54067). Multiplayer > Start Local Server, give it a name, then Create New Area or load the current area. Player two: Multiplayer > Find Local Servers, select the host and Join Server. The left stick moves each character independently. Save and Exit returns to the title; Quit closes the game."
+}

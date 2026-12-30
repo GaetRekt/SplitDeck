@@ -1,0 +1,32 @@
+{
+  "spec_ver": 3,
+  "name": "Earth 2160 (Windows, LAN)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Two commanders in the same LAN skirmish, each player in a network of their own on the console.",
+  "path_gameroot": "",
+  "steam_appid": 1900,
+  "exec": "Earth2160_SSE.exe",
+  "args": "",
+  "env": "PROTON_USE_XALIA=0",
+  "use_goldberg": false,
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": ".",
+  "splitdeck_share_steam_client": false,
+  "splitdeck_isolated_network": true,
+  "splitdeck_registry": [
+    {
+      "key": "HKEY_LOCAL_MACHINE\\Software\\Reality Pump\\Earth2160\\FileSystem",
+      "name": "DataPath",
+      "value": "$GAMEDIR"
+    }
+  ],
+  "splitdeck_notes": "Not yet qualified. GOG 1.3.8 (gog-48, Inno installer unpacked by GameDeck). Without its installer's registry key the game stops at once with « Game isn't properly installed. Please reinstall program. »: Earth2160_SSE.exe opens HKLM\\Software\\Reality Pump\\Earth2160 and requires FileSystem\\DataPath (text, read from HKCU first, then HKLM), the game folder. splitdeck_registry writes it in each player's prefix, under both registry views since the executable is 32-bit. FileSystem\\OutputDir is optional (an empty value is skipped by the game). The single-instance lock (mutex Earth2160) stays per prefix, so each player's game starts. LAN multiplayer: each player runs in a network of their own (splitdeck_isolated_network). Whether the GOG edition asks for a serial number before multiplayer (registry key SerialKey) is still to be checked."
+}

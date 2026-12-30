@@ -1,0 +1,23 @@
+{
+  "spec_ver": 3,
+  "name": "Teeworlds",
+  "author": "SplitDeck",
+  "version": "2",
+  "info": "Free and open-source 2D online shooter (teeworlds.com). A local LAN server starts once; every player joins it with their own controller.",
+  "path_gameroot": "~/Games/teeworlds-0.7.5-linux_x86_64",
+  "steam_appid": 380840,
+  "runtime": "",
+  "exec": "teeworlds",
+  "args": "\"player_name $PROFILE;gfx_fullscreen 0;gfx_screen_width $WIDTH;gfx_screen_height $HEIGHT;joystick_enable 1;joystick_x 3;joystick_y 4;bind joy_hat_left +left;bind joy_hat_right +right;bind joystick0 +jump;bind joystick1 +hook;bind joystick2 +fire;bind joystick6 +scoreboard;connect $SERVER\"",
+  "env": "",
+  "use_goldberg": false,
+  "pause_between_starts": 1.0,
+  "game_null_paths": [],
+  "max_players": 4,
+  "splitdeck_join": {
+    "protocol": "udp",
+    "port": 8305
+  },
+  "splitdeck_server": "$GAMEDIR/teeworlds_srv \"sv_name SplitDeck;sv_port 8305;sv_register 0;sv_gametype dm\"",
+  "splitdeck_notes": "Automatically joins the local LAN server. Xbox layout: D-pad left/right to move, right stick to aim, A jump, B hook, X fire, Back scoreboard. Teeworlds 0.7.5 does not bind stick axes to movement. DeckLink LAN joining verified: two local players plus one guest on a second device, with movement/jump/fire. Separate Internet networks remain unverified."
+}

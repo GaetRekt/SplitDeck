@@ -1,0 +1,58 @@
+{
+  "spec_ver": 3,
+  "name": "Unreal Tournament GOTY (Linux, LAN)",
+  "version": "1",
+  "path_gameroot": "",
+  "exec": "game/System64/ut-bin",
+  "steam_appid": 13240,
+  "splitdeck_gamedeck_executable": "start",
+  "splitdeck_workdir": "game/System64",
+  "env": "LC_ALL=C SDL_LINUX_JOYSTICK_DEADZONES=1",
+  "args": "\"unreal://$SERVER?Name=$PROFILE\" -windowed -ini=\"$PROFILEDIR/home/.utpg/System/SplitDeckUT99.ini\" -userini=\"$PROFILEDIR/home/.utpg/System/SplitDeckUT99User.ini\"",
+  "splitdeck_host_args": "\"DM-Deck16][.unr?Game=Botpack.DeathMatchPlus?Listen?Name=$PROFILE?bLanPlay=True?bAdvertiseServer=False\" -windowed -ini=\"$PROFILEDIR/home/.utpg/System/SplitDeckUT99.ini\" -userini=\"$PROFILEDIR/home/.utpg/System/SplitDeckUT99User.ini\"",
+  "splitdeck_join": {
+    "protocol": "udp",
+    "port": 7777
+  },
+  "splitdeck_isolated_network": true,
+  "splitdeck_render_size": [
+    960,
+    600
+  ],
+  "splitdeck_fps_limit": 45,
+  "pause_between_starts": 14,
+  "max_players": 2,
+  "splitdeck_ini_values": {
+    "game/System64/Default.ini": {
+      "Engine.GameEngine": {
+        "ServerPackages": {
+          "remove": [
+            "MultiMesh",
+            "De"
+          ]
+        }
+      },
+      "SDLDrv.SDLClient": {
+        "UseJoystick": "True",
+        "StartupFullscreen": "False",
+        "WindowedViewportX": "960",
+        "WindowedViewportY": "600"
+      }
+    },
+    "game/System64/DefUser.ini": {
+      "Engine.Input": {
+        "JoyX": "Axis aStrafe Speed=250",
+        "JoyY": "Axis aBaseY Speed=-250",
+        "JoyZ": "",
+        "JoyR": "Axis aTurn Speed=125",
+        "JoyU": "Axis aLookUp Speed=-110",
+        "JoyV": "",
+        "Joy7": "ShowScores",
+        "Joy8": "ShowMenu"
+      }
+    }
+  },
+  "author": "SplitDeck",
+  "info": "Start two native clients. The guest joins the private Deck 16 DeathMatch automatically.",
+  "splitdeck_notes": "GameDeck Linux 469d. Both seats join Deck 16 automatically. SplitDeck removes the missing MultiMesh and De entries from the session template and selects separate UnrealTournament and User INI files for each profile. Left stick moves, right stick aims, A fires, Back shows scores. Type quit in the game console to exit. No server lobby choice is required."
+}

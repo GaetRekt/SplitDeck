@@ -1,0 +1,23 @@
+{
+  "spec_ver": 3,
+  "name": "DDNet",
+  "author": "SplitDeck",
+  "version": "3",
+  "info": "Free and open-source online platformer (Teeworlds). A local LAN server starts once; every player joins it with their own controller.",
+  "path_gameroot": "~/Games/DDNet-20.2.1-linux_x86_64",
+  "steam_appid": 412220,
+  "runtime": "",
+  "exec": "DDNet",
+  "args": "\"player_name $PROFILE;gfx_fullscreen 0;gfx_screen_width $WIDTH;gfx_screen_height $HEIGHT;inp_controller_enable 1;inp_controller_x 3;inp_controller_y 4;bind joy_axis0_left +left;bind joy_axis0_right +right;bind joy_hat0_left +left;bind joy_hat0_right +right;bind joystick0 +jump;bind joystick1 +hook;bind joystick2 +fire;bind joystick6 +scoreboard;connect $SERVER\"",
+  "env": "",
+  "use_goldberg": false,
+  "pause_between_starts": 1.0,
+  "game_null_paths": [],
+  "max_players": 4,
+  "splitdeck_join": {
+    "protocol": "udp",
+    "port": 8303
+  },
+  "splitdeck_server": "$GAMEDIR/DDNet-Server \"sv_name SplitDeck;sv_port 8303;sv_register 0\"",
+  "splitdeck_notes": "Each player joins the LAN server automatically. Xbox layout: left stick/D-pad move, right stick aim, A jump, B hook, X fire, Back scoreboard. Remote joining requires a separately verified DeckLink connection. On a 16:9 screen use the top/bottom layout (the default for two players): in left/right halves, taller than wide, DDNet limits its view and leaves its grey background under it. Steam edition 20.2.1 (app 412220) found through the Steam library on the test console."
+}

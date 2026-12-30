@@ -1,0 +1,17 @@
+{
+  "spec_ver": 3,
+  "name": "Enter the Gungeon",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Native local two-player co-op. Windows 64-bit 2.1.9 tested.",
+  "path_gameroot": "",
+  "steam_appid": 311690,
+  "runtime": "",
+  "exec": "EtG.exe",
+  "args": "-screen-fullscreen 0 -screen-width $WIDTH -screen-height $HEIGHT",
+  "env": "PROTON_USE_XALIA=0",
+  "use_goldberg": false,
+  "splitdeck_native_split": true,
+  "max_players": 2,
+  "splitdeck_notes": "Select the 64-bit EtG.exe. In the Breach, speak to the purple Cultist and accept Enter Co-Op; the second selected controller operates the Cultist. Both players then enter the Gungeon together. Independent movement and firing tested in Chamber 1 with GE-Proton11-12. Saves belong to the first SplitDeck profile. Resuming an unfinished run and remote guests are not validated."
+}

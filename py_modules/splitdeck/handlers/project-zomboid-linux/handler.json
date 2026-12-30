@@ -1,0 +1,18 @@
+{
+  "spec_ver": 3,
+  "name": "Project Zomboid (Linux)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Linux build, native split screen with two selected controllers. Tested with 42.22.2; character creation still needs a pointer in that build.",
+  "path_gameroot": "",
+  "steam_appid": 108600,
+  "runtime": "",
+  "exec": "projectzomboid.sh",
+  "args": "-cachedir=\"$PROFILEDIR/home/Zomboid\"",
+  "env": "",
+  "use_goldberg": false,
+  "splitdeck_native_split": true,
+  "splitdeck_render_size": [1280, 800],
+  "max_players": 2,
+  "splitdeck_notes": "Start or load a Solo world with the first controller. Press A on the second controller, then Add new player or select the saved survivor. Occupation and appearance screens need a pointer in 42.22.2. Saves and settings use the first SplitDeck profile; existing saves are not imported automatically. Quit through the game menu to save. LAN guests, Internet and four players are not validated."
+}

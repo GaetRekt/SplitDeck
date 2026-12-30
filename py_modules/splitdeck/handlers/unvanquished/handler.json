@@ -1,0 +1,25 @@
+{
+  "spec_ver": 3,
+  "name": "Unvanquished (Linux)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Official Unvanquished0.56.2 Linux amd64 with pkg data next to daemon/daemonded. Bind game/daemon.",
+  "path_gameroot": "",
+  "exec": "daemon",
+  "args": "-homepath \"$PROFILEDIR/home/.local/share/unvanquished\" -set r_fullscreen 0 -set r_mode -1 -set r_customwidth $WIDTH -set r_customheight $HEIGHT +set name \"$PROFILE\" +connect $SERVER",
+  "env": "",
+  "use_goldberg": false,
+  "max_players": 4,
+  "pause_between_starts": 5,
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_input_map": "unvanquished",
+  "splitdeck_join": {
+    "protocol": "udp",
+    "port": 27960
+  },
+  "splitdeck_server": "$GAMEDIR/daemonded -set net_port 27960 -set server.private 1 -set sv_networkScope 1 +set sv_maxclients 4 +map plat23",
+  "splitdeck_notes": "Native Linux client and dedicated server with separate homepaths. Wait for first-run shader compilation. RT opens team/equipment selection; choose Humans and SMG in both views. Left stick moves, right stick aims, A jumps, RT/LT attack, X reloads, Y activates armoury/evolution, RB medkit, L3 blaster, Back scores, Start menu. Two humans tested on Platform23 with separate movement/aim/fire and the other player visible. Server is private and accepts LAN traffic. Four players, a full match, alien gameplay and external DeckLink joins unverified."
+}

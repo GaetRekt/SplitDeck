@@ -1,0 +1,32 @@
+{
+  "spec_ver": 3,
+  "name": "Machine Party (network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Steam lobby game: the first player hosts a room (Start, Host, Original); the second player's game starts in that room by itself.",
+  "path_gameroot": "",
+  "exec": "Machine Party/Machine Party_Windows/Machine Party.exe",
+  "args": "--windowed --resolution $WIDTHx$HEIGHT",
+  "max_players": 4,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_max": [
+    1920,
+    1080
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "Machine Party/Machine Party_Windows",
+  "steam_appid": 4108000,
+  "use_goldberg": true,
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_steam_api_paths": [
+    "Machine Party/Machine Party_Windows/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "Machine Party/Machine Party_Windows/steam_api64.dll",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=4108000 SteamGameId=4108000 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b;onlinefix64=d",
+  "splitdeck_steam_join_lobby": true,
+  "splitdeck_notes": "Online-Fix edition 1.0.6 (GameDeck), Steam app from OnlineFix.ini, Unity. Qualified on 20 December 2026 with SplitDeck's Steam API isolated per player. Lea selects Start, Host, Original; SplitDeck waits for her Steam lobby and starts Tom's game with +connect_lobby: both sit in the same room (Lea and Tom shown on both screens). The in-game Join reads a room ID from the clipboard, which each player's window keeps to itself; the automatic join avoids it. Lea presses START, both press READY: in the Minefield simulation each controller moves its own character, seen on both screens. The game reads controllers natively; menus use the pointer. Leave with Escape, Quit to menu, Confirm, then Exit.",
+  "splitdeck_share_clipboard": true
+}

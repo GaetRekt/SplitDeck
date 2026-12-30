@@ -1,0 +1,28 @@
+{
+  "spec_ver": 3,
+  "name": "Carmageddon Max Pack (GOG, IPX)",
+  "version": "1",
+  "path_gameroot": "",
+  "exec": "DOSBOX/dosbox.exe",
+  "splitdeck_workdir": "DOSBOX",
+  "steam_appid": 282010,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_game_overlay": true,
+  "splitdeck_render_size": [
+    800,
+    600
+  ],
+  "max_players": 2,
+  "pause_between_starts": 10,
+  "splitdeck_isolated_network": true,
+  "args": "-noconsole -conf ../dosboxCARMA.conf -conf 'C:\\users\\steamuser\\AppData\\Local\\SplitDeck\\Carmageddon-pad-guest.conf'",
+  "splitdeck_host_args": "-noconsole -conf ../dosboxCARMA.conf -conf 'C:\\users\\steamuser\\AppData\\Local\\SplitDeck\\Carmageddon-pad-host.conf'",
+  "splitdeck_proton_defaults": {
+    "AppData/Local/SplitDeck/Carmageddon-pad-guest.conf": "[sdl]\r\nusescancodes=false\r\nmapperfile=C:\\users\\steamuser\\AppData\\Local\\SplitDeck\\Carmageddon-pad.map\r\nfullscreen=false\r\nwindowresolution=800x600\r\noutput=openglnb\r\n\r\n[render]\r\naspect=true\r\n\r\n[joystick]\r\njoysticktype=fcs\r\nbuttonwrap=false\r\n\r\n[ipx]\r\nipx=true\r\n\r\n[autoexec]\r\nmount C \"..\" -freesize 100000\r\nC:\r\nIPXNET CONNECT $SERVER_HOST 33213\r\nimgmount d \"..\\CARMA\\GAME.DAT\" -t cdrom -fs iso\r\nMIXER CDAUDIO 00:00\r\ncd CARMA\r\nvoodo2c.exe -novoodoo\r\nexit\r\n",
+    "AppData/Local/SplitDeck/Carmageddon-pad-host.conf": "[sdl]\r\nusescancodes=false\r\nmapperfile=C:\\users\\steamuser\\AppData\\Local\\SplitDeck\\Carmageddon-pad.map\r\nfullscreen=false\r\nwindowresolution=800x600\r\noutput=openglnb\r\n\r\n[render]\r\naspect=true\r\n\r\n[joystick]\r\njoysticktype=fcs\r\nbuttonwrap=false\r\n\r\n[ipx]\r\nipx=true\r\n\r\n[autoexec]\r\nmount C \"..\" -freesize 100000\r\nC:\r\nIPXNET STARTSERVER 33213\r\nimgmount d \"..\\CARMA\\GAME.DAT\" -t cdrom -fs iso\r\nMIXER CDAUDIO 00:00\r\ncd CARMA\r\nvoodo2c.exe -novoodoo\r\nexit\r\n",
+    "AppData/Local/SplitDeck/Carmageddon-pad.map": "key_a \"key 97\"\r\nkey_b \"key 98\"\r\nkey_c \"key 99\"\r\nkey_d \"key 100\"\r\nkey_e \"key 101\"\r\nkey_f \"key 102\"\r\nkey_g \"key 103\"\r\nkey_h \"key 104\"\r\nkey_i \"key 105\"\r\nkey_j \"key 106\"\r\nkey_k \"key 107\"\r\nkey_l \"key 108\"\r\nkey_m \"key 109\"\r\nkey_n \"key 110\"\r\nkey_o \"key 111\"\r\nkey_p \"key 112\"\r\nkey_q \"key 113\"\r\nkey_r \"key 114\"\r\nkey_s \"key 115\"\r\nkey_t \"key 116\"\r\nkey_u \"key 117\"\r\nkey_v \"key 118\"\r\nkey_w \"key 119\"\r\nkey_x \"key 120\"\r\nkey_y \"key 121\"\r\nkey_z \"key 122\"\r\nkey_0 \"key 48\"\r\nkey_1 \"key 49\"\r\nkey_2 \"key 50\"\r\nkey_3 \"key 51\"\r\nkey_4 \"key 52\"\r\nkey_5 \"key 53\"\r\nkey_6 \"key 54\"\r\nkey_7 \"key 55\"\r\nkey_8 \"key 56\"\r\nkey_9 \"key 57\"\r\nkey_esc \"key 27\" \"stick_0 button 1\"\r\nkey_enter \"key 13\" \"stick_0 button 0\"\r\nkey_bspace \"key 8\" \"stick_0 button 3\"\r\nkey_tab \"key 9\"\r\nkey_space \"key 32\" \"stick_0 button 2\"\r\nkey_pause \"key 19\"\r\nkey_up \"key 273\" \"stick_0 hat 0 1\"\r\nkey_right \"key 275\" \"stick_0 hat 0 2\"\r\nkey_down \"key 274\" \"stick_0 hat 0 4\"\r\nkey_left \"key 276\" \"stick_0 hat 0 8\"\r\nkey_insert \"key 277\"\r\nkey_home \"key 278\"\r\nkey_end \"key 279\"\r\nkey_pageup \"key 280\"\r\nkey_pagedown \"key 281\"\r\nkey_delete \"key 127\"\r\nkey_lctrl \"key 306\"\r\nkey_rctrl \"key 305\"\r\nkey_lshift \"key 304\"\r\nkey_rshift \"key 303\"\r\nkey_lalt \"key 308\"\r\nkey_ralt \"key 307\"\r\nkey_kp_0 \"key 256\"\r\nkey_kp_1 \"key 257\"\r\nkey_kp_2 \"key 258\" \"stick_0 axis 1 1\"\r\nkey_kp_3 \"key 259\"\r\nkey_kp_4 \"key 260\" \"stick_0 axis 0 0\"\r\nkey_kp_5 \"key 261\"\r\nkey_kp_6 \"key 262\" \"stick_0 axis 0 1\"\r\nkey_kp_7 \"key 263\"\r\nkey_kp_8 \"key 264\" \"stick_0 axis 1 0\"\r\nkey_kp_9 \"key 265\"\r\nkey_f1 \"key 282\"\r\nkey_f2 \"key 283\"\r\nkey_f3 \"key 284\"\r\nkey_f4 \"key 285\"\r\nkey_f5 \"key 286\"\r\nkey_f6 \"key 287\"\r\nkey_f7 \"key 288\"\r\nkey_f8 \"key 289\"\r\nkey_f9 \"key 290\"\r\nkey_f10 \"key 291\"\r\nkey_f11 \"key 292\"\r\nkey_f12 \"key 293\"\r\nkey_equals \"key 61\"\r\nkey_grave \"key 96\"\r\nkey_lbracket \"key 91\"\r\nkey_rbracket \"key 93\"\r\nkey_minus \"key 45\"\r\nkey_capslock \"key 301\"\r\nkey_semicolon \"key 59\"\r\nkey_quote \"key 39\"\r\nkey_backslash \"key 92\"\r\nkey_comma \"key 44\"\r\nkey_period \"key 46\"\r\nkey_slash \"key 47\"\r\nkey_printscreen \"key 316\"\r\nkey_scrolllock \"key 302\"\r\nkey_numlock \"key 300\"\r\nkey_kp_divide \"key 267\"\r\nkey_kp_multiply \"key 268\"\r\nkey_kp_minus \"key 269\"\r\nkey_kp_plus \"key 270\"\r\nkey_kp_period \"key 266\"\r\nkey_kp_enter \"key 271\"\r\nkey_lessthan \"key 60\"\r\n"
+  },
+  "author": "SplitDeck",
+  "info": "Start a network game on the first seat. Join it from the second seat once the host is ready. Both pads are already configured.",
+  "splitdeck_notes": "GameDeck GOG 1.0 (77629). The isolated IPX tunnel and both controllers are configured automatically. In New Network Game, the host selects Host Game and the guest selects that game once the host is ready. When both players are ready, choose Start Now on the host. D-pad navigates menus, A confirms, B pauses, and the left stick drives. Quit Carmageddon from the pause menu and confirm with A."
+}

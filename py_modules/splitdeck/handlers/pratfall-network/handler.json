@@ -1,0 +1,31 @@
+{
+  "spec_ver": 3,
+  "name": "Pratfall (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "path_gameroot": "",
+  "steam_appid": 4244510,
+  "exec": "Pratfall.exe",
+  "args": "--steam --rendering-driver d3d12 --windowed --resolution $WIDTHx$HEIGHT",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=4244510 SteamGameId=4244510 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b",
+  "use_goldberg": true,
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": ".",
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_api_paths": [
+    "data_Pratfall_windows_x86_64/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "data_Pratfall_windows_x86_64/steam_api64.dll",
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "info": "Two independent clients in a shared cave using local invitations.",
+  "splitdeck_notes": "Tested OF 1.0.0.R2502, GE11. Complete emulator installation. Host Game, B skips intro; Start > Invite Friends > Invite all. Guest: hold Shift+Tab briefly, click Accept Game Invite; close overlays, B skips intro. Walk to park hole; host looks down, X starts cave. Sticks move/look, A jump, LT dig, X open crates. Quit Game > Yes, guest then host. Invitations need keyboard/pointer. Catching, voice, full descent, other editions and external DeckLink joins unverified.",
+  "splitdeck_steam_api_variant": "experimental"
+}

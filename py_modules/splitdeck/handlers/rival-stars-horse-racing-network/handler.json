@@ -1,0 +1,33 @@
+{
+ "spec_ver": 3,
+ "name": "Rival Stars Horse Racing: Desktop Edition (Windows, network)",
+ "author": "SplitDeck",
+ "version": "1",
+ "info": "Online friend races through Steam lobbies (SplitDeck's emulator). Menus move with the left stick, A selects. Each player creates a Local save. The first player opens Multiplayer Racing, Friends, New Friend Race, Start: a Friend Lobby with eight places opens. The second player opens Multiplayer Racing, Friends and presses Join under the host's name. Each picks a horse (Select), then a bet (No Bet, Place Bet); the race starts for both.",
+ "path_gameroot": "",
+ "exec": "Rival Stars Horse Racing Desktop Edition/RivalStarsHorseRacing.exe",
+ "args": "-screen-fullscreen 0 -screen-width $WIDTH -screen-height $HEIGHT",
+ "max_players": 4,
+ "pause_between_starts": 12,
+ "splitdeck_proton": "GE-Proton11-12-x86_64",
+ "splitdeck_render_max": [
+  1920,
+  1080
+ ],
+ "splitdeck_fps_limit": 30,
+ "splitdeck_workdir": "Rival Stars Horse Racing Desktop Edition",
+ "steam_appid": 1166860,
+ "use_goldberg": true,
+ "splitdeck_share_steam_client": false,
+ "splitdeck_steam_allow_internet": true,
+ "splitdeck_steam_overlay": true,
+ "splitdeck_steam_unknown_stats": true,
+ "splitdeck_steam_api_paths": [
+  "Rival Stars Horse Racing Desktop Edition/RivalStarsHorseRacing_Data/Plugins/steam_api64.dll"
+ ],
+ "splitdeck_steam_interfaces_source": "Rival Stars Horse Racing Desktop Edition/RivalStarsHorseRacing_Data/Plugins/steam_api64.dll",
+ "env": "PROTON_USE_XALIA=0 SteamAppId=1166860 SteamGameId=1166860 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b;onlinefix64=d",
+ "splitdeck_steam_join_lobby": true,
+ "splitdeck_min_height": 540,
+ "splitdeck_notes": "Online-Fix edition 16062020 (GameDeck), Steam app 1166860. Qualified on 28 December 2026 with the automatic setup's first choice (lobby join), the second player joining from the Friends list: both names in the same Friend Lobby, each sees the other's horse choice, then the same race with the same standings on both screens; the second player's sprint moved only his horse (7th to 4th). The session stops in 5 s."
+}

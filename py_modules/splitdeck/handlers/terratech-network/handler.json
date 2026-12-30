@@ -1,0 +1,32 @@
+{
+  "spec_ver": 3,
+  "name": "TerraTech (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Two tech builders in the same co-op world, each with their own screen.",
+  "path_gameroot": "",
+  "steam_appid": 285920,
+  "exec": "Terratech/TerraTechWin64.exe",
+  "args": "-screen-fullscreen 0 -screen-width $WIDTH -screen-height $HEIGHT",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=285920 SteamGameId=285920 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b;onlinefix64=d",
+  "use_goldberg": true,
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "Terratech",
+  "splitdeck_unity_dialog": true,
+  "splitdeck_keep_window": true,
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_api_paths": [
+    "Terratech/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "Terratech/steam_api64.dll",
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_notes": "Online-Fix edition 1.5.1 (Unity 2018.4; GameDeck rc857). Qualified by the automatic setup (9 December 2026): isolated Steam API. The game opens Unity's resolution dialog at each start: SplitDeck accepts it for each player (splitdeck_unity_dialog) and keeps a transition window while the game swaps the dialog for its own window (splitdeck_keep_window), without which the nested gamescope aborted. First start: type a profile name and Add. Host: Multiplayer, accept the chat notice (Yes), Host a game, Co-op Creative, Play. Guest: Multiplayer, Yes, the host's game is listed (1/4): select it and Join game. Both players arrive in the same world on Team 1, each seeing the other's tech."
+}

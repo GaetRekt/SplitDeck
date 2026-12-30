@@ -1,0 +1,23 @@
+{
+  "spec_ver": 3,
+  "name": "Widelands (Linux packages)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Widelands 1.3.1 package and data required. Two native clients; host a LAN game from the menu.",
+  "path_gameroot": "/usr/games",
+  "exec": "widelands",
+  "args": "--xres=$WIDTH --yres=$HEIGHT",
+  "env": "",
+  "use_goldberg": false,
+  "max_players": 2,
+  "pause_between_starts": 4,
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_input_map": "torchlight2",
+  "splitdeck_profile_defaults": {
+    ".config/widelands/config": "[global]\nfullscreen=\"false\"\nmaximized=\"false\"\nnickname=\"$PROFILE\"\nlasthost=\"127.0.0.1\"\n"
+  },
+  "splitdeck_notes": "Two players tested on Crater: separate construction sites, roads and working carriers. Multiplayer > LAN / Direct IP. Host a new game and choose a map; guest enters127.0.0.1 locally. Each client chooses Player1/Player2 from the icon left of their name; host starts. Sticks move cursor, A opens field Actions and selects construction, connect its road to the headquarters flag. The game moves the pointer when opening some popups. Start opens menu, Ctrl+S saves, Ctrl+Q exits game, then Exit Widelands at title. Host may continue against the computer after guest leaves. Manual host save and two-player reload verified. To resume, host chooses a saved game; both players reclaim their saved seat (confirm a changed nickname if needed). Long matches and external DeckLink joins remain unverified. Integrated TCP7396 host is not automatically advertised as ready."
+}

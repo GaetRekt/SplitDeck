@@ -1,0 +1,17 @@
+{
+  "spec_ver": 3,
+  "name": "Overcooked! 2",
+  "author": "SplitDeck",
+  "version": "2",
+  "info": "Native local shared-screen co-op. Tested with the Windows edition labelled Build 9022791 + Co-op.",
+  "path_gameroot": "",
+  "steam_appid": 728880,
+  "runtime": "",
+  "exec": "Overcooked2.exe",
+  "args": "-screen-fullscreen 0 -screen-width $WIDTH -screen-height $HEIGHT",
+  "env": "PROTON_USE_XALIA=0",
+  "use_goldberg": false,
+  "splitdeck_native_split": true,
+  "max_players": 2,
+  "splitdeck_notes": "Connect both controllers before launch. Press A on the second controller in the main menu to join locally, then Story > Continue or New Game. Shared camera and campaign in the first profile (AppData/LocalLow/Team17/Overcooked2). Two cooks completed the tutorial with ingredient handoff, chopping, plating and serving; A pick/place, X chop, B dash. Four players, later levels and online guests are not validated."
+}

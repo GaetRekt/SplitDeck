@@ -1,0 +1,30 @@
+{
+  "spec_ver": 3,
+  "name": "Kingdoms Reborn (Windows, cooperative city)",
+  "author": "SplitDeck",
+  "version": "1",
+  "path_gameroot": "",
+  "exec": "KingdomsReborn.exe",
+  "args": "",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=1307890 SteamGameId=1307890 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n",
+  "steam_appid": 1307890,
+  "use_goldberg": true,
+  "splitdeck_share_steam_client": false,
+  "max_players": 2,
+  "pause_between_starts": 8,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_steam_api_paths": [
+    "Engine/Binaries/ThirdParty/Steamworks/Steamv147/Win64/steam_api64.dll"
+  ],
+  "info": "Two independent views of the same cooperative city.",
+  "splitdeck_notes": "Tested Online-Fix12102023/menu0.206 with GE11 and isolated regular API. Host Multiplayer > Create Game > Small, AI0 > Continue. Guest Multiplayer > host lobby > Join Game. Each client Generate World, then Ready. For a shared city host enables Co-op Mode, selects Join City on the guest portrait and becomes Ready; Start Game. City owner chooses territory/resources, places townhall and confirms starter cards. Left stick coarse pointer, right fine pointer; edge pointing pans the camera, A/RT left click, B/LT right click, Start menu. Setup and precise construction need pointer assistance. Townhall and house construction replicated, independent pointing/panning/menu verified. Host Save Game > Save Game; guest then host Exit to Desktop > Yes. Full city progression, save reload and external DeckLink joining untested.",
+  "splitdeck_input_map": "openra",
+  "splitdeck_input_map_only": true,
+  "splitdeck_steam_overlay": false,
+  "splitdeck_steam_api_variant": "regular"
+}

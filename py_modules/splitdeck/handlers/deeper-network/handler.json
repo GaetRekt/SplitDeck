@@ -1,0 +1,23 @@
+{
+  "spec_ver": 3,
+  "name": "We Need To Go Deeper (LAN)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Two players share a submarine through native LAN.",
+  "path_gameroot": "",
+  "steam_appid": 307110,
+  "exec": "WeNeedToGoDeeper.exe",
+  "args": "-screen-fullscreen 0 -screen-width $WIDTH -screen-height $HEIGHT",
+  "env": "PROTON_USE_XALIA=0 UMU_ID=0 UMU_USE_STEAM=0",
+  "use_goldberg": false,
+  "max_players": 2,
+  "pause_between_starts": 8,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_share_steam_client": false,
+  "splitdeck_notes": "Windows 1.6.6 DRM-free/Galaxy payload observed. Native LAN; original libraries unchanged. Play > Host > LAN, enter a lobby name, confirm then choose the local interface and Go. Guest Play > Join > LAN, refresh, select the lobby and Join. Loading each lobby transition may take about one minute. Host Start, each player Choose an Item > wrench > Select > Confirm. Native pad: left stick movement and ladders, A jump, RT wrench, Start personal journal/options. Setup was pointer-assisted. Guest Start > Exit, wait for Play menu, Back > main Exit > Yes Exit; then host follows. Supplied handler replay verified: shared submarine, independent movement/jump/wrench, ladder replication and normal exits. Profile settings/item data kept under each prefix LocalLow/Deli Interactive/We Need to Go Deeper/0. Full expeditions, submarine navigation, persistent campaign progress and external guests unverified. No automatic DeckLink join endpoint is declared."
+}

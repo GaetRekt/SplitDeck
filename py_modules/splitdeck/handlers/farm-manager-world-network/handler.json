@@ -1,0 +1,36 @@
+{
+  "spec_ver": 3,
+  "name": "Farm Manager World (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Online co-op farm management: the first player opens Multiplayer › Free mode › Start server; SplitDeck brings the second player into the host's lobby; the host presses Start game. Both manage the same farm. The game reads the mouse and keyboard (Home centres the camera on the farm).",
+  "path_gameroot": "",
+  "exec": "Farm Manager World/FarmManagerWorld.exe",
+  "args": "-screen-fullscreen 0 -screen-width $WIDTH -screen-height $HEIGHT",
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_max": [
+    1920,
+    1080
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "Farm Manager World",
+  "steam_appid": 2206350,
+  "use_goldberg": true,
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_steam_api_paths": [
+    "Farm Manager World/FarmManagerWorld_Data/Plugins/x86_64/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "Farm Manager World/FarmManagerWorld_Data/Plugins/x86_64/steam_api64.rne",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=2206350 SteamGameId=2206350 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b",
+  "splitdeck_steam_lobby_invite": true,
+  "splitdeck_render_size": [
+    960,
+    600
+  ],
+  "splitdeck_steam_lobby_invite_after": 60,
+  "splitdeck_notes": "SteamRIP 1.0.20250421.417 (Unity Mono, Mirror over Steam, GameDeck), Steam app 2206350. Qualified on 25 December 2026. The guest's Join list shows the host's server but clicking it does nothing; the game joins through Steam's friend invitation, which SplitDeck hands to the guest's emulator (splitdeck_steam_lobby_invite, sent at 60 s once the host's lobby is open). Lea: Multiplayer › Free mode › Start server; Tom appears beside her in the lobby (« Lea, Tom » on both screens); Lea: Start game. Both on the same farm: Home brings Tom's camera to the farmhouse Lea starts at; each camera moves on its own; when Lea pauses, Tom's speed control switches to pause on the same date. Leave by ending the session. Four players and remote friends untested."
+}

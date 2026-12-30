@@ -1,0 +1,29 @@
+{
+ "spec_ver": 3,
+ "name": "Constructor Plus (réseau)",
+ "author": "SplitDeck",
+ "version": "1",
+ "info": "Multiplayer through the game's own lobby browser, with the Online-Fix edition's loader and an emulated Steam per player. The first player opens Multiplayer, Start Public Game; the second opens Multiplayer, Refresh, picks the host's lobby; each takes a colour (Select) and the host chooses Accept. The game is played with the pointer: the controller moves it and A clicks.",
+ "path_gameroot": "",
+ "exec": "Constructor Plus/Constructor.exe",
+ "args": "",
+ "max_players": 4,
+ "pause_between_starts": 12,
+ "splitdeck_proton": "GE-Proton11-12-x86_64",
+ "splitdeck_render_max": [
+  1920,
+  1080
+ ],
+ "splitdeck_fps_limit": 30,
+ "splitdeck_workdir": "Constructor Plus",
+ "steam_appid": 898800,
+ "use_goldberg": true,
+ "splitdeck_share_steam_client": false,
+ "splitdeck_steam_allow_internet": true,
+ "splitdeck_steam_overlay": false,
+ "splitdeck_steam_unknown_stats": true,
+ "env": "PROTON_USE_XALIA=0 SteamAppId=480 SteamGameId=480 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=onlinefix=n;steam_api=n;winmm=n,b",
+ "splitdeck_steam_window": true,
+ "splitdeck_min_height": 480,
+ "splitdeck_notes": "Online-Fix edition 07062019 (GameDeck), Steam app 898800. Qualified on 29 December 2026 with the automatic setup's of-steamclient: Tom's list showed « Lea's lobby », both lobbies show « Lea joined the game. Tom joined the game. », Lea took green and Tom red, Accept: both on the Brightmeadow map with the same clock (00:02:26), green and red headquarters on both minimaps; Tom clicked Lea's mark on his minimap and saw her green headquarters and workers while Lea scrolled her own view elsewhere. The FitGirl edition of the same version, with another Steam emulator, never listed the host's game. The session stops in 6 s."
+}

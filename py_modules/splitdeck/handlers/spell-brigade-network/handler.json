@@ -1,0 +1,24 @@
+{
+  "spec_ver": 3,
+  "name": "The Spell Brigade (Windows, source multiplayer)",
+  "author": "SplitDeck",
+  "version": "1",
+  "path_gameroot": "",
+  "steam_appid": 2904000,
+  "exec": "TheSpellBrigade.exe",
+  "args": "",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=480 SteamGameId=480 UMU_ID=0 UMU_USE_STEAM=1 WINEDLLOVERRIDES=onlinefix64=n;steam_api64=n;steamoverlay64=n;winmm=n,b PATH=\"$HOSTHOME/Games/GameDeck/Runtime/web:/usr/local/bin:/usr/bin:/bin\"",
+  "use_goldberg": false,
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": ".",
+  "splitdeck_share_steam_client": true,
+  "info": "Two source-multiplayer clients joined by lobby code. Requires the tested Online-Fix edition and a running Steam client.",
+  "splitdeck_notes": "Tested Online-Fix 1.0.2.16727 via GameDeck782. Play Co-op on both clients; guest presses right stick, enters host lobby code, A. Host RT preferences: Matchmaking OFF for a private run; Y Ready on both. Left sticks move independently; attacks automatic; A selects upgrades. Start > Quit > Yes, rewards/Return, lobby Start > Leave, then title Quit. Same Steam display name on both clients: account identity is shared, profiles are separate. Older SteamRIP1.0 failed second-client authentication. Code entry needs keyboard; four players, long-term saves, other editions and external DeckLink joins unverified. No automatic LAN endpoint."
+}

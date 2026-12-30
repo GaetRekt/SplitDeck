@@ -1,0 +1,32 @@
+{
+ "spec_ver": 3,
+ "name": "Bladenet",
+ "author": "SplitDeck",
+ "version": "1",
+ "info": "Édition Online-Fix : invitation depuis le salon du jeu, acceptation automatique, manettes natives",
+ "path_gameroot": "",
+ "exec": "BLADENET/BN/Binaries/Win64/KR-Win64-Shipping.exe",
+ "args": "-windowed -ResX=$WIDTH -ResY=$HEIGHT",
+ "max_players": 4,
+ "pause_between_starts": 12,
+ "splitdeck_proton": "GE-Proton11-19-x86_64",
+ "splitdeck_render_max": [
+  1920,
+  1080
+ ],
+ "splitdeck_fps_limit": 30,
+ "splitdeck_workdir": "BLADENET/BN/Binaries/Win64",
+ "steam_appid": 684300,
+ "use_goldberg": true,
+ "splitdeck_share_steam_client": false,
+ "splitdeck_steam_allow_internet": true,
+ "splitdeck_steam_overlay": true,
+ "splitdeck_steam_unknown_stats": true,
+ "splitdeck_steam_api_paths": [
+  "BLADENET/Engine/Binaries/ThirdParty/Steamworks/Steamv139/Win64/steam_api64.dll"
+ ],
+ "splitdeck_steam_interfaces_source": "BLADENET/Engine/Binaries/ThirdParty/Steamworks/Steamv139/Win64/steam_api64.of",
+ "env": "PROTON_USE_XALIA=0 SteamAppId=684300 SteamGameId=684300 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b;onlinefix64=d",
+ "splitdeck_min_height": 720,
+ "splitdeck_notes": "29/12/2026, Online-Fix 14112017 (UE4, auto api). Lea : Play › Host_Lobby ; la colonne « Send invites » affiche Tom, un clic l'invite et il arrive dans le salon sans action (Lea et Tom listés chez les deux, même minuteur). Hide Menu : même salle d'attente, Lea voit Tom se déplacer à sa manette et Tom voit Lea. Manettes natives indépendantes. Sortie : arrêt de session, code 0."
+}

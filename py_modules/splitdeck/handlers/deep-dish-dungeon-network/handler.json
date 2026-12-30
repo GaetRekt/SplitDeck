@@ -1,0 +1,34 @@
+{
+  "spec_ver": 3,
+  "name": "Deep Dish Dungeon (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Online co-op dungeon crawler: the first player opens New Game, turns Public on and presses Create; the second player opens Join, refreshes the list, picks the host's game and presses Join Game. After the intro slideshow the screen stays black until the player presses A or clicks a few times. Both start on the same spot: step apart to see each other.",
+  "path_gameroot": "",
+  "exec": "Deep Dish Dungeon/Deep Dish Dungeon.exe",
+  "args": "-screen-fullscreen 0 -screen-width $WIDTH -screen-height $HEIGHT",
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "UMU-Proton-10.0-4",
+  "splitdeck_render_max": [
+    1920,
+    1080
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "Deep Dish Dungeon",
+  "steam_appid": 2871520,
+  "use_goldberg": true,
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_steam_api_paths": [
+    "Deep Dish Dungeon/Deep Dish Dungeon_Data/Plugins/x86_64/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "Deep Dish Dungeon/Deep Dish Dungeon_Data/Plugins/x86_64/steam_api64.dll",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=2871520 SteamGameId=2871520 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b;onlinefix64=d",
+  "splitdeck_render_size": [
+    960,
+    600
+  ],
+  "splitdeck_notes": "Online-Fix 1.0.47.0.3434 (Unity 6, Netcode for GameObjects, GameDeck), Steam app 2871520. Qualified on 24 December 2026 with UMU-Proton 10.0-4: under GE-Proton 11 the guest's picture stays black once in the dungeon (its game runs, according to its log). The games' online list is the publisher's public one: other players' games may be listed, so the guest joins the one named in the host's New Game window (Search filters by name). After the slideshow (« playing cutscene without video »), a few clicks or A presses bring each player in. Both characters appear on the same spot, each camera against the other's body: turning one then seems to turn the other's view, which is only the other character filling the frame. Once Lea steps forward, Tom sees « Lea » walk ahead of him with her sword; Tom turns on his pad while Lea's view stays still, and Lea, stepping back, sees « Tom ». Leave by ending the session. Four players and remote friends untested."
+}

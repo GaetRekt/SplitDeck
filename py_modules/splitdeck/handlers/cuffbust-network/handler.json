@@ -1,0 +1,30 @@
+{
+  "spec_ver": 3,
+  "name": "CUFFBUST (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "path_gameroot": "",
+  "steam_appid": 2592220,
+  "exec": "CUFFBUST.exe",
+  "args": "-windowed -ResX=$WIDTH -ResY=$HEIGHT -ExecCmds=\"sg.TextureQuality 0,sg.ShadowQuality 0,sg.PostProcessQuality 0,sg.ViewDistanceQuality 0\"",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=2592220 SteamGameId=2592220 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b",
+  "use_goldberg": true,
+  "max_players": 2,
+  "pause_between_starts": 45,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    960,
+    600
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_share_steam_client": false,
+  "splitdeck_workdir": ".",
+  "splitdeck_notes": "Windows Online-Fix 1.0.0 acquired through GameDeck. Host Thunderwall/Public/Create; guest Servers/Refresh/Join. Hold Back to start the round. Left stick move, right stick look/pointer, A jump, B crouch, X interact, Y inventory, LB sprint, RB drop, RT use/attack, LT aim, D-pad slots 1-4, LS slot 5, RS voice, Start pause. Menus assisted. Shared courtyard and prison, independent movement/camera, inventory, interaction minigame and normal exits verified. Combat, completed escape, voice, persistent progress and external DeckLink friends unverified. No automatic join endpoint.",
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_api_paths": [
+    "Engine/Binaries/ThirdParty/Steamworks/Steamv153/Win64/steam_api64.dll"
+  ],
+  "splitdeck_input_map": "cuffbust",
+  "splitdeck_input_map_only": true,
+  "info": "Two isolated local players share the prison."
+}

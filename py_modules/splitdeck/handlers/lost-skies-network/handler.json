@@ -1,0 +1,30 @@
+{
+  "spec_ver": 3,
+  "name": "Lost Skies (Windows, co-op)",
+  "author": "SplitDeck",
+  "version": "1",
+  "path_gameroot": "",
+  "steam_appid": 1931180,
+  "exec": "LostSkies.exe",
+  "args": "-screen-fullscreen 0 -screen-width $WIDTH -screen-height $HEIGHT",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=1931180 SteamGameId=1931180 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b;onlinefix64=d",
+  "use_goldberg": true,
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    960,
+    600
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": ".",
+  "splitdeck_share_steam_client": false,
+  "splitdeck_notes": "Tested Online-Fix 0.1.227.53308 with GE11 and the isolated Steam API (Mirror with Facepunch Steamworks). Very memory hungry: on a 16 GiB VM the two instances used up to 13 GiB of temporary swap while the worlds loaded; this handler does not add swap. Each player: Start > Create New Character > Confirm > name > Play. Host: Privacy Public, Create New World, name it, Play, then Space after loading. Guest: Join tab, select the host's world, Join, Space twice after loading. Both players are listed in the pause menu and see each other in the Ark; sticks move/look with the game's native controller support. Pause > Save + Quit on each player. Menus and names need the pointer/keyboard. Shared Ark, mutual avatars, independent controls and normal exits verified; leaving the Ark, building, combat, save reload and external friends untested.",
+  "splitdeck_steam_api_paths": [
+    "LostSkies_Data/Plugins/x86_64/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "LostSkies_Data/Plugins/x86_64/steam_api64.dll",
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "info": "Two players wake up in the same Ark with separate controllers and profiles."
+}

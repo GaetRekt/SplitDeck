@@ -1,0 +1,53 @@
+{
+  "spec_ver": 3,
+  "name": "Medal of Honor: Allied Assault (Linux, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Two players in the same deathmatch: the first player's game hosts it, the second joins it on its own.",
+  "path_gameroot": "",
+  "steam_appid": null,
+  "exec": "game/mohaa_lnx",
+  "args": "+set r_glDriver libGL.so.1 +set r_fullscreen 0 +set r_mode 6 +set ui_console 1 +set name $PROFILE +connect $SERVER",
+  "splitdeck_host_args": "+set r_glDriver libGL.so.1 +set r_fullscreen 0 +set r_mode 6 +set ui_console 1 +set name $PROFILE +set dedicated 0 +set g_gametype 1 +set sv_maxclients 4 +map DM/mohdm1",
+  "env": "LC_ALL=C LD_LIBRARY_PATH=. __GL_ExtensionStringVersion=17700 MESA_EXTENSION_MAX_YEAR=2003",
+  "use_goldberg": false,
+  "max_players": 2,
+  "pause_between_starts": 25,
+  "splitdeck_join": {
+    "protocol": "udp",
+    "port": 12203
+  },
+  "splitdeck_isolated_network": true,
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_fps_limit": 60,
+  "splitdeck_workdir": "game",
+  "splitdeck_game_overlay": true,
+  "splitdeck_console": {
+    "key": "asciitilde",
+    "window": "medal",
+    "close": true,
+    "click": [
+      512,
+      377
+    ],
+    "host": {
+      "delay": 20,
+      "commands": [
+        "join_team allies",
+        "primarydmweapon rifle"
+      ]
+    },
+    "guest": {
+      "delay": 20,
+      "commands": [
+        "join_team allies",
+        "primarydmweapon rifle"
+      ]
+    }
+  },
+  "splitdeck_input_map": "unvanquished",
+  "splitdeck_notes": "Linux port 1.11 (Torrminatorr/LinuxRuleZ package, GameDeck rc884), game/mohaa_lnx started directly; no Steam App ID: choose the game folder once. Qualified on 20 December 2026: the first player's game hosts a deathmatch on DM/mohdm1 (Southern France), the second connects to it on its own (+connect $SERVER, UDP 12203, each player on their own network). SplitDeck opens each console (~, enabled by ui_console 1), clicks its input field and types join_team allies then primarydmweapon rifle: both enter the battle with an M1 Garand, with no menu. The game asks the system for libGL.so, which only exists as libGL.so.1 (r_glDriver). Each controller is translated to keyboard and mouse in its player's window (left stick moves, right stick turns, RT fires). To see the other player: spectator in the console, then E (use) follows them. Quit from the console (quit)."
+}

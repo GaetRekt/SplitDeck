@@ -1,0 +1,35 @@
+{
+  "spec_ver": 3,
+  "name": "Dub Together (network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Online dubbing party game: the first player creates a lobby and copies its code; the second pastes it and joins.",
+  "path_gameroot": "",
+  "exec": "Dub Together/DubTogether.exe",
+  "args": "",
+  "max_players": 4,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_max": [
+    1920,
+    1080
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "Dub Together",
+  "steam_appid": 5020310,
+  "use_goldberg": true,
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_steam_api_paths": [
+    "Dub Together/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "Dub Together/steam_api64.of",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=5020310 SteamGameId=5020310 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b;onlinefix64=d",
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_notes": "SteamRIP « + Online » edition, build 26243484 (GameDeck), Steam app 5020310 (RealAppId of OnlineFix.ini; the Online-Fix layer stays unloaded). SplitDeck's Steam API is isolated per player. Rendered at 1280×800. Qualified on 23 December 2026. Lea: Play, Multiplayer, Create Lobby, Copy Code: SplitDeck shares the code with the other players' clipboards. Tom: Play, Multiplayer, the lobby code field, Ctrl+V, Join: both are listed in the lobby (2/8); Start opens the same clip on both screens, and each player records and moves through the lines on their own. The game needs a microphone that delivers sound (« Your recording was silent » otherwise): on a console both players share its microphone; the test machine used a virtual microphone fed with a tone. Menus answer the mouse once the game window has focus. Leave by ending the session.",
+  "splitdeck_share_clipboard": true
+}

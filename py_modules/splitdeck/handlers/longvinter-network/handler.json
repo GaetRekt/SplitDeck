@@ -1,0 +1,30 @@
+{
+  "spec_ver": 3,
+  "name": "Longvinter (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "path_gameroot": "",
+  "steam_appid": 1635450,
+  "exec": "Longvinter.exe",
+  "args": "-windowed -ResX=$WIDTH -ResY=$HEIGHT",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=480 SteamGameId=480 UMU_ID=0 UMU_USE_STEAM=1 WINEDLLOVERRIDES=onlinefix64=n;steam_api64=n;winmm=n,b",
+  "use_goldberg": false,
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_share_steam_client": true,
+  "splitdeck_workdir": ".",
+  "splitdeck_notes": "Tested Online-Fix 27012026 / menu 1.0, GE11, original source helpers and Steam client shared. Do not substitute the Steam API: that comparison failed EOS_CreateDeviceId before menu. Host Server browser > Host Session, Public off, Co-op on, PVP off, Save settings > Start Session. Wait for the host world, then guest Server browser > Connect by IP > 127.0.0.1:7777. Two distinct server identities, native stick movement, X inventories and Start pauses verified. RT opens a vendor when the pointer targets it; purchase and setup used pointer assistance. Players spawned at different docks: face-to-face interaction/item exchange not tested. Host server Saved is isolated per profile. Quit guest first, then host with red exit button; wait for Closing Server. The test machine needed 5 GiB temporary swap alongside 16 GiB RAM. No swap is configured by this handler. Progression reload, full controller-only UI, other servers and external friends untested.",
+  "info": "Two explorers connect to one locally hosted island.",
+  "splitdeck_profile_dirs": [
+    "Longvinter/Server/Longvinter/Saved"
+  ],
+  "splitdeck_proton_defaults": {
+    "AppData/Local/Longvinter/Saved/Config/Windows/Settings.ini": "[SectionsToSave]\nbCanSaveAllSections=true\nSection=SectionsToSave\n\n[Settings]\nt.MaxFps=30\nr.MotionBlurQuality=0\nsg.AntiAliasingQuality=0\nsg.ShadowQuality=0\nsg.PostProcessQuality=0\nVisual.Rain=0\nVisual.Water=0\nr.BloomQuality=0\n"
+  }
+}

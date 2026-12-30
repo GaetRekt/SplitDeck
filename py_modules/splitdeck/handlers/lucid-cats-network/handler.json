@@ -1,0 +1,35 @@
+{
+  "spec_ver": 3,
+  "name": "Lucid Cats",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Online co-op: the first player picks Host; the second player joins automatically through the Steam invitation.",
+  "path_gameroot": "",
+  "exec": "LucidCats.exe",
+  "args": "-screen-fullscreen 0 -screen-width $WIDTH -screen-height $HEIGHT",
+  "max_players": 4,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_max": [
+    1920,
+    1080
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": ".",
+  "steam_appid": 4778540,
+  "use_goldberg": true,
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_steam_api_paths": [
+    "LucidCats_Data/Plugins/x86_64/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "LucidCats_Data/Plugins/x86_64/steam_api64.dll",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=4778540 SteamGameId=4778540 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b",
+  "splitdeck_steam_lobby_invite": true,
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_notes": "RuTracker edition, build 25787733 (GameDeck), Steam app 4778540 (the folder's steam_appid.txt says 480; SOVEREIGN.ini holds the real ID). Steam API replaced in LucidCats_Data/Plugins/x86_64. Rendered at 1280×800. Qualified on 23 December 2026. The menu has Host only, no Join. Lea picks Host and enters the house; SplitDeck sends Tom the invitation to her Steam lobby and Tom's game joins by itself. Tom's map (Tab) shows both players in the hall, Lea sees Tom's cat in front of her, and each player moves and turns on their own pad. Leave by ending the session."
+}

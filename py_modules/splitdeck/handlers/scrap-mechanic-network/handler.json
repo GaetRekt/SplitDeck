@@ -1,0 +1,31 @@
+{
+  "spec_ver": 3,
+  "name": "Scrap Mechanic (Windows, Creative co-op)",
+  "author": "SplitDeck",
+  "version": "1",
+  "path_gameroot": "",
+  "steam_appid": 387990,
+  "exec": "Release/ScrapMechanic.exe",
+  "args": "",
+  "env": "PROTON_USE_XALIA=0 UMU_ID=0 UMU_USE_STEAM=0 PROTON_USE_WINED3D=1",
+  "use_goldberg": true,
+  "max_players": 2,
+  "pause_between_starts": 15,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "Release",
+  "splitdeck_share_steam_client": false,
+  "splitdeck_input_map": "muck",
+  "splitdeck_input_map_only": true,
+  "splitdeck_notes": "Tested SteamRIP 1.0.6 with GE11, WineD3D and experimental isolated Steam API. Host: Play, Creative, create/load a Flat world; Escape/Start, Invite Friend, then Invite All in overlay. Guest: LB+Y, dismiss warning, right-click host row and select Accept Game Invite, then close overlay. Avoid double-click/Chat: this emulator build asserts in its chat widget. Let pointer hover before clicking. Sticks move/look, A jumps, D-pad Up selects block slot3, RT places, Start pauses; menus/invitation require pointer assistance. Two players, replicated blocks and normal exits verified. Exit world, confirm, then Exit Game and confirm; if host leaves first, acknowledge guest Connection lost. Survival, advanced machines, fresh-profile full replay, shared save reload and external friends untested.",
+  "splitdeck_steam_api_paths": [
+    "Release/steam_api64.dll"
+  ],
+  "splitdeck_steam_api_variant": "experimental",
+  "splitdeck_steam_overlay": true,
+  "info": "Two isolated builders share one Creative world."
+}

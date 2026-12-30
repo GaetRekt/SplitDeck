@@ -1,0 +1,33 @@
+{
+  "spec_ver": 3,
+  "name": "Heretic: Shadow of the Serpent Riders (Linux, LAN)",
+  "version": "1",
+  "path_gameroot": "",
+  "exec": "game/hheretic-gl",
+  "steam_appid": 2390,
+  "splitdeck_workdir": ".",
+  "args": "-iwad \"$GAMEDIR/game/heretic.wad\" -window -width $WIDTH -height $HEIGHT -config \"$PROFILEDIR/home/.config/heretic/default.cfg\" -extraconfig \"$PROFILEDIR/home/.config/heretic/chocolate.cfg\" -connect $SERVER -nomusic",
+  "splitdeck_host_args": "-iwad \"$GAMEDIR/game/heretic.wad\" -window -width $WIDTH -height $HEIGHT -config \"$PROFILEDIR/home/.config/heretic/default.cfg\" -extraconfig \"$PROFILEDIR/home/.config/heretic/chocolate.cfg\" -privateserver -port $SERVER_PORT -nodes 2 -warp 1 1 -skill 2 -nomusic",
+  "splitdeck_join": {
+    "protocol": "udp",
+    "port": 2342
+  },
+  "splitdeck_isolated_network": true,
+  "splitdeck_render_size": [
+    960,
+    600
+  ],
+  "max_players": 2,
+  "pause_between_starts": 7,
+  "splitdeck_profile_defaults": {
+    ".config/heretic/default.cfg": "use_joystick 1\njoyb_fire 0\njoyb_strafe -1\njoyb_speed -1\njoyb_use 1\n",
+    ".config/heretic/chocolate.cfg": "fullscreen 0\nwindow_width 960\nwindow_height 600\nplayer_name \"$PROFILE\"\nuse_gamepad 1\njoystick_guid \"030000005e0400008e02000014010000\"\njoystick_index 0\nuse_analog 1\njoystick_x_axis 2\njoystick_y_axis 1\njoystick_strafe_axis 0\njoystick_look_axis 3\njoyb_menu_activate 6\njoyb_useartifact 2\nshow_endoom 0\n"
+  },
+  "env": "SDL_RENDER_DRIVER=software",
+  "splitdeck_keep_window": true,
+  "author": "SplitDeck",
+  "splitdeck_native_engine": "chocolate-heretic",
+  "splitdeck_gamedeck_executable": "start",
+  "info": "Uses the full GameDeck IWAD with Chocolate Heretic, then starts and joins a private co-op game.",
+  "splitdeck_notes": "GameDeck Linux 1.3. Requires the system Chocolate Heretic 3.1.1 engine. Both seats join episode 1 map 1 automatically, with native sticks, A to fire and B to use. Start opens the menu. Quit Game and A close each seat. The local software renderer keeps both instances stable. The bundled HHeretic executable does not implement network play."
+}

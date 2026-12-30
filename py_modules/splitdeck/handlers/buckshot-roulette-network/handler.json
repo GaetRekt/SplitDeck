@@ -1,0 +1,25 @@
+{
+  "spec_ver": 3,
+  "name": "Buckshot Roulette (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Two distinct local players at one table with separate controller pointers.",
+  "path_gameroot": "",
+  "exec": "Buckshot Roulette.exe",
+  "args": "--windowed --resolution $WIDTHx$HEIGHT",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=480 SteamGameId=480 WINEDLLOVERRIDES=onlinefix64=n;steam_api64=n;steamoverlay64=n UMU_ID=0 UMU_USE_STEAM=0",
+  "steam_appid": 2835570,
+  "use_goldberg": true,
+  "max_players": 2,
+  "pause_between_starts": 8,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": false,
+  "splitdeck_notes": "Windows 2.2.0.6 tested (menu displays 2.2.0). Multiplayer: host table, guest Search For Lobbies \u2192 Join; host Start Game. Left stick moves the pointer, right stick fine adjustment, A/RT click during gameplay; use RT to click menu buttons because native A can change their focus. Take an item from the box, then click a free outlined table slot to place it; clicking the floating item does not place it. Click shotgun then opponent to shoot. Start uses the native pause menu. Disconnect \u2192 Yes, Return to main menu \u2192 Exit. Two players only; no external DeckLink join qualified.",
+  "splitdeck_input_map": "buckshot"
+}

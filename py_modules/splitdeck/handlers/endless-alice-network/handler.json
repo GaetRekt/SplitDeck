@@ -1,0 +1,35 @@
+{
+  "spec_ver": 3,
+  "name": "Endless Alice",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Online co-op: the first player picks NewGame and Start the game in the team room; the second player joins the team automatically and presses Ready first.",
+  "path_gameroot": "",
+  "exec": "EndlessAlice/Binaries/Win64/EndlessAlice-Win64-Shipping.exe",
+  "args": "-windowed -ResX=$WIDTH -ResY=$HEIGHT",
+  "max_players": 4,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_max": [
+    1920,
+    1080
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "EndlessAlice/Binaries/Win64",
+  "steam_appid": 1425000,
+  "use_goldberg": true,
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_steam_api_paths": [
+    "Engine/Binaries/ThirdParty/Steamworks/Steamv153/Win64/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "Engine/Binaries/ThirdParty/Steamworks/Steamv153/Win64/steam_api64.dll",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=1425000 SteamGameId=1425000 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b",
+  "splitdeck_steam_join_lobby": true,
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_notes": "RuTracker edition 0.2.11 (GameDeck), Steam app 1425000. Unreal Engine: EndlessAlice/Binaries/Win64/EndlessAlice-Win64-Shipping.exe started directly. Rendered at 1280×800. Qualified on 23 December 2026. The first NewGame offers the teaching stage (No, then Yes). Lea: NewGame opens the team room; Tom's instance waits for her Steam lobby and joins the team by itself (Duo). Tom presses Ready, Lea Start the game. The first start may end on « Connection timed out » for Tom while the host loads; Return to Game then a second start brings both into stage 1-1 Borderwatch Haven: each player sees the other by name, the same enemies and minimap, and each moves with their own pad. Leave by ending the session."
+}

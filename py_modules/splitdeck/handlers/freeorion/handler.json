@@ -1,0 +1,20 @@
+{
+  "spec_ver": 3,
+  "name": "FreeOrion (Linux)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "FreeOrion0.5.1.2 native Linux; bind /usr/games/freeorion. Network multiplayer, one empire and isolated profile per player.",
+  "path_gameroot": "",
+  "exec": "freeorion",
+  "args": "--setup.multiplayer.player.name $PROFILE --setup.empire.name $PROFILE",
+  "env": "",
+  "use_goldberg": false,
+  "max_players": 2,
+  "pause_between_starts": 4,
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_input_map": "torchlight2",
+  "splitdeck_notes": "Multi Player: first player hosts, second joins localhost (TCP12346; LAN discovery UDP12345). Choose distinct empire names and colours, then both Accept. Sticks move pointer, A selects and B orders; use the top-left Turn button when orders are ready. Private trial: independent planet focus and scout movement, shared turns1\u20133 and autosaves. Top-right menu > Exit to Menu > Yes; then Exit at title. Leaving a two-human match also ended the other client\u2019s match in this version. Save reload, long campaigns and external DeckLink joins unverified. Keyboard may be needed for setup; complete controller-only setup unverified."
+}

@@ -1,0 +1,23 @@
+{
+  "spec_ver": 3,
+  "name": "BOKURA (Windows, online co-op)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "BOKURA 1.1.1, source build 24012024. Two networked characters, independent movement and jumps in the first forest, checkpoint restart and native exits verified.",
+  "path_gameroot": "",
+  "exec": "BOKURA.exe",
+  "args": "",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=480 SteamGameId=480 WINEDLLOVERRIDES=onlinefix64=n;steam_api64=n;steamoverlay64=n;winmm=n,b",
+  "steam_appid": 1801110,
+  "use_goldberg": false,
+  "splitdeck_share_steam_client": true,
+  "max_players": 2,
+  "pause_between_starts": 8,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_notes": "Requires the compatible 1.1.1 multiplayer edition and its managed launch dependencies; a generic Steam edition has not been tested. Create a room with the house icon, enter its code on player 2 and use the same region. Initial terms and a one-time native notice may need pointer/keyboard focus. Left stick moves, A jumps or confirms, RB triggers grab (puzzle interaction not qualified), Start opens the menu. Saves belong to each private Proton profile and the player pair. Leaving either client ends this two-player-only game for the partner. Online service required; no offline LAN or external DeckLink join qualified."
+}

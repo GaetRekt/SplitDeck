@@ -1,0 +1,26 @@
+{
+  "spec_ver": 3,
+  "name": "Zort (Windows, LAN)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Two isolated instances join the native LAN game.",
+  "path_gameroot": "",
+  "steam_appid": 3121110,
+  "exec": "Zort.exe",
+  "args": "-screen-fullscreen 0 -screen-width $WIDTH -screen-height $HEIGHT",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=3121110 SteamGameId=3121110 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n",
+  "use_goldberg": true,
+  "max_players": 2,
+  "pause_between_starts": 8,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_overlay": false,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_input_map": "muck",
+  "splitdeck_notes": "Windows 0.3.4 observed. Host: Host Game, then the separate LAN Host Game button at the upper right (the text above mentions IP and port 7777). Guest: Join Game, enter 127.0.0.1 in the IP field at upper right and Join Game. Setup needs keyboard/pointer. Keep Normal difficulty for the first zone; higher modes require prior completion. Left stick moves, right stick controls the view/cursor, A jumps, B crouches, X interacts, LB runs, RT clicks, Start opens pause. Private diagnostic reached the shared starting cabin, reciprocal avatars and difficulty lever interaction. The supplied handler then entered Zortmagna in Normal mode, with separate movement/views, reciprocal avatars and normal exits. Supplied API uses the same default display name for both players; LAN connections remain separate. Online lobbies, voice, completed objectives, save reload and remote guests remain unverified. Quit Game then Yes exits each instance normally."
+}

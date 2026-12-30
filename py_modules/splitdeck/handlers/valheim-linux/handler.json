@@ -1,0 +1,20 @@
+{
+  "spec_ver": 3,
+  "name": "Valheim (Linux GameDeck)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Two native Linux clients. Tested with the GameDeck Linux 1.0.21 edition; host a world without crossplay and join through Friends.",
+  "path_gameroot": "~/Games/Valheim/game",
+  "steam_appid": 892970,
+  "exec": "valheim.x86_64",
+  "args": "-force-glcore -screen-fullscreen 0 -screen-width $WIDTH -screen-height $HEIGHT",
+  "env": "LC_ALL=C SteamAppId=892970 SteamGameId=892970",
+  "use_goldberg": false,
+  "max_players": 2,
+  "pause_between_starts": 10,
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_notes": "Linux 1.0.21 tested on the test machine: separate native controllers, shared world and attacks, guest logout followed by host logout. Create one character per profile; host enables Start Server, disables Crossplay and chooses a password. Guest selects Join Game > Friends, the host world, then enters its password. Direct IP joining was not successful in this edition. Names/passwords required keyboard or pointer. Save data stays in each profile. Windows, other editions and external DeckLink joins unverified."
+}

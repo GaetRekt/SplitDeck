@@ -1,0 +1,26 @@
+{
+  "spec_ver": 3,
+  "name": "Golf Gang (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "path_gameroot": "",
+  "exec": "Golf Gang.exe",
+  "args": "",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=1151050 SteamGameId=1151050 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n",
+  "steam_appid": 1151050,
+  "use_goldberg": true,
+  "splitdeck_share_steam_client": false,
+  "max_players": 2,
+  "pause_between_starts": 8,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    960,
+    600
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_steam_api_paths": [
+    "Golf Gang_Data/Plugins/x86_64/steam_api64.dll"
+  ],
+  "info": "Two separate golf balls on the same network course.",
+  "splitdeck_notes": "Tested SteamRIP 1.0, GE11, regular Steam API. Host: Multiplayer > Create Game > Sunny Suburbs, enable Visible in Public Lobby Browser. Guest: Multiplayer > Lobby Browser > select host > Connect > Ready. Host: Start. Right stick aims; hold RT, move right stick down, release RT to shoot. Start opens pause. Guest: Exit Game twice, Back, Exit twice. Host: End Game twice, Cancel > Close Lobby, Back, Exit twice. Menus may need pointer. Two shots per player on Hole 1 verified; complete courses, progression, other editions and external DeckLink joins untested."
+}

@@ -1,0 +1,25 @@
+{
+  "spec_ver": 3,
+  "name": "OpenSpades (Windows)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Official OpenSpades0.1.3 client and separately installed piqueserver1.4.2.",
+  "exec": "OpenSpades.exe",
+  "args": "aos://$SERVER v=0.75",
+  "env": "",
+  "use_goldberg": false,
+  "max_players": 2,
+  "pause_between_starts": 5,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_input_map": "openspades",
+  "splitdeck_join": {
+    "protocol": "udp",
+    "port": 32887
+  },
+  "splitdeck_server": "python3 \"$HANDLERDIR/server.py\"",
+  "splitdeck_notes": "Requires piqueserver in PATH or ~/.local/bin/piqueserver, installed separately. Private local server, no public listing. Choose a team, weapon, Spawn; two clients on classicgen, separate movement/aim/fire and blocks placed with pad. A jump, X reload, RT fire, LT alternate/place, D-pad tools1\u20134, Start menu. Disconnect closes the auto-connected client; last player stops server. Setup and player name still use native menus. External DeckLink joins and full match unverified."
+}

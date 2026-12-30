@@ -1,0 +1,20 @@
+{
+  "spec_ver": 3,
+  "name": "EmptyEpsilon (Linux)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Official EE-2024.12.08 Linux portable DEB extraction; bind usr/local/bin/EmptyEpsilon.",
+  "exec": "bin/EmptyEpsilon",
+  "splitdeck_workdir": "share/emptyepsilon",
+  "args": "fullscreen=0 username=$PROFILE instance_name=$PROFILE",
+  "env": "",
+  "use_goldberg": false,
+  "max_players": 2,
+  "pause_between_starts": 4,
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_input_map": "torchlight2",
+  "splitdeck_notes": "Host Start server with master listing off, choose a scenario, then start it. Guest Start client to127.0.0.1. Select the same ship, choose separate stations such as Helms and Weapons, Ready, then host Unpause. Sticks move pointer, A operates station controls/B cancels, Start returns to ship selection. Guest Disconnect/Quit; host Scenario selection/Close/Close/Quit. Native window fits its screen; manual pointer/menu setup required. TCP35666 session and UDP35666 discovery observed, no automatic DeckLink join. Supplied replay passed with fresh names: shared Basic Battle, separate Helms/Weapons stations, thrust/heading and missile loading, native clean exits. If TCP35666 is busy, wait for it to become free and restart; this edition may exit with code0 on bind failure. No battle victory, save reload or external guest verified."
+}

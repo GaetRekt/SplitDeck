@@ -1,0 +1,36 @@
+{
+  "spec_ver": 3,
+  "name": "Goblin Company (network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Steam lobby game: the first player starts a new game; the second player's game joins it by itself.",
+  "path_gameroot": "",
+  "exec": "Goblin Company/GoblinCompany/Binaries/Win64/GoblinCompany-Win64-Shipping.exe",
+  "args": "-windowed -ResX=$WIDTH -ResY=$HEIGHT",
+  "max_players": 4,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_max": [
+    1920,
+    1080
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "Goblin Company/GoblinCompany/Binaries/Win64",
+  "steam_appid": 3864450,
+  "use_goldberg": true,
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_steam_api_paths": [
+    "Goblin Company/Engine/Binaries/ThirdParty/Steamworks/Steamv161/Win64/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "Goblin Company/Engine/Binaries/ThirdParty/Steamworks/Steamv161/Win64/steam_api64.dll",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=3864450 SteamGameId=3864450 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b;onlinefix64=d",
+  "splitdeck_steam_join_lobby": true,
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_input_map": "lockdown",
+  "splitdeck_notes": "Online-Fix edition (GameDeck) 1.0.3, Steam app 3864450, Unreal Engine. Qualified on 21 December 2026 with SplitDeck's Steam API isolated per player. Unreal refuses 1280x400, hence the 1280x800 render scaled into each half. The game reads keyboard and mouse only, hence the lockdown mapping. Lea selects New Game and lands in the Training Camp; SplitDeck waits for her Steam lobby and starts Tom's game with +connect_lobby: Tom appears in the same camp and sees Lea's character name. Each controller moves its own goblin. Leave from the pause menu (guest first)."
+}

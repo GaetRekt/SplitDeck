@@ -1,0 +1,31 @@
+{
+  "spec_ver": 3,
+  "name": "Paranormal Cleanup (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Online co-op cleaning horror: the first player opens Host Game, keeps the lobby Open and presses Create Lobby; the second player starts straight in the host's lobby. Both stand in the company office before the first job. The game reads the mouse and keyboard.",
+  "path_gameroot": "",
+  "exec": "aCleaningHorror/Binaries/Win64/aCleaningHorror-Win64-Shipping.exe",
+  "args": "-windowed -ResX=$WIDTH -ResY=$HEIGHT",
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "aCleaningHorror/Binaries/Win64",
+  "steam_appid": 2197890,
+  "use_goldberg": true,
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_steam_api_paths": [
+    "Engine/Binaries/ThirdParty/Steamworks/Steamv151/Win64/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "Engine/Binaries/ThirdParty/Steamworks/Steamv151/Win64/steam_api64.dll",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=2197890 SteamGameId=2197890 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b",
+  "splitdeck_steam_join_lobby": true,
+  "splitdeck_render_size": [
+    1280,
+    720
+  ],
+  "splitdeck_notes": "FitGirl build 1.0.0d (Unreal Engine 4, GameDeck), Steam app 2197890. Qualified on 25 December 2026. Rendered at 1280×720. Lea: click the title, Host Game › Lobby Mode Open › Create Lobby. Tom starts with +connect_lobby once the lobby exists and appears in the same office (« Lea / Tom » listed on both screens, job « Granny's House »). Lea turns and sees Tom's character beside her while Tom's view stays still; Tom turns and sees Lea facing him. Leave by ending the session. Four players and remote friends untested."
+}

@@ -1,0 +1,31 @@
+{
+  "spec_ver": 3,
+  "name": "Saints Row: The Third (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "The whole campaign for two, each player in a network of their own on the console.",
+  "path_gameroot": "",
+  "steam_appid": 55230,
+  "exec": "Saints Row the Third/SaintsRowTheThird.exe",
+  "args": "",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=55230 SteamGameId=55230 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api=n;winmm=b",
+  "use_goldberg": true,
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "Saints Row the Third",
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_api_paths": [
+    "Saints Row the Third/steam_api.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "Saints Row the Third/steam_api_o.dll",
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_isolated_network": true,
+  "splitdeck_notes": "Online-Fix edition The Full Package (32-bit; GameDeck rc844). The game listens on the fixed UDP port 4200, which two instances cannot share: each player runs in a network of their own (splitdeck_isolated_network, slirp4netns downloaded on first use), found by the automatic setup after the players answered \u00ab apart \u00bb. Native controllers. Host: CO-OP CAMPAIGN > LAN GAME > NEW GAME, difficulty, brightness, then wait. Guest: CO-OP CAMPAIGN > LAN GAME > FIND GAME, select the host, Create new character. The host accepts the join request, then START CO-OP GAME: both players are in the same opening mission."
+}

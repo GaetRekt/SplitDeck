@@ -1,0 +1,36 @@
+{
+  "spec_ver": 3,
+  "name": "Funnel Runners (network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Online co-op: the first player creates a session; the second starts on her lobby and joins it on his own.",
+  "path_gameroot": "",
+  "exec": "Funnel Runners/StormEscape/Binaries/Win64/StormEscape-Win64-Shipping.exe",
+  "args": "-windowed -ResX=$WIDTH -ResY=$HEIGHT -ExecCmds=\"sg.ResolutionQuality 50,sg.ViewDistanceQuality 0,sg.AntiAliasingQuality 0,sg.ShadowQuality 1,sg.PostProcessQuality 0,sg.TextureQuality 0,sg.EffectsQuality 0,sg.FoliageQuality 0\"",
+  "max_players": 4,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_max": [
+    1920,
+    1080
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "Funnel Runners/StormEscape/Binaries/Win64",
+  "steam_appid": 3712080,
+  "use_goldberg": true,
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_steam_api_paths": [
+    "Funnel Runners/StormEscape/Binaries/Win64/steam_api64.dll",
+    "Funnel Runners/Engine/Binaries/ThirdParty/Steamworks/Steamv157/Win64/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "Funnel Runners/StormEscape/Binaries/Win64/steam_api64.dll",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=3712080 SteamGameId=3712080 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b;onlinefix64=d;directml=d DXVK_CONFIG=dxgi.maxDeviceMemory=1024;dxgi.maxSharedMemory=1024;dxvk.maxMemoryBudget=3396",
+  "splitdeck_steam_join_lobby": true,
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_notes": "SteamRIP « + Co-op » edition, build 24288055 (GameDeck, Unreal Engine 5, project StormEscape), Steam app 3712080 (game library). The Online-Fix layer stays unloaded (onlinefix64=d) and SplitDeck's Steam API is isolated per player. Low settings with UE5 shadows at 1, rendered at 1280×800; two players use about 7 GB of video memory. Qualified on 23 December 2026. The first start compiles about 3 100 shaders (a few minutes) and shows the privacy notice (I Understand) and an intro (hold Space to skip). Lea: Play, a session name of three letters or more, +, Create Session: she starts in the crew truck. The guest, waiting for her lobby, starts on it and appears in the same truck as Employee #2 without any menu. Each screen shows the other player and each player looks around with their own controller. Menus answer the mouse once the game window has focus. Leave by ending the session."
+}

@@ -1,0 +1,28 @@
+{
+  "spec_ver": 3,
+  "name": "MegaGlest (Linux packages)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "MegaGlest 3.13.0 and megapack data required. Native clients and private LAN dedicated server.",
+  "path_gameroot": "/usr/games",
+  "exec": "megaglest",
+  "args": "--resolution=$WIDTHx$HEIGHT --connect=$SERVER",
+  "env": "",
+  "use_goldberg": false,
+  "max_players": 2,
+  "pause_between_starts": 4,
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_input_map": "torchlight2",
+  "splitdeck_profile_defaults": {
+    ".megaglest/glestuser.ini": "Windowed=true\nNetPlayerName=$PROFILE\n"
+  },
+  "splitdeck_join": {
+    "protocol": "tcp",
+    "port": 61357
+  },
+  "splitdeck_server": "/usr/games/megaglest --headless-server-mode=lan,vps,exit --use-ports=61357,61357,61358",
+  "splitdeck_notes": "Two players tested in Conflict with separate worker selection and movement orders. Clients connect automatically. Each cycles readiness to Ready, then the first client selects Play now. Sticks move cursor, A selects, B gives context orders, Start opens menu. Exit Current Game > Yes, Exit on results, then Exit on title. The computer takes over a disconnected player; the other client can continue. The dedicated server exits after the last client leaves. Saves, full matches, more players and external DeckLink joins unverified."
+}

@@ -1,0 +1,33 @@
+{
+  "spec_ver": 3,
+  "name": "Dark Deception: Monsters & Mortals (Windows, Steam)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Both players control different characters in the same private Shard Mayhem match.",
+  "path_gameroot": "",
+  "exec": "Dark Deception Monsters & Mortals/DD_MnM/Binaries/Win64/DD_MnM-Win64-Shipping.exe",
+  "args": "-windowed -ResX=$WIDTH -ResY=$HEIGHT",
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    960,
+    600
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "Dark Deception Monsters & Mortals/DD_MnM/Binaries/Win64",
+  "steam_appid": 1266690,
+  "use_goldberg": true,
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_steam_api_paths": [
+    "Dark Deception Monsters & Mortals/Engine/Binaries/ThirdParty/Steamworks/Steamv146/Win64/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "Dark Deception Monsters & Mortals/Engine/Binaries/ThirdParty/Steamworks/Steamv146/Win64/steam_api64.of",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=1266690 SteamGameId=1266690 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b;onlinefix64=d",
+  "splitdeck_steam_auto_send_invite": true,
+  "splitdeck_steam_auto_accept_invite": true,
+  "splitdeck_notes": "GameDeck 1.6.5.1. Host: Friend Play, Host Game, Monkey Business, Shard Mayhem, Create Game. Guest: Friend Play, Enter Code.",
+  "splitdeck_gamedeck_executable": "Dark Deception Monsters & Mortals/DD_MnM.exe"
+}

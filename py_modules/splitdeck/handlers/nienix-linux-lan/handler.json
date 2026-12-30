@@ -1,0 +1,21 @@
+{
+  "spec_ver": 3,
+  "name": "Nienix: Cosmic Warfare (Linux, LAN)",
+  "version": "1",
+  "path_gameroot": "",
+  "exec": "game/Nienix",
+  "splitdeck_workdir": "game",
+  "steam_appid": 1332760,
+  "max_players": 2,
+  "pause_between_starts": 6,
+  "splitdeck_render_size": [
+    1280,
+    720
+  ],
+  "splitdeck_fps_limit": 45,
+  "splitdeck_isolated_network": true,
+  "splitdeck_game_overlay": true,
+  "author": "SplitDeck",
+  "info": "Create a Private game. On the other seat, open Join game > IP, add 10.77.0.11:22222 and turn off Use Master Server.",
+  "splitdeck_notes": "GameDeck Linux 1.099 build 79389. Each seat writes its game settings and character saves to a private copy. Create game > Private > Arena on the host. Join game > IP > Add server on the guest. Keep the port at 22222, turn off Use Master Server, and select the host and a character. Native controllers steer, boost and fire independently. Save, disconnect and exit from each seat."
+}

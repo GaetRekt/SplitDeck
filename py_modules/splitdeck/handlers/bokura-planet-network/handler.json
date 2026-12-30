@@ -1,0 +1,23 @@
+{
+  "spec_ver": 3,
+  "name": "BOKURA: planet (Windows, online co-op)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "BOKURA: planet 2.0.1. Two players share Stage A with independent movement, jumps and native exits verified.",
+  "path_gameroot": "",
+  "exec": "BOKURA_PLANET.exe",
+  "args": "",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=480 SteamGameId=480 WINEDLLOVERRIDES=onlinefix64=n;steam_api64=n;steamoverlay64=n;winmm=n,b",
+  "steam_appid": 3126150,
+  "use_goldberg": false,
+  "splitdeck_share_steam_client": true,
+  "max_players": 2,
+  "pause_between_starts": 8,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_notes": "Requires the tested 2.0.1 multiplayer edition and its original managed launch dependencies; generic Steam editions are untested. Create a room, enter its code on player 2 and select the same region. Initial terms and code entry may need pointer/keyboard assistance. Both players confirm dialogue with A. Left stick moves, A jumps/confirms, Start opens individual options. Saves belong to the pair and private profiles. Leaving either client ends the two-player session. Online service required; no offline LAN or external DeckLink joining qualified."
+}

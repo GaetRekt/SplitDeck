@@ -1,0 +1,33 @@
+{
+ "spec_ver": 3,
+ "name": "Krampus is Home (Windows, network)",
+ "author": "SplitDeck",
+ "version": "1",
+ "info": "Co-op through Photon rooms on SplitDeck's local Photon server, with SplitDeck's Steam API isolated per player. Menus move with the left stick. The first player opens Multiplayer, Custom Match (or Quick Match); the second opens Multiplayer, Quick Match and lands in the same room. Each player opens Character Selection, picks with A, then Ready (A toggles it); the match starts at the end of the countdown.",
+ "path_gameroot": "",
+ "exec": "Krampus is Home/Krampus is Home.exe",
+ "args": "-screen-fullscreen 0 -screen-width $WIDTH -screen-height $HEIGHT",
+ "max_players": 4,
+ "pause_between_starts": 12,
+ "splitdeck_proton": "GE-Proton11-12-x86_64",
+ "splitdeck_render_max": [
+  1920,
+  1080
+ ],
+ "splitdeck_fps_limit": 30,
+ "splitdeck_workdir": "Krampus is Home",
+ "steam_appid": 839420,
+ "use_goldberg": true,
+ "splitdeck_share_steam_client": false,
+ "splitdeck_steam_allow_internet": true,
+ "splitdeck_steam_overlay": true,
+ "splitdeck_steam_unknown_stats": true,
+ "splitdeck_steam_api_paths": [
+  "Krampus is Home/Krampus is Home_Data/Plugins/steam_api64.dll"
+ ],
+ "splitdeck_steam_interfaces_source": "Krampus is Home/Krampus is Home_Data/Plugins/steam_api64.dll",
+ "env": "PROTON_USE_XALIA=0 SteamAppId=839420 SteamGameId=839420 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b;onlinefix64=d",
+ "splitdeck_photon_server": true,
+ "splitdeck_min_height": 540,
+ "splitdeck_notes": "Online-Fix edition 1.2.0 (GameDeck), Steam app 839420. Qualified on 28 December 2026 by the automatic setup's first choice: both players in the same Quick Match room, then in the same house, each controller turning and moving its own view. The session stops in 6 s."
+}

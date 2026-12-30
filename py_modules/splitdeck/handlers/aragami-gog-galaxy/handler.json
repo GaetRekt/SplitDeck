@@ -1,0 +1,28 @@
+{
+  "spec_ver": 3,
+  "name": "Aragami (GOG, Galaxy multiplayer)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "GOG edition: Galaxy sign-in through UniverseLAN and its server on the console, no GOG account; co-op rooms on the publisher's Photon cloud.",
+  "path_gameroot": "",
+  "exec": "Aragami.exe",
+  "args": "-screen-fullscreen 0 -screen-width $WIDTH -screen-height $HEIGHT",
+  "env": "PROTON_USE_XALIA=0",
+  "steam_appid": 280160,
+  "use_goldberg": false,
+  "splitdeck_share_steam_client": false,
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_render_max": [
+    1920,
+    1080
+  ],
+  "splitdeck_min_height": 540,
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": ".",
+  "splitdeck_galaxy_lan": [
+    "Galaxy64.dll",
+    "Aragami_Data/Plugins/Galaxy64.dll"
+  ],
+  "splitdeck_notes": "Tested with GOG 1.09 Collector's Edition (Galaxy SDK 1.121.2), 28/12/2026. Player 1: Story > Multiplayer > Host, then switch the room to Public. Player 2: Story > Multiplayer > Join: both names show in the room. Ready on both starts Chapter I together; each controller moves its own shadow. Invite opens Galaxy's overlay, which does not exist here: use Public."
+}

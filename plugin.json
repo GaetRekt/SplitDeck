@@ -1,0 +1,19 @@
+{
+  "name": "SplitDeck",
+  "author": "SplitDeck Contributors",
+  "flags": [],
+  "api_version": 2,
+  "publish": {
+    "tags": [
+      "decky-plugin",
+      "steam-deck",
+      "splitscreen",
+      "multiplayer",
+      "couch-coop",
+      "controller"
+    ],
+    "description": "Local multiplayer from Steam Game Mode: isolated game instances or built-in shared-screen modes, with one controller per player."
+  },
+  "version": "0.3.328",
+  "main": "dist/index.js"
+}

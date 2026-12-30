@@ -1,0 +1,22 @@
+{
+  "spec_ver": 3,
+  "name": "SiN Gold (Linux, LAN)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Two native controllers and automatic connection to the Midnight map over an isolated LAN.",
+  "path_gameroot": "",
+  "exec": "game/sin",
+  "splitdeck_gamedeck_executable": "start",
+  "steam_appid": 1313,
+  "splitdeck_workdir": "game",
+  "args": "+set vid_fullscreen 0 +set in_joystick 1 +set name $PROFILE +connect $SERVER_HOST",
+  "splitdeck_host_args": "+set vid_fullscreen 0 +set in_joystick 1 +set name $PROFILE +set public 0 +set deathmatch 1 +set maxclients 2 +map biodm",
+  "env": "LC_ALL=C SDL_VIDEODRIVER=x11 LD_LIBRARY_PATH=\"$GAMEDIR/game/lib\"",
+  "splitdeck_game_overlay": true,
+  "splitdeck_isolated_network": true,
+  "splitdeck_render_size": [960, 600],
+  "splitdeck_fps_limit": 30,
+  "pause_between_starts": 8,
+  "max_players": 2,
+  "splitdeck_notes": "GameDeck Linux build 4793319. The host starts Midnight and the guest joins automatically. Use the left stick to move, the right stick to look, and RT to shoot. Press the console key and enter quit if the main menu's Quit button is inaccessible."
+}

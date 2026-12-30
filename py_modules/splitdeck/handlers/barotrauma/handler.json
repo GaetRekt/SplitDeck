@@ -1,0 +1,22 @@
+{
+  "spec_ver": 3,
+  "name": "Barotrauma (Windows, private LAN)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Windows 1.13.4.0 with a separate dedicated server. Two crew members, independent movement, cabinet and reactor interaction, replicated power and native exits tested.",
+  "path_gameroot": "",
+  "steam_appid": 602960,
+  "exec": "Barotrauma/Barotrauma.exe",
+  "args": "-skipintro",
+  "env": "PROTON_USE_XALIA=0",
+  "use_goldberg": true,
+  "max_players": 2,
+  "pause_between_starts": 8,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [1280, 800],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "Barotrauma",
+  "splitdeck_profile_dirs": ["Barotrauma"],
+  "splitdeck_input_map": "muck",
+  "splitdeck_notes": "Requires a matching dedicated server, configured separately with IsPublic=false, EnableUPnP=false and RequireAuthentication=false for private LAN. Link Barotrauma.exe inside a folder named Barotrauma. Each profile copies this entire folder: allow space for two copies. Join through Server Browser > Direct Join using the server address and port; names/password need text input. Left stick moves, right stick aims/moves the pointer, RT clicks/interacts, X repairs with a suitable tool, Start closes an interaction or opens the menu. Separate local Steam identities are required by the tested configuration. Shared Steam-client trial froze one client; this configuration completed a short sandbox round. No automatic server setup, campaign-save qualification or DeckLink external join."
+}

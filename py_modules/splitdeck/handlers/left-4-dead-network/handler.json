@@ -1,0 +1,36 @@
+{
+  "spec_ver": 3,
+  "name": "Left 4 Dead (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Two survivors in the same campaign: the first player's game hosts No Mercy, the second joins it on its own.",
+  "path_gameroot": "",
+  "steam_appid": 500,
+  "exec": "left4dead.exe",
+  "args": "-game left4dead -novid -windowed -noborder -w $WIDTH -h $HEIGHT +name $PROFILE +connect $SERVER",
+  "splitdeck_host_args": "-game left4dead -novid -windowed -noborder -w $WIDTH -h $HEIGHT +name $PROFILE +sv_lan 1 +maxplayers 4 +map l4d_hospital01_apartment",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=500 SteamGameId=500 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api=n",
+  "use_goldberg": true,
+  "max_players": 2,
+  "pause_between_starts": 60,
+  "splitdeck_join": {
+    "protocol": "udp",
+    "port": 27015
+  },
+  "splitdeck_join_lan": true,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": ".",
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_api_paths": [
+    "bin/steam_api.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "bin/steam_api_o.dll",
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_notes": "Online-Fix edition 31012022 (Source, 32-bit left4dead.exe; GameDeck rc844) tested with GE11 and the isolated 32-bit Steam API (bin/steam_api.dll, interfaces from bin/steam_api_o.dll; App ID 500 from bin/cream_api.ini). The first player's game hosts No Mercy (+sv_lan 1 +maxplayers 4 +map l4d_hospital01_apartment), the second player's game connects on its own (+connect to the console's LAN address) a minute later. Both survivors are listed on both screens, the bots fill the other two places; a player left alone goes idle, the next press takes the survivor back. Native gamepad support not checked."
+}

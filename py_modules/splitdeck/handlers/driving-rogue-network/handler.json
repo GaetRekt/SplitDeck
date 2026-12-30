@@ -1,0 +1,30 @@
+{
+  "spec_ver": 3,
+  "name": "Driving Rogue (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Online co-op roguelite racing: each player first plays the driving tutorial once (Play). Then the first player opens Play › Multiplayer › Create › OK; the second opens Play › Multiplayer and joins the host's lobby; both Set Ready and race on the same road.",
+  "path_gameroot": "",
+  "exec": "Driving.Rogue.v1.0.1f5/Driving Rogue.exe",
+  "args": "-screen-fullscreen 0 -screen-width $WIDTH -screen-height $HEIGHT",
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_max": [
+    1920,
+    1080
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "Driving.Rogue.v1.0.1f5",
+  "steam_appid": 3088700,
+  "use_goldberg": true,
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_steam_api_paths": [
+    "Driving.Rogue.v1.0.1f5/Driving Rogue_Data/Plugins/x86_64/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "Driving.Rogue.v1.0.1f5/Driving Rogue_Data/Plugins/x86_64/steam_settings/steam_interfaces.txt",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=3088700 SteamGameId=3088700 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b",
+  "splitdeck_notes": "RuTracker 1.0.1f5 (Unity, GameDeck), Steam app 3088700. Qualified on 24 December 2026. Multiplayer only opens once the player has finished the driving tutorial (seven short lessons, Play from the garage); an earlier pass stopped there. The game answers the keyboard and the pad. After the tutorial: Play shows Single Player and Multiplayer; Lea: Multiplayer › Create › OK (« Lea's Lobby »); Tom: Multiplayer lists « Lea's Lobby · Lea · 1/4 », A on the row: « Lea » and « Tom » in the lobby on both screens. Both Set Ready: Stage 01 Race 1 Sprint, both cars side by side on both screens; Tom drives off at 41 mph while Lea stays still and sees his car move away. Leave by ending the session. Four players and remote friends untested."
+}

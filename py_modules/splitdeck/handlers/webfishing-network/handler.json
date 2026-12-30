@@ -1,0 +1,23 @@
+{
+  "spec_ver": 3,
+  "name": "WEBFISHING (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "WEBFISHING1.1: independent local identities, shared lobby, bilateral character movement and separate inventories verified. Catching a fish remains unqualified.",
+  "path_gameroot": "",
+  "exec": "webfishing.exe",
+  "args": "",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=480 SteamGameId=480 WINEDLLOVERRIDES=onlinefix64=n;steam_api64=n UMU_ID=0 UMU_USE_STEAM=0",
+  "steam_appid": 3146520,
+  "use_goldberg": true,
+  "max_players": 2,
+  "pause_between_starts": 8,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    1600,
+    900
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_input_map": "muck",
+  "splitdeck_notes": "Requires the tested compatible1.1 edition and the separately installed local Steam client emulator. Create a Code-Only lobby on player1, Start → Show Lobby Code, then enter that code on player2. Setup needs text entry. Left stick moves, A jumps, X interacts, Y opens inventory, LB sprints, D-pad Left selects the rod, RT clicks/casts/reels; hold LT with right stick to drag the camera. Move the pointer back without LT when reaching an edge. Start opens Save and Quit. Each profile keeps its saves. Host exit returns the guest to the title; guest exit leaves the host active. No external DeckLink guest or full fishing loop qualified. GE11 UMU mode is specific to this handler, not a global Steam setting."
+}

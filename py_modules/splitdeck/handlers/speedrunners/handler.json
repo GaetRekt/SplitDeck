@@ -1,0 +1,18 @@
+{
+  "spec_ver": 3,
+  "name": "SpeedRunners",
+  "author": "SplitDeck",
+  "version": "2",
+  "info": "Native local shared-screen versus. Windows Build 23583477 edition tested.",
+  "path_gameroot": "",
+  "steam_appid": 207140,
+  "runtime": "",
+  "exec": "SpeedRunners.exe",
+  "args": "",
+  "env": "PROTON_USE_XALIA=0",
+  "use_goldberg": false,
+  "splitdeck_native_split": true,
+  "max_players": 2,
+  "splitdeck_share_steam_client": true,
+  "splitdeck_notes": "Multiplayer > Custom Match. Press A on each controller to join, move down to Ready and confirm on both, then vote for a map. GE-Proton11-12: two human-controlled racers, independent movement and jumps in Metro and SS Royale. SS Royale reached the match points screen and returned to map voting; eliminations were deliberately triggered with one racer idle. Local Party initially filled other seats with bots in this edition. The initial tutorial may be exited from Pause. Four players and remote guests are not validated."
+}

@@ -1,0 +1,27 @@
+{
+  "spec_ver": 3,
+  "name": "Eradicator (GOG, IPX)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Open Multiplayer and IPX Network on both seats. The DOSBox tunnel is already connected.",
+  "path_gameroot": "",
+  "exec": "DOSBOX/dosbox.exe",
+  "splitdeck_workdir": "DOSBOX",
+  "args": "-noconsole -conf ../dosbox_eradicator.conf -conf 'C:\\users\\steamuser\\AppData\\Local\\SplitDeck\\Eradicator-guest.conf'",
+  "splitdeck_host_args": "-noconsole -conf ../dosbox_eradicator.conf -conf 'C:\\users\\steamuser\\AppData\\Local\\SplitDeck\\Eradicator-host.conf'",
+  "steam_appid": 329640,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_game_overlay": true,
+  "splitdeck_proton_defaults": {
+    "AppData/Local/SplitDeck/Eradicator-host.conf": "[sdl]\r\nfullscreen=false\r\nwindowresolution=800x600\r\n\r\n[ipx]\r\nipx=true\r\n\r\n[autoexec]\r\nmount C \"..\"\r\nmount C \"..\\cloud_saves\" -t overlay\r\nimgmount D \"..\\CD\\ERADICATOR.CUE\" -t iso\r\nC:\r\nCD ERAD\r\nIPXNET STARTSERVER 33215\r\nERAD.EXE\r\nexit\r\n",
+    "AppData/Local/SplitDeck/Eradicator-guest.conf": "[sdl]\r\nfullscreen=false\r\nwindowresolution=800x600\r\n\r\n[ipx]\r\nipx=true\r\n\r\n[autoexec]\r\nmount C \"..\"\r\nmount C \"..\\cloud_saves\" -t overlay\r\nimgmount D \"..\\CD\\ERADICATOR.CUE\" -t iso\r\nC:\r\nCD ERAD\r\nIPXNET CONNECT $SERVER_HOST 33215\r\nERAD.EXE\r\nexit\r\n"
+  },
+  "splitdeck_render_size": [
+    800,
+    600
+  ],
+  "max_players": 2,
+  "pause_between_starts": 8,
+  "splitdeck_isolated_network": true,
+  "splitdeck_notes": "GameDeck GOG 1.01 v2. The DOSBox tunnel connects over the isolated SplitDeck network. The GOG Xbox mapping handles menus and play. Host: Multiplayer > IPX Network > Start New Game, set Players to 2 and Type of Game to Cooperate. Choose a map and Start Game. Guest: select the open game from Current Games, pick a character and select Join Game. Left stick moves, D-pad navigates menus, A confirms and Start opens the pause menu. Quit and confirm with Y. Save and configuration files are isolated in the copy-on-write game folders."
+}

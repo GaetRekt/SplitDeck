@@ -1,0 +1,28 @@
+{
+  "spec_ver": 3,
+  "name": "FlatOut 2 (Windows, LAN)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Two drivers in the same LAN race, each player in a network of their own on the console.",
+  "path_gameroot": "",
+  "steam_appid": 2990,
+  "exec": "FlatOut2.exe",
+  "args": "",
+  "env": "PROTON_USE_XALIA=0",
+  "use_goldberg": false,
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": ".",
+  "splitdeck_share_steam_client": false,
+  "splitdeck_isolated_network": true,
+  "splitdeck_profile_dirs": [
+    "Savegame"
+  ],
+  "splitdeck_notes": "Online-Fix package 1.2 (no Steam, LAN multiplayer; GameDeck rc844). Each player runs in a network of their own (splitdeck_isolated_network), so both instances can use the game's fixed LAN ports; the Savegame folder (profile, options) is kept per player. At each start the setup window opens: choose a display mode (1280x800 recommended), then OK. Create a profile (Done). Host: MULTIPLAYER > LAN > CREATE GAME, Create game, pick the race. Guest: MULTIPLAYER > LAN > JOIN GAME: the host's game is listed, Select. Both pick a car, the guest ticks Ready, the host starts: both drivers race on the same track, each seeing the other. Keyboard menus; native controllers in races not checked."
+}

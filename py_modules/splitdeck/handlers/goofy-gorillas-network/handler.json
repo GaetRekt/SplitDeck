@@ -1,0 +1,33 @@
+{
+  "spec_ver": 3,
+  "name": "Goofy Gorillas (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Create a party, then invite from the host’s overlay. The guest joins automatically.",
+  "path_gameroot": "",
+  "exec": "Goofy Gorillas/Goofy/Binaries/Win64/Goofy-Win64-Shipping.exe",
+  "args": "-windowed -ResX=$WIDTH -ResY=$HEIGHT",
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    960,
+    600
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "Goofy Gorillas/Goofy/Binaries/Win64",
+  "steam_appid": 2627570,
+  "use_goldberg": true,
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_steam_api_paths": [
+    "Goofy Gorillas/Engine/Binaries/ThirdParty/Steamworks/Steamv153/Win64/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "Goofy Gorillas/Engine/Binaries/ThirdParty/Steamworks/Steamv153/Win64/steam_api64.dll",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=2627570 SteamGameId=2627570 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b;onlinefix64=d",
+  "splitdeck_steam_api_variant": "experimental",
+  "splitdeck_steam_auto_accept_invite": true,
+  "splitdeck_steam_auto_send_invite": true,
+  "splitdeck_notes": "GameDeck 13042025. Open the main menu on both seats. Host: Multiplayer > Create > Create Party, then Shift+Tab > Invite all. Both select Ready Up."
+}

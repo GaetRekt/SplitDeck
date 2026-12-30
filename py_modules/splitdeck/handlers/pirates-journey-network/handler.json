@@ -1,0 +1,33 @@
+{
+  "spec_ver": 3,
+  "name": "Pirates Journey (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Online survival on a pirate island: the first player opens Play Multiplayer › New Multiplayer › Create Server; the second player opens Play Multiplayer › Find Game and clicks the host's row once. Left stick walks, right stick looks and moves the menu pointer, A clicks.",
+  "path_gameroot": "",
+  "exec": "Pirates_Journey/Binaries/Win64/Pirates_Journey-Win64-Shipping.exe",
+  "args": "-windowed -ResX=$WIDTH -ResY=$HEIGHT",
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "Pirates_Journey/Binaries/Win64",
+  "steam_appid": 2099670,
+  "use_goldberg": true,
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_steam_api_paths": [
+    "Engine/Binaries/ThirdParty/Steamworks/Steamv151/Win64/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "Engine/Binaries/ThirdParty/Steamworks/Steamv151/Win64/steam_api64.dll",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=2099670 SteamGameId=2099670 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b",
+  "splitdeck_steam_join_lobby": true,
+  "splitdeck_render_size": [
+    1280,
+    720
+  ],
+  "splitdeck_input_map": "generic",
+  "splitdeck_input_map_only": true,
+  "splitdeck_notes": "FitGirl 0.1.06 (Unreal Engine 5, GameDeck), Steam app 2099670. Qualified on 24 December 2026. The camera answers only the mouse: generic mapping (without it the right stick did nothing). Lea: Play Multiplayer › New Multiplayer › Create Server, then Close on the logbook. Tom: Play Multiplayer › Find Game lists « Lea » 1/4; a single click on the row joins (a double click did nothing). Both land on the same beach by the wreck: Lea sees Tom walk past her, Tom turns on his own pad. Leave by ending the session. Four players and remote friends untested."
+}

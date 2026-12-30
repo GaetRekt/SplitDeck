@@ -1,0 +1,30 @@
+{
+  "spec_ver": 3,
+  "name": "HOOD (Windows, LAN)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Both players move independently in the same LAN session. The guest uses Join by IP with the default address and port.",
+  "path_gameroot": "",
+  "exec": "HOOD.exe",
+  "args": "--windowed --resolution $WIDTHx$HEIGHT",
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": ".",
+  "steam_appid": 5165390,
+  "use_goldberg": true,
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_steam_api_paths": [
+    "steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "steam_api64.dll",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=5165390 SteamGameId=5165390 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b",
+  "splitdeck_notes": "GameDeck 0.14.20. Host: Play, Host Session, LAN, create or load a save. Guest: Play, Join by IP, keep 127.0.0.1:27015, then Connect. Both controllers move independently in the same garage."
+}

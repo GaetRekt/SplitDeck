@@ -1,0 +1,30 @@
+{
+  "spec_ver": 3,
+  "name": "Shieldwall (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Two players in the same battle, each with their own screen and controller.",
+  "path_gameroot": "",
+  "steam_appid": 1216320,
+  "exec": "Shieldwall/Shieldwall.exe",
+  "args": "",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=1216320 SteamGameId=1216320 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b;onlinefix64=d",
+  "use_goldberg": true,
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": ".",
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_api_paths": [
+    "Shieldwall/Engine/Binaries/ThirdParty/Steamworks/Steamv147/Win64/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "Shieldwall/Engine/Binaries/ThirdParty/Steamworks/Steamv147/Win64/steam_api64.dll",
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_notes": "Online-Fix edition 1.1.0 (Unreal Engine, Steam sessions; GameDeck rc844). First game qualified by the automatic setup (9 December 2026): the first variant, the isolated Steam API, worked as is, and this handler repeats it. Host: MULTIPLAYER > HOST > HOST. Guest: MULTIPLAYER > JOIN, select the host's server (IN LOBBY 1/4), JOIN. Both players are in the host's lobby, then in the same battle. Keyboard and mouse game: no pad translation yet."
+}

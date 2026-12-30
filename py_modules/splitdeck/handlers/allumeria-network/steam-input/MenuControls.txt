@@ -1,0 +1,15 @@
+Cursor=LJOY,RJOY=joystick_camera
+favourite_item=RSTICK
+open_radial=DDOWN
+pause=B,START
+scroll_down=RBUMPER
+scroll_up=LBUMPER
+send_chat=A
+show_recipe=Y
+toggle_creative_menu=BACK
+ui_confirm=A,DLTRIGGER
+ui_down=DDOWN
+ui_left=DLEFT
+ui_right=DRIGHT
+ui_secondary=DRTRIGGER,X
+ui_up=DUP

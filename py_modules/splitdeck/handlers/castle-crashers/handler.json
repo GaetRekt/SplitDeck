@@ -1,0 +1,19 @@
+{
+  "spec_ver": 3,
+  "name": "Castle Crashers",
+  "author": "SplitDeck",
+  "version": "2",
+  "info": "Native local shared-screen co-op. Tested with Windows 3.3 and UMU-Proton-10.0-4.",
+  "path_gameroot": "",
+  "steam_appid": 204360,
+  "runtime": "",
+  "exec": "castle.exe",
+  "args": "",
+  "env": "PROTON_USE_XALIA=0",
+  "use_goldberg": false,
+  "splitdeck_native_split": true,
+  "splitdeck_share_steam_client": true,
+  "splitdeck_proton": "UMU-Proton-10.0-4",
+  "max_players": 2,
+  "splitdeck_notes": "Requires the installed UMU-Proton-10.0-4 tool and the connected Steam client. Start > Play > Castle Crashers. Press A on the second controller, choose different characters and confirm both. One shared camera and campaign, saved in the first SplitDeck profile. Use a new profile when comparing Proton versions. GE-Proton11-12 failed before the menu in the tested edition. Four players and online guests are not validated. Movement, jumps A, attacks X/Y and RT+X magic replayed through the first outdoor fight. After group defeat, map saving and return to the throne room with both players were observed. Furniture blocks straight paths in the opening room. No completed level or boss qualified."
+}

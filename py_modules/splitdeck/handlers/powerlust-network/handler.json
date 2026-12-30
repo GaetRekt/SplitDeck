@@ -1,0 +1,26 @@
+{
+ "spec_ver": 3,
+ "name": "Powerlust (Windows, network)",
+ "author": "SplitDeck",
+ "version": "1",
+ "info": "Online co-op through Photon rooms on SplitDeck's local Photon server (no Steam library in this edition). Menus move with the left stick or the pointer. The first player opens Multiplayer and Create game; the second types the host's room name (shown in the first player's Multiplayer window, for example 224-SHA) and Join room. Each creates a character, Next, Play (host first). In the dungeon, press a controller button once: the game then reads the controller.",
+ "path_gameroot": "",
+ "exec": "Powerlust/Powerlust.exe",
+ "args": "-screen-fullscreen 0 -screen-width $WIDTH -screen-height $HEIGHT",
+ "max_players": 4,
+ "pause_between_starts": 12,
+ "splitdeck_proton": "GE-Proton11-12-x86_64",
+ "splitdeck_render_max": [
+  1920,
+  1080
+ ],
+ "splitdeck_fps_limit": 30,
+ "splitdeck_workdir": "Powerlust",
+ "use_goldberg": false,
+ "splitdeck_share_steam_client": false,
+ "steam_appid": 1829520,
+ "env": "PROTON_USE_XALIA=0",
+ "splitdeck_photon_server": true,
+ "splitdeck_min_height": 540,
+ "splitdeck_notes": "Online-Fix edition 16301 (GameDeck), Steam app 1829520, Unity with Photon PUN and no Steam library. Qualified on 28 December 2026 with the automatic setup's local Photon server: both players in the same Evil Keep dungeon, each sees the other move, each controller moves its own character after one button press. The session stops in 6 s."
+}

@@ -1,0 +1,35 @@
+{
+  "spec_ver": 3,
+  "name": "Subterranauts (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Online co-op scavenging: the first player opens Host, unticks Private Game, picks New Save and names the crew; the second player opens Join, presses Refresh and joins the host's crew (or types its code). The game reads the mouse and keyboard.",
+  "path_gameroot": "",
+  "exec": "Subterranauts/Subterranauts.exe",
+  "args": "-screen-fullscreen 0 -screen-width $WIDTH -screen-height $HEIGHT",
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_max": [
+    1920,
+    1080
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "Subterranauts",
+  "steam_appid": 3075800,
+  "use_goldberg": true,
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_steam_api_paths": [
+    "Subterranauts/Subterranauts_Data/Plugins/x86_64/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "Subterranauts/Subterranauts_Data/Plugins/x86_64/steam_api64.dll",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=3075800 SteamGameId=3075800 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b;onlinefix64=d",
+  "splitdeck_photon_server": true,
+  "splitdeck_render_size": [
+    960,
+    600
+  ],
+  "splitdeck_notes": "Online-Fix edition 0.3.10 (Unity Mono, Steamworks.NET, GameDeck), Steam app 3075800; the Online-Fix layer stays unloaded. Qualified on 25 December 2026. Rendered at 960×600. Lea: Host, untick Private Game, New Save, crew name, New Save again: she starts at the base terminal (answer NO to the tutorial, Escape). Tom: Join › Refresh lists « LEACREW 1/8 » › JOIN: he appears at the same terminal. Lea steps back and sees Tom's character; Tom turns with his own mouse, Lea sees him rotate while her view stays still, and Tom then sees Lea beside him. Leave by ending the session. Four players and remote friends untested."
+}

@@ -1,0 +1,43 @@
+{
+ "spec_ver": 3,
+ "name": "Dice Kingdoms (Windows, network)",
+ "author": "SplitDeck",
+ "version": "1",
+ "info": "Online dice strategy: the first player opens Custom Game, Create, ticks Join by Code and reads the code; the second player opens Custom Game, types the code in Code with a keyboard and presses Join Code, then ticks Start Game; the host presses Start Game. The game reads no controller: each player's controller drives a pointer and keys (right stick pointer, A left click, left stick pans the map).",
+ "path_gameroot": "",
+ "exec": "Dice Kingdoms/Dice-Kingdoms.exe",
+ "args": "-screen-fullscreen 0 -screen-width $WIDTH -screen-height $HEIGHT",
+ "max_players": 4,
+ "pause_between_starts": 12,
+ "splitdeck_proton": "GE-Proton11-12-x86_64",
+ "splitdeck_fps_limit": 30,
+ "splitdeck_workdir": "Dice Kingdoms",
+ "steam_appid": 1501690,
+ "use_goldberg": true,
+ "splitdeck_share_steam_client": false,
+ "splitdeck_steam_allow_internet": true,
+ "splitdeck_steam_overlay": true,
+ "splitdeck_steam_build_id": 13999222,
+ "splitdeck_steam_items": "Dice Kingdoms/inventory.json",
+ "splitdeck_steam_api_paths": [
+  "Dice Kingdoms/Dice-Kingdoms_Data/Plugins/x86_64/steam_api64.dll"
+ ],
+ "splitdeck_steam_interfaces_source": "Dice Kingdoms/Dice-Kingdoms_Data/Plugins/x86_64/steam_api64.dll",
+ "env": "PROTON_USE_XALIA=0 SteamAppId=1501690 SteamGameId=1501690 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=n,b;onlinefix64=n",
+ "splitdeck_ini_values": {
+  "Dice Kingdoms/OnlineFix.ini": {
+   "Main": {
+    "FakeAppId": "1501690"
+   }
+  }
+ },
+ "splitdeck_render_size": [
+  1280,
+  720
+ ],
+ "splitdeck_notes": "Online-Fix build (Unity IL2CPP, Facepunch Steamworks, GameDeck), Steam app 1501690. Qualified on 26 December 2026. The edition's own Steam layer stays on (OnlineFix64 with winmm, its FakeAppId set to the real app) because it answers the game's Steam inventory: with the emulator alone, Create froze the host's menu (inventory requests and the starter bundle promo never answered), and without owned items Create still froze with the loader kept: each player owns one of every item (splitdeck_steam_owned_items), as checked on a fresh reinstall. Lea: Custom Game, Create, Join by Code (code such as DKG8TS9, Copy). Tom: Custom Game, the code, Join Code; Tom's banner appears beside Lea's; Tom ticks Start Game, Lea presses Start Game. Turn 1 starts with a shared timer, both kingdoms are listed on both screens, Lea's zoomed-out map shows both islands, and Lea's Ready leaves Tom's untouched. Played again with controllers through the generic translation: pad A ticks and starts, each left stick pans only its own map, Ready on one pad leaves the other alone. The session ended cleanly. Join Friend did not join from the friend list. No automatic DeckLink join endpoint.",
+ "splitdeck_steam_owned_items": true,
+ "splitdeck_input_map": "generic",
+ "splitdeck_input_map_only": true,
+ "splitdeck_share_clipboard": true
+}

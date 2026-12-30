@@ -1,0 +1,25 @@
+{
+  "spec_ver": 3,
+  "version": "1",
+  "author": "SplitDeck",
+  "name": "Freeciv (Linux GTK4, 3.2.4)",
+  "exec": "freeciv-gtk4",
+  "path_gameroot": "/usr/games",
+  "args": "-a -n $PROFILE -s $SERVER_HOST -p $SERVER_PORT -P none -- --resolution 1280x800",
+  "env": "GDK_BACKEND=x11",
+  "use_goldberg": false,
+  "max_players": 2,
+  "pause_between_starts": 4,
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_input_map": "freeciv",
+  "splitdeck_server": "python3 \"$SPLITDECKDIR/freeciv_server.py\" \"$GAMEDIR/freeciv-server\"",
+  "splitdeck_join": {
+    "protocol": "tcp",
+    "port": 5556
+  },
+  "info": "Official Freeciv GTK4 client, matching server/data required. Isolated clients and private server TCP5556.",
+  "splitdeck_notes": "Ready both clients to start. Sticks point, A selects, B context, Y waits/selects next unit, X builds a city with a settler, RB confirms; hold LB then press RB to end turn. Native Ctrl+Q, Tab, Return confirms exit. Two cities and turn progression tested with bundled handler. Server saves persist under its isolated HOME; saved-game resume and external guest not verified. GTK dialogs may temporarily resize the viewport; sound disabled."
+}

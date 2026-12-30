@@ -1,0 +1,18 @@
+{
+  "spec_ver": 3,
+  "name": "Trine 2 (Linux)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Native local shared-screen co-op. Tested with Linux 2.01 Complete Story, build 425.",
+  "path_gameroot": "",
+  "steam_appid": 35720,
+  "runtime": "",
+  "exec": "bin/trine2_linux_32bit",
+  "args": "-RenderingModule:DetectedFullscreenWidth=$WIDTH -RenderingModule:DetectedFullscreenHeight=$HEIGHT",
+  "env": "LD_LIBRARY_PATH=\"$GAMEDIR/lib/lib32\"",
+  "use_goldberg": false,
+  "splitdeck_native_split": true,
+  "max_players": 2,
+  "splitdeck_notes": "Requires Linux 32-bit OpenAL, Vorbisfile and GLU plus the game\u2019s lib/lib32 libraries. Connect both controllers before launch. Click welcome, then Multiplayer > Local Multiplayer Game; assign Player 2 and Start Game. Some menu steps need a pointer. To reload: Resume Game, then Start > Current Game Setup; press Start on the second controller and return. Exit to Main Menu saves at checkpoints. Shared camera and first-profile campaign (~/.frozenbyte/Trine2). Two players tested; three and online guests unverified.",
+  "splitdeck_keep_window": true
+}

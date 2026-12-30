@@ -1,0 +1,29 @@
+{
+  "spec_ver": 3,
+  "name": "FreeDM (Chocolate Doom / Linux)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "FreeDM0.13.0 with Chocolate Doom3.1.1, official Linux packages. Requires freedm and chocolate-doom.",
+  "path_gameroot": "/usr/games",
+  "exec": "chocolate-doom",
+  "args": "-iwad /usr/share/games/doom/freedm.wad -window -width $WIDTH -height $HEIGHT -config \"$PROFILEDIR/home/.config/freedm/default.cfg\" -extraconfig \"$PROFILEDIR/home/.config/freedm/chocolate.cfg\" -deathmatch -warp 1 -connect $SERVER",
+  "env": "",
+  "use_goldberg": false,
+  "max_players": 4,
+  "pause_between_starts": 4,
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_input_map": "freedm",
+  "splitdeck_join": {
+    "protocol": "udp",
+    "port": 2342
+  },
+  "splitdeck_server": "/usr/games/chocolate-server -port 2342 -privateserver",
+  "splitdeck_profile_defaults": {
+    ".config/freedm/default.cfg": "key_up 17\nkey_down 31\nkey_strafeleft 30\nkey_straferight 32\nkey_use 18\nuse_joystick 0\n",
+    ".config/freedm/chocolate.cfg": "fullscreen 0\nwindow_width 1280\nwindow_height 800\nplayer_name \"$PROFILE\"\n"
+  },
+  "splitdeck_notes": "Two players tested on map01: independent movement/turning/fire, replicated frag and respawn. Wait for everyone in the lobby before host presses Back (Space). No joining an already-started match; invite before starting. Left stick moves, right stick turns; RT fires, X uses/respawns, A confirms, D-pad navigates, Start opens menu. Quit Game then Y confirms, A dismisses the final credits screen. Four players, save reload and external DeckLink joins unverified. A listening UDP2342 alone does not prove late-join availability."
+}

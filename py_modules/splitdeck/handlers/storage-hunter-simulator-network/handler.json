@@ -1,0 +1,31 @@
+{
+  "spec_ver": 3,
+  "name": "Storage Hunter Simulator (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Invite the guest from the title screen, then continue or load the host's world.",
+  "path_gameroot": "",
+  "exec": "Storage Hunter Simulator/StorageHunter/Binaries/Win64/StorageHunter-Win64-Shipping.exe",
+  "splitdeck_gamedeck_executable": "Storage Hunter Simulator/StorageHunter.exe",
+  "args": "-windowed -ResX=$WIDTH -ResY=$HEIGHT -dx11",
+  "max_players": 2,
+  "pause_between_starts": 24,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [960, 600],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "Storage Hunter Simulator/StorageHunter/Binaries/Win64",
+  "steam_appid": 1442430,
+  "use_goldberg": true,
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_steam_api_paths": ["Storage Hunter Simulator/Engine/Binaries/ThirdParty/Steamworks/Steamv157/Win64/steam_api64.dll"],
+  "splitdeck_steam_interfaces_source": "Storage Hunter Simulator/Engine/Binaries/ThirdParty/Steamworks/Steamv157/Win64/steam_api64.dll",
+  "splitdeck_steam_auto_send_invite": true,
+  "splitdeck_steam_auto_accept_invite": true,
+  "splitdeck_proton_defaults": {
+    "AppData/Local/StorageHunter/Saved/Config/Windows/GameUserSettings.ini": "[ScalabilityGroups]\r\nsg.ResolutionQuality=65\r\nsg.ViewDistanceQuality=0\r\nsg.AntiAliasingQuality=0\r\nsg.ShadowQuality=0\r\nsg.GlobalIlluminationQuality=0\r\nsg.ReflectionQuality=0\r\nsg.PostProcessQuality=0\r\nsg.TextureQuality=0\r\nsg.EffectsQuality=0\r\nsg.FoliageQuality=0\r\nsg.ShadingQuality=0\r\nsg.LandscapeQuality=0\r\n\r\n[/Script/Engine.GameUserSettings]\r\nVersion=5\r\nFrameRateLimit=30.000000\r\n"
+  },
+  "env": "PROTON_USE_XALIA=0 SteamAppId=1442430 SteamGameId=1442430 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b;onlinefix64=d DXVK_CONFIG=dxgi.maxDeviceMemory=1024;dxgi.maxSharedMemory=1024",
+  "splitdeck_notes": "GameDeck 27112025. On the first run, create a host character and save a world. Return to the title, use the plus sign in the host's lobby and wait until both seats show 2/4. The guest accepts the invitation automatically. The host chooses Continue, the guest creates a character, and both can move with the sticks and open the tablet with Start. Guest exits first, then the host selects Save & Exit. The test session used temporary zram and Low on both seats. The profile seeds the Low settings for a new configuration and preserves existing settings."
+}

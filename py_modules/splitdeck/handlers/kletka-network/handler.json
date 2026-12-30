@@ -1,0 +1,31 @@
+{
+  "spec_ver": 3,
+  "name": "KLETKA (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Two isolated prisoners join one ride using the in-game friends list.",
+  "path_gameroot": "",
+  "steam_appid": 1699480,
+  "runtime": "",
+  "exec": "KLETKA/Binaries/Win64/KLETKA-Win64-Shipping.exe",
+  "splitdeck_workdir": "KLETKA/Binaries/Win64",
+  "args": "-windowed -ResX=$WIDTH -ResY=$HEIGHT",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=1699480 SteamGameId=1699480 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n",
+  "use_goldberg": true,
+  "max_players": 2,
+  "pause_between_starts": 8,
+  "splitdeck_min_height": 720,
+  "splitdeck_share_steam_client": false,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_fps_limit": 30,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": false,
+  "splitdeck_file_overrides": {
+    "Engine/Binaries/ThirdParty/Steamworks/Steamv157/Win64/steam_api64.dll": "Engine/Binaries/ThirdParty/Steamworks/Steamv157/Win64/steam_api64.rne"
+  },
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_notes": "Windows 1.0.15 observed. Requires the supplied original Steamv157 steam_api64.rne; mounted read-only, installation unchanged. Confirm the first-run side-frame setting. Host: Play > Host > Network Mode Online, Friends Only On, Start > Yes. Wait for the room. Guest: expand Friends List In Game at the title, select the local host, then Join. Native movement/view, Y flashlight, hold X for lever interaction and Start menu. Keyboard/pointer used for setup. IP/LAN attempts returned to the title; use the in-game friends list. Two prisoners and mutual avatars with independent views/movement verified in diagnostics. Bundled replay without experimental overlay verified: shared elevator opened by holding X, mutual avatars, independent controls and normal exits 0/0. Short exploration only; descent, completed objectives, voice and remote guests remain unverified. Quit via Start > Main Menu > Yes, wait for the title, Exit Game > Yes."
+}

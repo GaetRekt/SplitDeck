@@ -1,0 +1,21 @@
+{
+  "spec_ver": 3,
+  "name": "Core Keeper (GOG, 30 FPS)",
+  "author": "SplitDeck",
+  "version": "2",
+  "info": "GOG 1.3.0.7 with the official Linux dedicated server and a 30 FPS cap. Separate controllers and native exit tested; server installation remains manual.",
+  "path_gameroot": "",
+  "steam_appid": 1621690,
+  "exec": "CoreKeeper.exe",
+  "args": "-screen-fullscreen 0 -screen-width $WIDTH -screen-height $HEIGHT",
+  "env": "PROTON_USE_XALIA=0",
+  "use_goldberg": false,
+  "max_players": 2,
+  "pause_between_starts": 8,
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_notes": "Requires the official Core Keeper dedicated server of a compatible version with Direct Connections (-port 27015). Each client: Join Game > Join With IP, enter server address, port and password, then select a character. Wait for character selection before pressing Join again. 30 FPS cap; two GOG 1.3.0.7 clients played with independent controls. Earlier uncapped runs froze on a client leaving; the capped replay exited normally. Loading takes minutes; names/IP need keyboard. No automatic server setup or DeckLink join.",
+  "splitdeck_fps_limit": 30
+}

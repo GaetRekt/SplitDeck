@@ -1,0 +1,30 @@
+{
+  "spec_ver": 3,
+  "name": "Escape First Alchemist (Windows, co-op)",
+  "author": "SplitDeck",
+  "version": "1",
+  "path_gameroot": "",
+  "steam_appid": 2094320,
+  "exec": "EscapeFirstAlchemist.exe",
+  "args": "-screen-fullscreen 0 -screen-width $WIDTH -screen-height $HEIGHT",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=2094320 SteamGameId=2094320 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b;onlinefix64=d",
+  "use_goldberg": true,
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    960,
+    600
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": ".",
+  "splitdeck_share_steam_client": false,
+  "splitdeck_notes": "Tested Online-Fix 09032023, GE11 and isolated Steam API with the game's native controller support. Before the first session set Options > Video > Quality to Low on both instances and Apply: at Ultra, two instances loading The Alchemist were stopped by the kernel OOM killer on a 16 GiB VM. Host: Play > Create Game, then Start once the guest appears in Party. Guest: Play > Join Game > Refresh, select the host's game. Sticks move/look, A get item, B drop, X add to inventory, Y inspect, Start pause menu; Pause > Exit > Yes on each player. The Options Back prompt is a right click, so leaving Options is pointer-assisted. Shared laboratory, mutual avatars, replicated movement, independent controls and normal exits verified. Puzzles, checkpoints, save reload, voice and external friends untested.",
+  "splitdeck_steam_api_paths": [
+    "EscapeFirstAlchemist_Data/Plugins/x86_64/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "EscapeFirstAlchemist_Data/Plugins/x86_64/steam_api64.dll",
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "info": "Two players explore the alchemist's laboratory together with separate controllers and profiles."
+}

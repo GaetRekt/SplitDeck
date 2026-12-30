@@ -1,0 +1,18 @@
+{
+  "spec_ver": 3,
+  "name": "PlateUp!",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Native local shared-screen co-op. Windows 1.5.3-A2B4 tested.",
+  "path_gameroot": "",
+  "steam_appid": 1599600,
+  "runtime": "",
+  "exec": "PlateUp.exe",
+  "args": "-screen-fullscreen 0 -screen-width $WIDTH -screen-height $HEIGHT",
+  "env": "PROTON_USE_XALIA=0",
+  "use_goldberg": false,
+  "splitdeck_native_split": true,
+  "max_players": 2,
+  "splitdeck_notes": "Play, create or choose a game profile, then Start. Hold any button on the second selected controller to join. Both players must confirm shared decisions such as leaving the tutorial. GE-Proton11-12: independent movement, cooking, plating, serving and cleaning tested with two chefs. Steam keyboard profile creation and a first-launch auxiliary browser window required intervention in the tested edition. Game saves belong to the first SplitDeck profile. Full restaurant runs, four players and remote guests are not validated.",
+  "splitdeck_share_steam_client": true
+}

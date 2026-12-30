@@ -1,0 +1,32 @@
+{
+ "spec_ver": 3,
+ "name": "Panic in the Woods (Windows, network)",
+ "author": "SplitDeck",
+ "version": "1",
+ "info": "Online co-op horror at a scout camp: each player starts in a camp of their own, then the second player receives the first player's Steam lobby invitation and arrives in the same camp. The game reads each player's controller.",
+ "path_gameroot": "",
+ "exec": "PITW/Binaries/Win64/PITW-Win64-Shipping.exe",
+ "args": "-windowed -ResX=$WIDTH -ResY=$HEIGHT",
+ "max_players": 4,
+ "pause_between_starts": 12,
+ "splitdeck_proton": "GE-Proton11-12-x86_64",
+ "splitdeck_render_max": [
+  1920,
+  1080
+ ],
+ "splitdeck_fps_limit": 30,
+ "splitdeck_workdir": "PITW/Binaries/Win64",
+ "steam_appid": 3036880,
+ "use_goldberg": true,
+ "splitdeck_share_steam_client": false,
+ "splitdeck_steam_allow_internet": true,
+ "splitdeck_steam_overlay": true,
+ "splitdeck_steam_api_paths": [
+  "Engine/Binaries/ThirdParty/Steamworks/Steamv151/Win64/steam_api64.dll"
+ ],
+ "splitdeck_steam_interfaces_source": "Engine/Binaries/ThirdParty/Steamworks/Steamv151/Win64/steam_api64.dll",
+ "env": "PROTON_USE_XALIA=0 SteamAppId=3036880 SteamGameId=3036880 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b",
+ "splitdeck_min_height": 720,
+ "splitdeck_steam_lobby_invite": true,
+ "splitdeck_notes": "FitGirl build 1.0.1 (Unreal Engine 4, AdvancedSteamSessions, Steam sockets, GameDeck), Steam app 3036880. Qualified on 26 December 2026. The pause menu offers no host or join entry; the plain automatic recipe and the automatic invitation left each player alone in their camp. With the host's lobby invitation (@friend), Tom loads into Lea's camp: both names in the player list, each sees the other by the campfire. Controllers checked: each pad moves and turns only its own player. Session stopped cleanly."
+}

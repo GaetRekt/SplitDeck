@@ -1,0 +1,33 @@
+{
+  "spec_ver": 3,
+  "name": "Feel the Snow (Windows, LAN)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Host a game, wait for the world to load, then join over LAN using 127.0.0.1.",
+  "path_gameroot": "",
+  "exec": "Feel The Snow/FeelTheSnow.exe",
+  "args": "",
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    960,
+    600
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "Feel The Snow",
+  "splitdeck_game_overlay": true,
+  "steam_appid": 538100,
+  "use_goldberg": true,
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_steam_api_paths": [
+    "Feel The Snow/steam_api.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "Feel The Snow/steam_api_of.dll",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=538100 SteamGameId=538100 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api=n;winmm=b;onlinefix=d",
+  "splitdeck_steam_auto_send_invite": true,
+  "splitdeck_steam_auto_accept_invite": true,
+  "splitdeck_notes": "GameDeck 18012020. Host: Play > Multiplayer > Host Server, load a world and finish the introduction. Guest: Join Game > LAN via IP, enter 127.0.0.1, then press X in the world to restore gamepad controls."
+}

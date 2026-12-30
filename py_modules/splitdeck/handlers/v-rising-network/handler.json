@@ -1,0 +1,26 @@
+{
+  "spec_ver": 3,
+  "name": "V Rising (Windows, LAN)",
+  "author": "SplitDeck",
+  "version": "1",
+  "path_gameroot": "",
+  "steam_appid": 1604030,
+  "exec": "VRising.exe",
+  "args": "-screen-fullscreen 0 -screen-width $WIDTH -screen-height $HEIGHT",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=1604030 SteamGameId=1604030 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b",
+  "use_goldberg": true,
+  "max_players": 2,
+  "pause_between_starts": 8,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": false,
+  "splitdeck_steam_api_paths": [
+    "VRising_Data/Plugins/x86_64/steam_api64.dll"
+  ],
+  "splitdeck_notes": "Windows 1.1.9.0-r92199-b5 tested with two clients and the bundled local server. Memory-heavy: a 16 GiB VM without swap exhausted memory; the successful trial used Low graphics and 8 GiB temporary swap. No memory or graphics settings are changed automatically by this handler. Host a private world with LAN Server explicitly checked; guest Play > Online Play > Show All Servers > Direct Connect, 127.0.0.1:9876, LAN Server checked. Initial shaders take several minutes. Each character has its own starter area; the test used the native admin console to bring Talon to Lea105 and shorten the introduction. Shared movement and attacks replicated; PvP protection correctly rejected player damage. LS moves, RS aims, RT attacks, A interacts. Press A to return to controller mode after mouse input. Back opens the map, shoulder buttons reach System; Exit to Desktop and A confirmation, guest first. Setup used pointer/keyboard. Saved world and normal 0/0 exits verified; final save reload, sustained performance, external LAN and Internet guests remain unverified. No automatic DeckLink join endpoint."
+}

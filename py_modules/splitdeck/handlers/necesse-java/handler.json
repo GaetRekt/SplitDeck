@@ -1,0 +1,22 @@
+{
+  "spec_ver": 3,
+  "author": "SplitDeck",
+  "version": "1",
+  "env": "",
+  "use_goldberg": true,
+  "max_players": 2,
+  "pause_between_starts": 8,
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "name": "Necesse (Java Linux)",
+  "info": "Owned Necesse1.3.0 JAR, Linux native libraries and system Java17+ required. Bind Necesse.jar.",
+  "path_gameroot": "",
+  "exec": "Necesse.jar",
+  "args": "",
+  "steam_appid": 1169040,
+  "splitdeck_java_heap_mb": 3072,
+  "splitdeck_input_map": "necesse",
+  "splitdeck_notes": "Linux Java route; provide the complete owned installation, including native libraries, plus system Java17. Create distinct characters. Host the world and guest joins local address127.0.0.1 on14159. Public Java route replayed with the saved world, original characters and identities; movement and inventory independent. Tree harvesting was verified in the earlier private Java route. Left stick moves, right cursor, A/RT tool, X/LT interact, Y inventory, B accessory, Back map, Start menu. Saves and offline identities remain per profile. External DeckLink joins unverified."
+}

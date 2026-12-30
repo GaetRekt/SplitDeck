@@ -1,0 +1,31 @@
+{
+  "spec_ver": 3,
+  "name": "Rooftops & Alleys (Windows, LAN)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Two players on the same LAN map, each player in a network of their own on the console.",
+  "path_gameroot": "",
+  "steam_appid": 2703850,
+  "exec": "Rooftops & Alleys - The Parkour Game/RooftopsandAlleys.exe",
+  "args": "",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=2703850 SteamGameId=2703850 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b;onlinefix64=d",
+  "use_goldberg": true,
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "Rooftops & Alleys - The Parkour Game",
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_api_paths": [
+    "Rooftops & Alleys - The Parkour Game/Engine/Binaries/ThirdParty/Steamworks/Steamv157/Win64/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "Rooftops & Alleys - The Parkour Game/Engine/Binaries/ThirdParty/Steamworks/Steamv157/Win64/steam_api64.rne",
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_isolated_network": true,
+  "splitdeck_notes": "SteamRIP edition 1.x (Unreal Engine 5; GameDeck rc844), the LAN mode: the game listens on fixed UDP ports 7777 and 14001, so each player runs in a network of their own (splitdeck_isolated_network). Found by the automatic setup. Native controllers. Host: PLAY > LAN > HOST, map and mode, HOST. Guest: PLAY > LAN > JOIN, Refresh until the host's session is listed, JOIN. Both players are on the same map and see each other's name. The Online mode works too with the rooftops-alleys-network handler."
+}

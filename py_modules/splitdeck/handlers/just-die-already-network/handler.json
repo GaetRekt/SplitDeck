@@ -1,0 +1,44 @@
+{
+ "spec_ver": 3,
+ "name": "Just Die Already (Windows, network)",
+ "author": "SplitDeck",
+ "version": "1",
+ "info": "Online co-op sandbox over Epic Online Services, played on the local EOS replacement: the first player opens Play Co-op › Host a Game, allows random joins, picks a level and a character; the second player opens Play Co-op › Join Random Game. Both wake up in the same retirement home. The game reads the mouse and keyboard.",
+ "path_gameroot": "",
+ "exec": "Just Die Already/JDGame/Binaries/Win64/JDGame-Win64-Shipping.exe",
+ "args": "-windowed -ResX=$WIDTH -ResY=$HEIGHT",
+ "max_players": 4,
+ "pause_between_starts": 12,
+ "splitdeck_proton": "GE-Proton11-12-x86_64",
+ "splitdeck_render_max": [
+  1920,
+  1080
+ ],
+ "splitdeck_fps_limit": 30,
+ "splitdeck_workdir": "Just Die Already/JDGame/Binaries/Win64",
+ "steam_appid": 979070,
+ "use_goldberg": true,
+ "splitdeck_share_steam_client": false,
+ "splitdeck_steam_allow_internet": true,
+ "splitdeck_steam_overlay": true,
+ "splitdeck_steam_api_paths": [
+  "Just Die Already/Engine/Binaries/ThirdParty/Steamworks/Steamv147/Win64/steam_api64.dll"
+ ],
+ "splitdeck_steam_interfaces_source": "Just Die Already/Engine/Binaries/ThirdParty/Steamworks/Steamv147/Win64/steam_api64.dll",
+ "env": "PROTON_USE_XALIA=0 SteamAppId=979070 SteamGameId=979070 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=n,b;onlinefix64=n",
+ "splitdeck_ini_values": {
+  "Just Die Already/JDGame/Binaries/Win64/OnlineFix.ini": {
+   "Main": {
+    "FakeAppId": "979070"
+   }
+  }
+ },
+ "splitdeck_eos_paths": [
+  "Just Die Already/JDGame/Binaries/Win64/EOSSDK-Win64-Shipping.dll"
+ ],
+ "splitdeck_render_size": [
+  960,
+  600
+ ],
+ "splitdeck_notes": "Online-Fix build 1.3.6.1 (Unreal Engine 4.25, EOS and Steam), Steam app 979070. Qualified on 25 December 2026 with EOS Reimagined splitdeck.7. Before splitdeck.6 the host crashed when the guest appeared on the mesh (the game resolved the new friend through QueryExternalAccountMappings and read a null ProductUserId); before splitdeck.7 the guest's P2P stayed one-way after the 13-second pause of a level load dropped the mesh. Lea: Play Co-op › Host a Game › Yes › City Center Sandbox › Host Game › Lucky. Tom: Play Co-op › Join Random Game › Stanislav: room code shown, « TOM » listed and seen by Lea in the same room, « LEA » seen by Tom; each moves while the other view stays still. Session stopped cleanly."
+}

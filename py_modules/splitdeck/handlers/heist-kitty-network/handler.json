@@ -1,0 +1,31 @@
+{
+  "spec_ver": 3,
+  "name": "Heist Kitty (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Online co-op cat heists: the first player picks Host Game, the second opens Join Friend, selects her name and presses Join. Both cats start in the same apartment.",
+  "path_gameroot": "",
+  "exec": "Heist Kitty Multiplayer Cat Simulator Game/Cat/Binaries/Win64/Cat-Win64-Shipping.exe",
+  "args": "-windowed -ResX=$WIDTH -ResY=$HEIGHT",
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "Heist Kitty Multiplayer Cat Simulator Game/Cat/Binaries/Win64",
+  "steam_appid": 1790360,
+  "use_goldberg": true,
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_steam_api_paths": [
+    "Heist Kitty Multiplayer Cat Simulator Game/Engine/Binaries/ThirdParty/Steamworks/Steamv151/Win64/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "Heist Kitty Multiplayer Cat Simulator Game/Engine/Binaries/ThirdParty/Steamworks/Steamv151/Win64/steam_api64.of",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=1790360 SteamGameId=1790360 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b;onlinefix64=d",
+  "splitdeck_steam_join_lobby": true,
+  "splitdeck_render_size": [
+    1280,
+    720
+  ],
+  "splitdeck_notes": "Online-Fix build 0.23.06.20c (UE4, Steam, GameDeck), Steam app 1790360. Qualified on 24 December 2026. Fixed 1280x720 render. Native controllers in play; the menus answer the mouse. Lea: Host Game, her apartment loads; Tom's instance waits for her Steam lobby but stays on the menu (the game ignores +connect_lobby): Join Friend lists « Lea », select it and Join. Both cats appear in the apartment with the other's name and party bar; Tom walks to the rabbit, Lea crosses the room and sees him there. Leave by ending the session. Heists together, four players and remote friends untested."
+}

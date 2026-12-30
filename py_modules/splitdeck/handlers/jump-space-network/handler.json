@@ -1,0 +1,33 @@
+{
+  "spec_ver": 3,
+  "name": "Jump Space (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Co-op spaceship crew: two players in the same hangar and ship, each with their own screen and controller, through the free EOS Reimagined library.",
+  "path_gameroot": "",
+  "steam_appid": 1757300,
+  "exec": "Jump Space.exe",
+  "args": "",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=1757300 SteamGameId=1757300 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b;onlinefix64=d",
+  "use_goldberg": true,
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    960,
+    600
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": ".",
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_api_paths": [
+    "Jump Space_Data/Plugins/x86_64/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "Jump Space_Data/Plugins/x86_64/steam_api64.dll",
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_eos_paths": [
+    "Jump Space_Data/Plugins/x86_64/EOSSDK-Win64-Shipping.dll"
+  ],
+  "splitdeck_notes": "Online-Fix 0.7.16.7 Early Access (Unity, EOS, [EOSAuthWrapper]) tested with GE11, the isolated Steam API and EOS Reimagined (downloaded and checked by SplitDeck): one Epic identity per player on the local mesh, nothing reaches Epic. First start compiles shaders for several minutes; early access notice, unskippable intro. Native controllers. Host: Enter Hangar (the prologue is only a recommendation); then Start > Lobby Status: Make Public > Make Lobby Public (public only on the local EOSR mesh). Guest: Lobby Browser > Open Lobby Browser > Refresh: the host hangar is listed (Hangar, C-3 Catamaran, 1/4) > select the row with the D-pad > Join > Yes. The guest arrives as Client in the host hangar and sees the host character. Missions together, four players and remote friends untested."
+}

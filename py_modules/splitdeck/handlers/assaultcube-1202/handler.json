@@ -1,0 +1,25 @@
+{
+  "spec_ver": 3,
+  "name": "AssaultCube 1.2.0.2 (Linux)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Historical Linux 1.2.0.2 archive only, with SDL1.2 compatibility libraries. First-run graphics changes must be deferred on the test machine.",
+  "path_gameroot": "~/Games/AssaultCube_v1.2.0.2",
+  "exec": "assaultcube.sh",
+  "args": "-t -w$WIDTH -h$HEIGHT -e\"name $PROFILE; maxfps 60; bind RETURN [jump]; bind E [reload]; bind Q [shiftweapon 1]; connect $SERVER_HOST $SERVER_PORT\"",
+  "env": "",
+  "use_goldberg": false,
+  "max_players": 2,
+  "pause_between_starts": 2,
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_input_map": "openarena",
+  "splitdeck_join": {
+    "protocol": "udp",
+    "port": 28763
+  },
+  "splitdeck_server": "$GAMEDIR/bin_unix/linux_64_server -mlocalhost -i0.0.0.0 -f28763 -c4 -nSplitDeck -LF2 -NSplitDeck",
+  "splitdeck_notes": "1.2.0.2 only, not 1.3. First run: Start closes Quick setup; choose No when asked to apply graphics, then quit normally and restart. Applying graphics immediately crashed gamescope on the test machine. Replayed after restart: two LAN players, independent controls, firing/reload, armor pickup and clean exits. RT joins active play/fires, A jumps/confirms, X reloads, RB changes weapon, Start opens menu, D-pad navigates. Quit AssaultCube > Yes. Four players, a completed duel and external DeckLink joins unverified."
+}

@@ -1,0 +1,25 @@
+{
+  "spec_ver": 3,
+  "name": "BITROT (Linux, LAN)",
+  "author": "SplitDeck",
+  "version": "1",
+  "path_gameroot": "~/Games/BITROT",
+  "exec": "BITROT.x86_64",
+  "args": "--resolution $RESOLUTION -- --join=$SERVER_HOST --port=$SERVER_PORT",
+  "splitdeck_host_args": "--resolution $RESOLUTION -- --host --port=$SERVER_PORT --autostart --wait-players=1",
+  "max_players": 2,
+  "splitdeck_workdir": ".",
+  "splitdeck_render_size": [
+    960,
+    600
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_join": {
+    "protocol": "udp",
+    "port": 27050
+  },
+  "splitdeck_input_map": "generic",
+  "splitdeck_input_map_only": true,
+  "info": "The host starts a private LAN run as soon as the second player joins.",
+  "splitdeck_notes": "Official itch.io Linux 0.2.1 package imported through GameDeck. SplitDeck hosts and joins via local UDP 27050. The run starts automatically when the second player connects. Both controllers independently move and aim with the keyboard/mouse mapping."
+}

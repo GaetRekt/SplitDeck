@@ -1,0 +1,25 @@
+{
+  "spec_ver": 3,
+  "name": "Wildermyth (Windows LAN)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Windows 1.16+559: two LAN profiles in one mission, separate hero selection, movement and cameras. Native local mode shares one selected hero and camera.",
+  "path_gameroot": "",
+  "steam_appid": 763890,
+  "exec": "wildermyth.exe",
+  "args": "",
+  "env": "PROTON_USE_XALIA=0",
+  "use_goldberg": false,
+  "max_players": 2,
+  "pause_between_starts": 8,
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_profile_dirs": [
+    "players",
+    "logs",
+    "crashes"
+  ],
+  "splitdeck_notes": "Create distinct player names. Play > Multiplayer > Host/Join > Connect by IP and Port; guest 127.0.0.1:24100. Host starts or loads a campaign. Native controllers: left stick cursor, right stick camera, A action, D-pad up/down hero, LB/RB ability, Start menu. Names/IP need text entry; Escape may be needed to close tutorial help. Guest quits first; host Save and Quit, then select New Save. Campaigns belong to the host. Short shared mission verified, not a complete campaign. DeckLink presence only: external joining and Internet unverified."
+}

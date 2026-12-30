@@ -1,0 +1,34 @@
+{
+ "spec_ver": 3,
+ "name": "Remnant Records (Windows, network)",
+ "author": "SplitDeck",
+ "version": "1",
+ "info": "Online co-op ghost hunt over Photon: each player closes the microphone warning; the first player opens Play › Skip › Create and, once in the room, picks Copy room code (top left); the second player opens Play › Skip › Join and presses the paste button next to « Enter room from code »: the shared clipboard brings the host's code and the guest enters the room. Each player picks a role, the host picks a contract, the guest picks Ready and the host Start mission. The menus are not driven by the controller: left stick moves, right stick looks and steers the pointer.",
+ "path_gameroot": "",
+ "exec": "Remnant Records/Remnant Records.exe",
+ "args": "-screen-fullscreen 0 -screen-width $WIDTH -screen-height $HEIGHT",
+ "max_players": 4,
+ "pause_between_starts": 12,
+ "splitdeck_proton": "GE-Proton11-12-x86_64",
+ "splitdeck_render_max": [
+  1920,
+  1080
+ ],
+ "splitdeck_fps_limit": 30,
+ "splitdeck_workdir": "Remnant Records",
+ "steam_appid": 1916310,
+ "use_goldberg": true,
+ "splitdeck_share_steam_client": false,
+ "splitdeck_steam_allow_internet": true,
+ "splitdeck_steam_overlay": true,
+ "splitdeck_steam_unknown_stats": true,
+ "splitdeck_steam_api_paths": [
+  "Remnant Records/Remnant Records_Data/Plugins/x86_64/steam_api64.dll"
+ ],
+ "splitdeck_steam_interfaces_source": "Remnant Records/Remnant Records_Data/Plugins/x86_64/steam_api64.dll",
+ "env": "PROTON_USE_XALIA=0 SteamAppId=1916310 SteamGameId=1916310 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b;onlinefix64=d",
+ "splitdeck_min_height": 540,
+ "splitdeck_input_map": "generic",
+ "splitdeck_input_map_only": true,
+ "splitdeck_share_clipboard": true
+}

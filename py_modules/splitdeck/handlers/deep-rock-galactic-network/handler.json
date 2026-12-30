@@ -1,0 +1,28 @@
+{
+  "spec_ver": 3,
+  "name": "Deep Rock Galactic (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Two isolated dwarves join one mining expedition by an overlay invitation.",
+  "path_gameroot": "",
+  "steam_appid": 548430,
+  "runtime": "",
+  "exec": "FSD/Binaries/Win64/FSD-Win64-Shipping.exe",
+  "splitdeck_workdir": "FSD/Binaries/Win64",
+  "args": "-windowed -ResX=$WIDTH -ResY=$HEIGHT -UserDir=C:/users/steamuser/AppData/Local/SplitDeck/DeepRock",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=548430 SteamGameId=548430 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n",
+  "use_goldberg": true,
+  "max_players": 2,
+  "pause_between_starts": 8,
+  "splitdeck_min_height": 720,
+  "splitdeck_share_steam_client": false,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_fps_limit": 30,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_file_overrides": {
+    "Engine/Binaries/ThirdParty/Steamworks/Steamv151/Win64/steam_api64.dll": "Engine/Binaries/ThirdParty/Steamworks/Steamv151/Win64/steam_api64.of"
+  },
+  "splitdeck_render_size": [1280, 800],
+  "splitdeck_notes": "Windows 1.40.192448.0 observed. Requires the supplied original steam_api64.of beside the Steamv151 API; mounted read-only without modifying the installation. First launch took about three minutes on the test machine. Continue past news; new identities may start the tutorial, which can be skipped through Start > Skip Tutorial > Yes. Dismiss edition popups. Host opens the mission terminal with Tab, selects a mission and Host: Public, then confirms difficulty. Hold Shift+Tab briefly to open the experimental overlay, dismiss its warning and invite the other local profile. Guest accepts, closes the overlay and selects a class. Both enter the drop pod to start. Native sticks, RT fire and Start menu; keep RT held long enough for the minigun to spin up. Setup and invitations require keyboard/pointer. A short shared mining expedition, mutual avatars, independent movement/view/fire and normal exits were verified in diagnostics and replayed with the bundled handler (normal exits 0/0). Server browser remained empty; full objectives, voice, other editions and remote DeckLink guests remain unverified. Exit via Start > Exit to Desktop > Yes."
+}

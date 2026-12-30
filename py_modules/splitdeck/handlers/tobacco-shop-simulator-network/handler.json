@@ -1,0 +1,29 @@
+{
+  "spec_ver": 3,
+  "name": "Tobacco Shop Simulator (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "path_gameroot": "",
+  "steam_appid": 3211680,
+  "exec": "Tobacco Shop Simulator/TobaccoShopSim/Binaries/Win64/TobaccoShopSim-Win64-Shipping.exe",
+  "args": "-windowed -ResX=$WIDTH -ResY=$HEIGHT",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=3211680 SteamGameId=3211680 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b;onlinefix64=d",
+  "use_goldberg": true,
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "Tobacco Shop Simulator/TobaccoShopSim/Binaries/Win64",
+  "splitdeck_steam_api_paths": [
+    "Tobacco Shop Simulator/Engine/Binaries/ThirdParty/Steamworks/Steamv147/Win64/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "Tobacco Shop Simulator/Engine/Binaries/ThirdParty/Steamworks/Steamv147/Win64/steam_api64.dll",
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "info": "Two shopkeepers in the same tobacco shop, each with their own screen, through an isolated Steam API per player.",
+  "splitdeck_notes": "Online-Fix edition 0.1.026 (Unreal Engine 5, Steam sessions; GameDeck rc860). Found by the automatic setup on its first attempt (variant api) and confirmed in a session. Host: New Game, type a name, Start. Guest: Join Game, pick « <name> - Lea », Join Game. At the end of loading both screens say « Press Any Key to Start »: press a key. Both stand in the same tobacco shop."
+}

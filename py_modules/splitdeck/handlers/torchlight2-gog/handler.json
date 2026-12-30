@@ -1,0 +1,21 @@
+{
+  "spec_ver": 3,
+  "name": "Torchlight II (GOG)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Two GOG Windows 1.25.9.5 players joined one LAN game with isolated saves and controller pointers.",
+  "path_gameroot": "",
+  "steam_appid": 200710,
+  "exec": "Torchlight2.exe",
+  "args": "",
+  "env": "PROTON_USE_XALIA=0",
+  "use_goldberg": false,
+  "max_players": 2,
+  "pause_between_starts": 8,
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_input_map": "torchlight2",
+  "splitdeck_notes": "Select Torchlight2.exe, not TL2Diag/tl2diag.exe. Create distinct characters, select LAN, Create Game on the host and join its listed game on the other view. Left stick moves the pointer quickly, right stick precisely; A/RT left-click, B/LT right-click, LB holds position, RB shows loot, X/Y skills 1/2, D-pad skills 3\u20136, Back inventory, Start menu. Character/server names and passwords require text entry. Shared world, movement, firing and guest-first exit tested with two players. DeckLink LAN/Internet joining remains unverified; no automatic tunnel endpoint."
+}

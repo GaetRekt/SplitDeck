@@ -1,0 +1,36 @@
+{
+  "spec_ver": 3,
+  "name": "Astro Colony",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "The host opens a lobby from Multiplayer; the guest joins it from Public servers.",
+  "path_gameroot": "",
+  "exec": "Astro Colony/AstroColony/Binaries/Win64/AstroColony-Win64-Shipping.exe",
+  "args": "-windowed -ResX=$WIDTH -ResY=$HEIGHT",
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_max": [
+    1920,
+    1080
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "Astro Colony/AstroColony/Binaries/Win64",
+  "steam_appid": 1614550,
+  "use_goldberg": true,
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_steam_api_paths": [
+    "Astro Colony/Engine/Binaries/ThirdParty/Steamworks/Steamv151/Win64/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "Astro Colony/Engine/Binaries/ThirdParty/Steamworks/Steamv151/Win64/steam_api64.of",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=1614550 SteamGameId=1614550 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b;onlinefix64=d",
+  "splitdeck_render_size": [
+    960,
+    600
+  ],
+  "splitdeck_steam_auto_send_invite": true,
+  "splitdeck_steam_auto_accept_invite": true,
+  "splitdeck_notes": "Verified on GameDeck 23062023. The title and pause menus follow the controller; the Multiplayer, lobby and some dialogs need the pointer (a mouse or the touchscreen). Host: Multiplayer, type a server name, Host new game, Ready, Launch. Guest: Multiplayer, Public servers, Join next to the host's game, Ready. Both arrive on the same station; sticks move and look independently. Escape opens the pause menu in play: Back to main menu, then Quit to Desktop and Confirm. When the guest leaves, the host gets « Player left the game » and a recovery save."
+}

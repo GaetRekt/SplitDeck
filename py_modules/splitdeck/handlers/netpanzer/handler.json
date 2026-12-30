@@ -1,0 +1,28 @@
+{
+  "spec_ver": 3,
+  "name": "netPanzer (Linux)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Official Ubuntu netPanzer0.8.7. Install package separately.",
+  "path_gameroot": "/usr/games",
+  "exec": "netpanzer",
+  "args": "--connect=$SERVER",
+  "env": "",
+  "use_goldberg": false,
+  "max_players": 2,
+  "pause_between_starts": 4,
+  "splitdeck_render_size": [
+    800,
+    600
+  ],
+  "splitdeck_input_map": "torchlight2",
+  "splitdeck_join": {
+    "protocol": "tcp",
+    "port": 3030
+  },
+  "splitdeck_server": "/usr/games/netpanzer --dedicated --master_server=none",
+  "splitdeck_notes": "Choose a different flag for each player. Sticks move pointer; A selects a unit, then A orders movement, B cancels selection. Two independent armies and movement commands verified on local server. Start opens menu. Full battle and external DeckLink joins unverified. Resign > Yes exits the directly connected client; the last departure stops the server.",
+  "splitdeck_profile_defaults": {
+    ".netpanzer/config/client.cfg": "player.name = \"$PROFILE\"\n"
+  }
+}

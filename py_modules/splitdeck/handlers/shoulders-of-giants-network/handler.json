@@ -1,0 +1,37 @@
+{
+  "spec_ver": 3,
+  "name": "Shoulders of Giants (network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Online co-op: the first player hosts from the in-game Multiplayer menu; the second joins from Browse Games.",
+  "path_gameroot": "",
+  "exec": "Shoulders of Giants Ultimate/ShouldersOfGiants/Binaries/Win64/ShouldersOfGiants-Win64-Shipping.exe",
+  "args": "-windowed -ResX=$WIDTH -ResY=$HEIGHT",
+  "max_players": 4,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_max": [
+    1920,
+    1080
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "Shoulders of Giants Ultimate/ShouldersOfGiants/Binaries/Win64",
+  "steam_appid": 2283880,
+  "use_goldberg": true,
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_steam_api_paths": [
+    "Shoulders of Giants Ultimate/Engine/Binaries/ThirdParty/Steamworks/Steamv157/Win64/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "Shoulders of Giants Ultimate/Engine/Binaries/ThirdParty/Steamworks/Steamv157/Win64/steam_api64.dll",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=2283880 SteamGameId=2283880 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b;onlinefix64=d",
+  "splitdeck_eos_paths": [
+    "Shoulders of Giants Ultimate/ShouldersOfGiants/Binaries/Win64/RedpointEOS/EOSSDK-Win64-Shipping.dll"
+  ],
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_notes": "Online-Fix edition 1.9.6 (GameDeck, Unreal, Epic sign-in through RedpointEOS), Steam app 2283880. Qualified on 22 December 2026 with SplitDeck's Steam API isolated per player and EOS Reimagined. Each player starts a game (Start Game, a save slot, Start Game) and lands on the first planet. Lea opens the menu (Start), Multiplayer, Host a Game, Start Hosting: she goes to the Axial Tree hub. Tom opens Multiplayer, Browse Games and joins Lea's game (1/4): both robots stand at the Axial Tree, each screen shows both, the guest sees « Host's HEAT » and « Your HEAT », and each controller moves its own robot. The menu tabs are easier with the pointer. Leave with Quit from the menu, then Quit on the title screen (guest first)."
+}

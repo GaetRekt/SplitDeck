@@ -1,0 +1,29 @@
+{
+  "spec_ver": 3,
+  "name": "Journey to the Savage Planet (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "path_gameroot": "",
+  "steam_appid": 973810,
+  "exec": "Towers.exe",
+  "args": "-windowed -ResX=$WIDTH -ResY=$HEIGHT",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=973810 SteamGameId=973810 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;onlinefix64=b",
+  "use_goldberg": true,
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    960,
+    600
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": ".",
+  "splitdeck_share_steam_client": false,
+  "splitdeck_notes": "Tested GameDeck SteamRIP build6229624 + Online, displayed version1.0.10, GE-Proton11-12-x86_64. Uses isolated Steam identities and original interface metadata from Engine/Binaries/ThirdParty/Steamworks/Steamv150/Win64/steam_api64.of; game files remain unchanged. Host Cooperative, choose/create a Normal save, Invite Player and select the other local profile; wait until both names appear, then Start Game. Guest joins from the invitation; menus/setup were assisted with keyboard/pointer, Shift+Tab used once during the joining sequence. Separate native sticks and Start/Pause verified, movement replicated and mutual avatars visible in the ship. Initial loading can take minutes. Save files created separately, world save on host; saved-world reload, exploration outside the ship, combat, progression and external DeckLink LAN/Internet peers remain untested. Exit guest first through Pause > Exit Game; host returns to menus, then Exit. No automatic remote join endpoint. Menu navigation can be slow or miss short taps; pointer assistance and deliberate button holds were used. After guest leaves, host acknowledges Connection lost, waits for main menu, then Exit. Both exited0 without forced Stop.",
+  "splitdeck_steam_overlay": true,
+  "splitdeck_steam_api_paths": [
+    "Engine/Binaries/ThirdParty/Steamworks/Steamv150/Win64/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "Engine/Binaries/ThirdParty/Steamworks/Steamv150/Win64/steam_api64.of",
+  "info": "Two isolated profiles share the ship through a native co-op invitation."
+}

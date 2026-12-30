@@ -1,0 +1,31 @@
+{
+  "spec_ver": 3,
+  "name": "Knights Within",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "The guest starts in the host's Steam lobby once the host opens it to the public from the Keep.",
+  "path_gameroot": "",
+  "exec": "Knights Within/First_Attempt/Binaries/Win64/First_Attempt-Win64-Shipping.exe",
+  "args": "-windowed -ResX=$WIDTH -ResY=$HEIGHT",
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "Knights Within/First_Attempt/Binaries/Win64",
+  "steam_appid": 2406180,
+  "use_goldberg": true,
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_steam_api_paths": [
+    "Knights Within/Engine/Binaries/ThirdParty/Steamworks/Steamv153/Win64/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "Knights Within/Engine/Binaries/ThirdParty/Steamworks/Steamv153/Win64/steam_api64.dll",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=2406180 SteamGameId=2406180 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b;onlinefix64=d",
+  "splitdeck_steam_join_lobby": true,
+  "splitdeck_render_size": [
+    960,
+    600
+  ],
+  "splitdeck_notes": "Verified on GameDeck 0.0.242. The Keep's menus need the pointer; gameplay follows the controller. Host: START, close the welcome box, Escape, Lobby: Public; the guest, waiting on a black screen, enters the Keep at once. Host: walk to « Mission Select » in the middle of the Keep, E, Select Mission; both hold R to get Ready and the mission starts for the whole squad. Quit: Escape, Quit Game, Confirm."
+}

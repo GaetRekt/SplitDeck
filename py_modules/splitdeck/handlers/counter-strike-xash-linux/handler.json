@@ -1,0 +1,30 @@
+{
+  "spec_ver": 3,
+  "name": "Counter-Strike 1.6 (Xash3D, Linux, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Two players on the same server: the first player's game hosts de_dust2, the second joins it on its own.",
+  "path_gameroot": "",
+  "steam_appid": 10,
+  "exec": "cs16_b10211_x4246_c4034_cl0010r_lsb017r_linux_amd64/game/xash3d",
+  "args": "-game cstrike -windowed -width $WIDTH -height $HEIGHT -port 27016 -clientport 27006 +name $PROFILE +connect $SERVER",
+  "splitdeck_host_args": "-game cstrike -windowed -width $WIDTH -height $HEIGHT +name $PROFILE +ip 0.0.0.0 +sv_lan 1 +maxplayers 4 +map de_dust2",
+  "env": "",
+  "use_goldberg": false,
+  "max_players": 2,
+  "pause_between_starts": 20,
+  "splitdeck_join": {
+    "protocol": "udp",
+    "port": 27015
+  },
+  "splitdeck_join_lan": true,
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_fps_limit": 60,
+  "splitdeck_workdir": "cs16_b10211_x4246_c4034_cl0010r_lsb017r_linux_amd64/game",
+  "splitdeck_game_overlay": true,
+  "splitdeck_gamedeck_executable": "cs16_b10211_x4246_c4034_cl0010r_lsb017r_linux_amd64.run",
+  "splitdeck_notes": "RuTracker package build 10211 (GameDeck rc884): Counter-Strike 1.6 on the Xash3D engine, native Linux 64-bit. GameDeck keeps it as a self-extracting .run archive: extract it in the game folder first (it holds a tar.xz after the __ARCHIVE_BELOW__ line), which gives the cs16_b10211_x4246_c4034_cl0010r_lsb017r_linux_amd64 folder. Qualified on 20 December 2026: the first player's game hosts de_dust2 (+ip 0.0.0.0, LAN), the second connects to it on its own (+connect $SERVER, UDP 27015) with its own ports (-port 27016 -clientport 27006: both games run on the same machine and the engine opens 27015 in every instance, so the guest's packets came back to itself). Choose a team with 1 or 2 and a model with 5; both on the same side spawn together and see each other. Native gamepad support: each controller moves and turns only its player. Console: ` key (quit to leave). Each player has their own copy of the game folder."
+}

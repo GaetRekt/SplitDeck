@@ -1,0 +1,23 @@
+{
+  "spec_ver": 3,
+  "name": "0 A.D. (Linux packages)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "0 A.D. 0.28.0 package and public game data required. One native client per player; host from the multiplayer menu.",
+  "path_gameroot": "/usr/games",
+  "exec": "0ad",
+  "args": "-conf=windowed:true -conf=xres:$WIDTH -conf=yres:$HEIGHT -conf=rendererbackend:gl",
+  "env": "",
+  "use_goldberg": false,
+  "max_players": 2,
+  "pause_between_starts": 4,
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_input_map": "torchlight2",
+  "splitdeck_profile_defaults": {
+    ".config/0ad/config/user.cfg": "playername.multiplayer = \"$PROFILE\"\ngui.splashscreen.enable = \"false\"\n"
+  },
+  "splitdeck_notes": "On first launch, close Welcome with OK; the game may show new splash versions even when disabled. Two players tested in Acropolis Bay (2), Han factions, separate cursor and worker movement. Host: Multiplayer > Host New Game; guest: Connect by IP, 127.0.0.1 port20595 locally. Guest selects I am ready, then host Start Game. Sticks move cursor, A selects, B orders movement/actions, screen edges scroll. Native keyboard period selects an idle worker; mouse/pad selection is also available. Use the top-right Menu > Exit, wait for the menu animation; guest may choose I will return to avoid resigning, then Exit at title. Host leaving disconnects everyone. Native game may attempt UPnP; no automatic DeckLink readiness is advertised for this integrated host. Full matches, save/reload and external joins unverified."
+}

@@ -1,0 +1,34 @@
+{
+ "spec_ver": 3,
+ "name": "BROKE PROTOCOL: Online City RPG (Windows, network)",
+ "author": "SplitDeck",
+ "version": "1",
+ "info": "Two clients on a dedicated local server started with the session. Each player opens Play Online, presses Direct and connects to 127.0.0.1, port 5557, then registers once with their own name (Login afterwards). Players appear at random places in the city: Escape > Players > the other player > Teleport or Summon brings them together. Requires Xvfb. The game reads no controller: each player's controller drives a pointer and keys (left stick moves, right stick looks or moves the pointer, A clicks, Start is Escape).",
+ "path_gameroot": "",
+ "exec": "BROKE PROTOCOL Online City RPG/BrokeProtocol.exe",
+ "args": "-screen-fullscreen 0 -screen-width $WIDTH -screen-height $HEIGHT",
+ "max_players": 4,
+ "pause_between_starts": 12,
+ "splitdeck_proton": "GE-Proton11-12-x86_64",
+ "splitdeck_fps_limit": 30,
+ "splitdeck_workdir": "BROKE PROTOCOL Online City RPG",
+ "splitdeck_game_overlay": true,
+ "steam_appid": 696370,
+ "use_goldberg": true,
+ "splitdeck_share_steam_client": false,
+ "splitdeck_steam_allow_internet": true,
+ "splitdeck_steam_overlay": true,
+ "splitdeck_steam_api_paths": [
+  "BROKE PROTOCOL Online City RPG/BrokeProtocol_Data/Plugins/x86_64/steam_api64.dll"
+ ],
+ "splitdeck_steam_interfaces_source": "BROKE PROTOCOL Online City RPG/BrokeProtocol_Data/Plugins/x86_64/steam_api64.dll",
+ "env": "PROTON_USE_XALIA=0 SteamAppId=696370 SteamGameId=696370 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b;onlinefix64=d",
+ "splitdeck_render_size": [
+  1280,
+  720
+ ],
+ "splitdeck_server": "python3 \"$SPLITDECKDIR/brokeprotocol_server.py\" \"$GAMEDIR\" \"$SERVERHOME/brokeprotocol\" \"$PROTON\"",
+ "splitdeck_notes": "Online-Fix build 1.44 (Unity Mono, ENet), Steam app 696370. The edition's own server (BrokeProtocol.exe -batchmode, as in Server.bat) starts with the session under the selected Proton, in an isolated prefix and a hidden Xvfb display, from a private mirror of the game folder under SplitDeck/server-home/brokeprotocol/game: links to the game files, copies of its text files and a settings.json written for the session (server name SplitDeck, UDP 5557, HTTP TCP 5559, no whitelist, no announcements), and a SplitDeck group added to the server's groups.json that lets every account teleport to, summon or spectate another one (no kick, ban or stop). The game folder is never written. Requires Xvfb and free UDP 5557 and TCP 5559. The client has no connect argument: each player waits until the server is ready, then Play Online > Direct > host 127.0.0.1, port 5557 > Connect, and registers an account with its own name; accounts stay in the server prefix, so later sessions use Login. Spawns are random across the city: Escape > Players > other player > Teleport (or Summon) regroups them. Tested Online-Fix 1.44 (client shows 1.2) with GE-Proton11-12: both clients joined 127.0.0.1, registered, logged in again after a restart, teleported together without administrator rights, saw each other with independent keyboard and mouse, and the session ended with the server stopped and UDP 5557 freed. If a second console cannot join on 127.0.0.1, use this console's LAN IPv4. No automatic DeckLink join endpoint. Pads (26/12): ignored by the game; the generic translation drives each player alone.",
+ "splitdeck_input_map": "generic",
+ "splitdeck_input_map_only": true
+}

@@ -1,0 +1,25 @@
+{
+  "spec_ver": 3,
+  "name": "Minetest Game (Luanti Linux)",
+  "version": "1",
+  "path_gameroot": "/usr/games",
+  "exec": "luanti",
+  "args": "--go --address $SERVER_HOST --port $SERVER_PORT --name $PROFILE",
+  "env": "",
+  "use_goldberg": false,
+  "max_players": 2,
+  "pause_between_starts": 3,
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_input_map": "starbound",
+  "splitdeck_join": {
+    "protocol": "udp",
+    "port": 30001
+  },
+  "splitdeck_server": "/usr/libexec/luanti/luantiserver --gameid minetest --port 30001 --logfile \"\"",
+  "author": "SplitDeck",
+  "info": "Requires Ubuntu luanti, luanti-server and luanti-game-minetest packages. One local world and two isolated clients.",
+  "splitdeck_notes": "Luanti 5.10 / Minetest Game tested: automatic join, independent movement/jump/dig and shared terrain changes. Left stick moves, right stick aims/cursor, A jumps, RT digs/selects, LT uses, Y inventory, D-pad selects slots. Start > Exit to OS quits one client; server saves after both leave. World stays in SplitDeck server-home/.minetest/worlds/world. Local trial accounts have no password; set one in the game's menu before inviting others. Remote DeckLink joins unverified."
+}

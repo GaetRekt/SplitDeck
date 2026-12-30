@@ -1,0 +1,26 @@
+{
+  "spec_ver": 3,
+  "name": "OpenArena (Linux packages)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "OpenArena 0.8.8, Debian/Ubuntu packages: local dedicated server and one native Linux client per player. Install openarena and its ioquake3 dependencies first.",
+  "path_gameroot": "/usr/games",
+  "steam_appid": null,
+  "exec": "openarena",
+  "args": "+set name $PROFILE +set r_fullscreen 0 +set r_mode -1 +set r_customwidth $WIDTH +set r_customheight $HEIGHT +set in_joystick 0 +set cl_allowDownload 0 +set com_maxfps 60 +bind e weapnext +bind q weapprev +bind ENTER '\"+moveup\"' +connect $SERVER",
+  "env": "",
+  "use_goldberg": false,
+  "max_players": 4,
+  "pause_between_starts": 2,
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_input_map": "openarena",
+  "splitdeck_join": {
+    "protocol": "udp",
+    "port": 27961
+  },
+  "splitdeck_server": "/usr/lib/ioquake3/ioq3ded +set com_basegame baseoa +set fs_basepath /usr/lib/openarena +set com_homepath .openarena +set com_legacyprotocol 71 +set com_protocol 71 +set dedicated 1 +set net_ip 0.0.0.0 +set net_port 27961 +set sv_master1 \"\" +set sv_maxclients 4 +set bot_enable 0 +set g_gametype 0 +set fraglimit 0 +set timelimit 0 +map oa_dm1",
+  "splitdeck_notes": "Requires Debian/Ubuntu openarena and ioquake3 packages; this handler does not install them. Two players tested: automatic LAN join, replicated duel, separate movement/aim/fire/jump, menus and clean exits. A jumps/confirms; D-pad navigates; RT fires; X/RB cycle weapons; Y/Back scores; Start menu. Exit Game > Yes quits one instance; server stops after both exit. Network icon remained visible without a reproduced disconnect. Four players and external DeckLink joins unverified."
+}

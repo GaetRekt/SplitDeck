@@ -1,0 +1,23 @@
+{
+  "spec_ver": 3,
+  "version": "1",
+  "author": "SplitDeck",
+  "path_gameroot": "/usr/games",
+  "env": "",
+  "use_goldberg": false,
+  "max_players": 2,
+  "pause_between_starts": 4,
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_input_map": "torchlight2",
+  "name": "Warzone 2100 (Linux)",
+  "exec": "warzone2100.real",
+  "args": "--window --resolution=$WIDTHx$HEIGHT --noshadows --portmapping=false",
+  "info": "Ubuntu Warzone 2100 4.7 with native executable, kept inside the SplitDeck sandbox. Manual private LAN hosting.",
+  "splitdeck_profile_defaults": {
+    ".local/share/warzone2100/config": "[General]\nplayerName=$PROFILE\ngameName=SplitDeck\nlobbyserver=http://127.0.0.1:9/lobby\nportMapping=0\nnomousewarp=1\ntrapCursor=0\n"
+  },
+  "splitdeck_notes": "Fresh profiles use a private LAN lobby and their own names. Host: Multi Player > Host Game > Start Hosting. Guest: Join Game, type 127.0.0.1 in the address field. Both tick Ready. Sticks point; A/RT selects and orders, B/LT right-clicks (radar moves camera), Start opens menu. Units moved independently in Sk-Rush; guest leaves before Host Quit. Text entry needs keyboard. Existing profile settings are preserved. No dedicated-server endpoint or external DeckLink join qualified."
+}

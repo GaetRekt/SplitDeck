@@ -1,0 +1,18 @@
+{
+  "spec_ver": 3,
+  "name": "Cuphead",
+  "author": "SplitDeck",
+  "version": "2",
+  "info": "Native local shared-screen co-op. Windows 1.3.4 edition tested.",
+  "path_gameroot": "",
+  "steam_appid": 268910,
+  "runtime": "",
+  "exec": "Cuphead.exe",
+  "args": "-screen-fullscreen 0 -screen-width $WIDTH -screen-height $HEIGHT",
+  "env": "PROTON_USE_XALIA=0",
+  "use_goldberg": false,
+  "splitdeck_native_split": true,
+  "max_players": 2,
+  "splitdeck_share_steam_client": true,
+  "splitdeck_notes": "Choose a save slot; join as Mugman with Start or A on the second controller when prompted. GE-Proton11-12: separate movement, jumps A, shots X and dash Y tested in Forest Follies; damage, death and retry with both players observed. Map reload confirmed. Saves use the first SplitDeck profile. Level/boss completion, long-term progress and remote guests remain unverified."
+}

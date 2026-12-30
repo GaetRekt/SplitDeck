@@ -1,0 +1,34 @@
+{
+ "spec_ver": 3,
+ "name": "Dungeon of the Endless",
+ "author": "SplitDeck",
+ "version": "1",
+ "info": "Édition Online-Fix 1.1.5 : salon Steam de l'hôte rejoint automatiquement, manette convertie en pointeur",
+ "path_gameroot": "",
+ "exec": "Dungeon of the Endless/DungeonoftheEndless.exe",
+ "args": "-screen-fullscreen 0 -screen-width $WIDTH -screen-height $HEIGHT",
+ "max_players": 4,
+ "pause_between_starts": 12,
+ "splitdeck_proton": "GE-Proton11-12-x86_64",
+ "splitdeck_render_max": [
+  1920,
+  1080
+ ],
+ "splitdeck_fps_limit": 30,
+ "splitdeck_workdir": "Dungeon of the Endless",
+ "steam_appid": 249050,
+ "use_goldberg": true,
+ "splitdeck_share_steam_client": false,
+ "splitdeck_steam_allow_internet": true,
+ "splitdeck_steam_overlay": true,
+ "splitdeck_steam_api_paths": [
+  "Dungeon of the Endless/steam_api.dll"
+ ],
+ "splitdeck_steam_interfaces_source": "Dungeon of the Endless/steam_api.dll",
+ "env": "PROTON_USE_XALIA=0 SteamAppId=249050 SteamGameId=249050 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api=n;winmm=b",
+ "splitdeck_steam_join_lobby": true,
+ "splitdeck_min_height": 540,
+ "splitdeck_input_map": "generic",
+ "splitdeck_input_map_only": true,
+ "splitdeck_notes": "29/12/2026, Online-Fix v1.1.5 (GE-Proton 11-12, auto api+lobby@kbm). Lea : Multiplayer > Create a Session (Public) ; Tom démarre dans le salon par +connect_lobby. Start/Ready, même vaisseau d'évasion, chacun voit le nom de l'autre. Manette générique : stick droit = pointeur, A = clic gauche, B = clic droit (ouvrir une porte, déplacer le héros). Tom a ouvert une porte et changé de salle à la manette pendant que Lea restait sur place. Sortie : arrêt de session, code 0. L'ancien plantage au démarrage venait du dossier courant, corrigé depuis la 0.3.226."
+}

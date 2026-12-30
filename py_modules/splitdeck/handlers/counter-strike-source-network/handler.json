@@ -1,0 +1,36 @@
+{
+  "spec_ver": 3,
+  "name": "Counter-Strike: Source (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Two players on the same server: the first player's game hosts de_dust2, the second joins it on its own.",
+  "path_gameroot": "",
+  "steam_appid": 240,
+  "exec": "cstrike_win64.exe",
+  "args": "-game cstrike -windowed -noborder -w $WIDTH -h $HEIGHT -novid +joystick 1 +name $PROFILE +connect $SERVER",
+  "splitdeck_host_args": "-game cstrike -windowed -noborder -w $WIDTH -h $HEIGHT -novid +joystick 1 +name $PROFILE +sv_lan 1 +maxplayers 4 +map de_dust2",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=240 SteamGameId=240 UMU_ID=0 UMU_USE_STEAM=0",
+  "use_goldberg": true,
+  "max_players": 2,
+  "pause_between_starts": 45,
+  "splitdeck_join": {
+    "protocol": "udp",
+    "port": 27015
+  },
+  "splitdeck_join_lan": true,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": ".",
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_api_paths": [
+    "bin/x64/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "bin/x64/steam_api64.dll",
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_notes": "SteamRIP edition build 17399420 + LAN (Source, 64-bit cstrike_win64.exe started directly; GameDeck rc844) tested with GE11 and the isolated 64-bit Steam API. The edition's own loader (cstrike.exe) is not used. The first player's game hosts de_dust2 (+sv_lan 1 +maxplayers 4 +map de_dust2), the second player's game connects on its own (+connect to the console's LAN address) 45 s later. Each player picks a team (keys 1/2). Both were on the Counter-Terrorist side of the same round, each seeing the other on the radar. Another map: change +map in the host arguments. Native gamepad support (+joystick 1) not checked; bots not set up."
+}

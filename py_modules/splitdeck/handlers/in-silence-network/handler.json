@@ -1,0 +1,30 @@
+{
+  "spec_ver": 3,
+  "name": "In Silence (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "path_gameroot": "",
+  "steam_appid": 1361000,
+  "exec": "In Silence.exe",
+  "args": "-screen-fullscreen 0 -screen-width $WIDTH -screen-height $HEIGHT",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=1361000 SteamGameId=1361000 WINEDLLOVERRIDES=steam_api64=n UMU_ID=0 UMU_USE_STEAM=0",
+  "use_goldberg": true,
+  "max_players": 2,
+  "pause_between_starts": 8,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_steam_api_paths": [
+    "In Silence_Data/Plugins/x86_64/steam_api64.dll",
+    "In Silence_Data/Plugins/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "In Silence_Data/Plugins/1steam_api.dll",
+  "splitdeck_input_map": "insilence",
+  "splitdeck_notes": "Tested GameDeck SteamRIP1.01 only, GE11 and separate Steam identities. Requires the supplied original 1steam_api.dll metadata at the declared path. Both clients: Low graphics, VSync off, Apply. Host: Multiplayer, Create Lobby, Public, Europe, AI creature, two survivors. Guest: Multiplayer, Refresh, Join own host; both Ready, then host Start. Shared Forest round, independent movement/view, flashlight Y and crouch B demonstrated. Left stick WASD, right stick mouse; A jump, X interact, LB sprint, RB flashbang, Back information, Start pause, L3 stone, R3 reload. Actions beyond movement/view/flashlight/crouch/pause are mapped but not gameplay-qualified. Menus assisted by pointer. Quit: Start, Quit Game, wait for title, Quit; guest then host. Voice, complete escape/hunt, saves/reload and external joins unverified. No automatic DeckLink endpoint.",
+  "info": "Two survivors in the same Forest round with isolated controller-to-keyboard/mouse translation. Assisted menus; see the guide for tested actions and limits."
+}

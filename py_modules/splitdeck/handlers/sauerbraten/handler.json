@@ -1,0 +1,25 @@
+{
+  "spec_ver": 3,
+  "name": "Sauerbraten (Linux packages)",
+  "version": "1",
+  "path_gameroot": "/usr/games",
+  "exec": "sauerbraten",
+  "args": "-t -w$WIDTH -h$HEIGHT -lcomplex -x\"name $PROFILE; maxfps 60; bind RETURN [jump]; bind E [weapon]; bind Q [weapon]; sleep 2000 [connect $SERVER_HOST $SERVER_PORT]\"",
+  "env": "",
+  "use_goldberg": false,
+  "max_players": 2,
+  "pause_between_starts": 4,
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_input_map": "openarena",
+  "splitdeck_join": {
+    "protocol": "udp",
+    "port": 28785
+  },
+  "splitdeck_server": "/usr/games/cube2-server -mlocalhost -i0.0.0.0 -j28785 -c4 -nSplitDeck",
+  "author": "SplitDeck",
+  "info": "Sauerbraten and cube2-server packages required. Two local clients share a dedicated server.",
+  "splitdeck_notes": "Two players tested on Ubuntu. Clients join automatically; on an empty server, each player votes for the same game mode/map using Start > vote game mode/map (tested FFA, complex). Right stick moves the menu cursor; RT selects. A jumps, RT fires, X/RB switch weapon. Start > Disconnect returns to title, then Quit. Shared movement, firing and replicated jump verified. No automatic initial map, completed duel, four-player or external DeckLink validation."
+}

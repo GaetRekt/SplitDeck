@@ -1,0 +1,44 @@
+{
+  "spec_ver": 3,
+  "name": "Storm Chasers (Online-Fix, local PlayFab and Photon)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Two storm chasers in the same online session, through the local PlayFab and Photon servers.",
+  "path_gameroot": "",
+  "exec": "Storm Chasers/Storm Chasers.exe",
+  "args": "-screen-fullscreen 0 -screen-width $WIDTH -screen-height $HEIGHT",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=862800 SteamGameId=862800 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b;onlinefix64=d",
+  "steam_appid": 862800,
+  "use_goldberg": true,
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "",
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "Storm Chasers",
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_steam_api_paths": [
+    "Storm Chasers/Storm Chasers_Data/Plugins/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "Storm Chasers/Storm Chasers_Data/Plugins/steam_api64.dll",
+  "splitdeck_photon_server": true,
+  "splitdeck_playfab": {
+    "domains": [
+      "playfacapi.com"
+    ],
+    "title_data": {
+      "GAME_VERSION": "0.8.0",
+      "BETA_VERSION": "0.8.0",
+      "INITIAL_INFO": "Open Online > Free Roaming > Create Private. The host should close the Free Roaming prompt before the second player uses Join Private Game with the same name and password.",
+      "XP_MULTIPLIER": "1",
+      "LEVEL_UNLOCK_AWARDS": "{\"levelRewards\":[]}"
+    }
+  },
+  "splitdeck_isolated_network": true,
+  "splitdeck_notes": "GameDeck Online-Fix 0.8.0. Local PlayFab authenticates both players and supplies the title data required by this edition. The local Photon server hosts their shared Free Roaming world. Close the host’s Free Roaming prompt before the guest joins. Both controllers move and aim independently in play. Exit the session from the pause menu, go back to the main menu, then confirm exit to desktop."
+}

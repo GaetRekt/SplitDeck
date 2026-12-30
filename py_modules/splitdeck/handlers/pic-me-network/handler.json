@@ -1,0 +1,33 @@
+{
+ "spec_ver": 3,
+ "name": "Pic-Me! (Windows, network)",
+ "author": "SplitDeck",
+ "version": "1",
+ "info": "Online party card game: the first player opens Host and presses Create Lobby; the second player opens Join, picks the host's lobby in Public and presses Join Lobby. Both stand in the same saloon before the first round. The game reads no controller: each player's controller drives a pointer and keys (left stick moves, right stick looks or moves the pointer, A clicks, Start is Escape). Typing answers needs a keyboard.",
+ "path_gameroot": "",
+ "exec": "Pic-Me!/Pic-ME.exe",
+ "args": "--windowed --resolution $WIDTHx$HEIGHT",
+ "max_players": 4,
+ "pause_between_starts": 12,
+ "splitdeck_proton": "GE-Proton11-12-x86_64",
+ "splitdeck_fps_limit": 30,
+ "splitdeck_workdir": "Pic-Me!",
+ "steam_appid": 3265280,
+ "use_goldberg": true,
+ "splitdeck_share_steam_client": false,
+ "splitdeck_steam_allow_internet": true,
+ "splitdeck_steam_overlay": true,
+ "splitdeck_steam_api_paths": [
+  "Pic-Me!/steam_api64.dll"
+ ],
+ "splitdeck_steam_interfaces_source": "Pic-Me!/steam_api64.of",
+ "env": "PROTON_USE_XALIA=0 SteamAppId=3265280 SteamGameId=3265280 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b;onlinefix64=d",
+ "splitdeck_directplay_exit": true,
+ "splitdeck_render_size": [
+  1280,
+  720
+ ],
+ "splitdeck_notes": "Online-Fix build (Godot, Steam lobbies, GameDeck), Steam app 3265280. Qualified on 25 December 2026. GameDeck asked which executable to keep (Pic-ME.exe). Lea: Host › Create Lobby (saloon, lobby id on her board). Tom: Join › Public › « LEA'S LOBBY 1/8 » › Join Lobby: face to face in the saloon, « TOM » and « LEA » shown, « 2/4 » on the board; Tom turns and strafes while Lea's view stays still and shows his head turning. Session stopped cleanly. Controllers checked on a fresh reinstall on 26 December 2026: the game ignores the pad, the generic translation drives each player alone.",
+ "splitdeck_input_map": "generic",
+ "splitdeck_input_map_only": true
+}

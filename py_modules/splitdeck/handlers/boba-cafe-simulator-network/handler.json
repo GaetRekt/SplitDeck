@@ -1,0 +1,34 @@
+{
+  "spec_ver": 3,
+  "name": "Boba Cafe Simulator (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Run one bubble tea shop on two screens. The guest joins the private room automatically.",
+  "path_gameroot": "",
+  "exec": "Boba Cafe Simulator/BobaCafeSimulator/Binaries/Win64/BobaCafeSimulator-Win64-Shipping.exe",
+  "splitdeck_gamedeck_executable": "Boba Cafe Simulator/BobaCafeSimulator.exe",
+  "args": "-windowed -ResX=$WIDTH -ResY=$HEIGHT",
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [960, 600],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "Boba Cafe Simulator/BobaCafeSimulator/Binaries/Win64",
+  "splitdeck_input_map": "generic",
+  "splitdeck_input_map_only": true,
+  "steam_appid": 3683770,
+  "use_goldberg": true,
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_steam_join_lobby": true,
+  "splitdeck_steam_api_paths": [
+    "Boba Cafe Simulator/BobaCafeSimulator/Binaries/Win64/steam_api64.dll",
+    "Boba Cafe Simulator/Engine/Binaries/ThirdParty/Steamworks/Steamv157/Win64/steam_api64.dll"
+  ],
+  "splitdeck_ini_values": {
+    "Boba Cafe Simulator/BobaCafeSimulator/Binaries/Win64/OnlineFix.ini": {"Main": {"FakeAppId": "3683770"}}
+  },
+  "env": "PROTON_USE_XALIA=0 SteamAppId=3683770 SteamGameId=3683770 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=n,b;onlinefix64=n",
+  "splitdeck_notes": "GameDeck 1.060en. Host: Multiplayer > New Game > Invite Only > Confirm. SplitDeck starts the guest with +connect_lobby. Both players appear in the same shop."
+}

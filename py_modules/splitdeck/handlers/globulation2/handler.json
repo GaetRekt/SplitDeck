@@ -1,0 +1,20 @@
+{
+  "spec_ver": 3,
+  "name": "Globulation2 modern (Linux)",
+  "author": "SplitDeck",
+  "version": "2",
+  "info": "Official0.11.9.2 portable Ubuntu22 package; bind usr/bin/glob2. Older0.9.4.4 is not qualified.",
+  "exec": "usr/bin/glob2",
+  "args": "play --window-size 1280x800 --no-fullscreen --username $PROFILE --data-dir \"$GAMEDIR/usr/share/glob2\"",
+  "env": "LD_LIBRARY_PATH=\"$GAMEDIR/usr/lib/glob2\" LD_PRELOAD=\"\" SDL_ENABLE_STEAM_SCREEN_KEYBOARD=0",
+  "use_goldberg": false,
+  "max_players": 2,
+  "pause_between_starts": 4,
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_input_map": "torchlight2",
+  "splitdeck_notes": "Choose desktop controls. Host a LAN map with two human slots; copy its pairing link privately into the guest join field, then Ready/Start. Discovery alone is insufficient: WSS7489 requires the pinned host fingerprint, not a bare IP. Left/right sticks coarse/fine pointer, A select/place, B cancel, Start match menu. Leave match, confirm, then Quit reports/main menu. Names/link entry require keyboard or clipboard. Revision2 disables SDL3 Steam keyboard launch inside the isolated HOME; fresh two-player replay passed with independent construction, native exits and no installer dialogs. No automatic DeckLink joining or external guest verified.",
+  "splitdeck_share_clipboard": true
+}

@@ -1,0 +1,32 @@
+{
+  "spec_ver": 3,
+  "name": "Phantom Squad (network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Steam lobby game: the first player hosts the training lobby; the second player's game receives the invitation and joins it.",
+  "path_gameroot": "",
+  "exec": "Phantom Squad/PhantomSquad.exe",
+  "args": "-screen-fullscreen 0 -screen-width $WIDTH -screen-height $HEIGHT",
+  "max_players": 4,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_max": [
+    1920,
+    1080
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "Phantom Squad",
+  "steam_appid": 2841770,
+  "use_goldberg": true,
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_steam_api_paths": [
+    "Phantom Squad/PhantomSquad_Data/Plugins/x86_64/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "Phantom Squad/PhantomSquad_Data/Plugins/x86_64/steam_api64.dll",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=2841770 SteamGameId=2841770 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b;onlinefix64=d",
+  "splitdeck_steam_lobby_invite": true,
+  "splitdeck_steam_lobby_invite_after": 30,
+  "splitdeck_notes": "Online-Fix edition (GameDeck) 1.2.0.461f50, Steam app 2841770, Unity. Qualified on 22 December 2026 with SplitDeck's Steam API isolated per player. Both games play an intro first (wait for the menu). Lea selects Play, Host and Skip tutorial, then closes the Lobby instructions; 30 s after her lobby exists, SplitDeck hands its invitation to Tom's game, which joins the same training lobby (Join Friend in the menu relies on the Steam overlay and is not needed). Each player's tag shows the other's name; each controller moves its own soldier. Leave from the pause menu (guest first)."
+}

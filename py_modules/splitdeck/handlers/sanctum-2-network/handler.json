@@ -1,0 +1,35 @@
+{
+  "spec_ver": 3,
+  "name": "Sanctum 2",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Player 1 opens a campaign map directly; player 2 joins it from Join Game.",
+  "path_gameroot": "",
+  "exec": "Sanctum 2/Binaries/Win32/SanctumGame-Win32-Shipping.exe",
+  "args": "-windowed -ResX=$WIDTH -ResY=$HEIGHT",
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_max": [
+    1920,
+    1080
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "Sanctum 2/Binaries/Win32",
+  "steam_appid": 210770,
+  "use_goldberg": true,
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_steam_api_paths": [
+    "Sanctum 2/Binaries/Win32/steam_api.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "Sanctum 2/Binaries/Win32/steam_api_o.dll",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=210770 SteamGameId=210770 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api=n;winmm=b",
+  "splitdeck_render_size": [
+    960,
+    600
+  ],
+  "splitdeck_host_args": "RockyFields_01?listen -windowed -ResX=$WIDTH -ResY=$HEIGHT",
+  "splitdeck_notes": "Verified on GameDeck 16122014. The campaign maps stay locked until the Introduction is won alone; player 1 therefore starts RockyFields_01 (Construction Site) as a listen server from the command line. Player 2: press A at the title, Join Game, then X to refresh Quickmatch and A on the host's « Game Lobby · Campaign ». Both arrive on the same map with their own resources; Back marks a player ready for the wave, RT fires. Menus follow the left stick; dialogs need the D-pad. Quit: Start, Leave Game, then Exit Game and Yes (D-pad left) at the main menu. Another map: replace RockyFields_01 with GiantTrees_01, Swamp_01, Facility_02… (Levels/Playable)."
+}

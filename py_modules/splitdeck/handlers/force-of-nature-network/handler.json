@@ -1,0 +1,42 @@
+{
+ "spec_ver": 3,
+ "name": "Force of Nature (Windows, network)",
+ "author": "SplitDeck",
+ "version": "1",
+ "info": "Online co-op survival crafting: the first player makes a world once with New game, then opens Multiplayer (Beta) › or start new game, picks that world and presses Play; the second player opens Multiplayer (Beta) and picks the host's world. When both are listed, the host presses Play and both land on the same beach. The game reads the mouse and keyboard.",
+ "path_gameroot": "",
+ "exec": "Force of Nature/ForceOfNatureDX11.exe",
+ "args": "",
+ "max_players": 4,
+ "pause_between_starts": 12,
+ "splitdeck_proton": "UMU-Proton-10.0-4",
+ "splitdeck_render_max": [
+  1920,
+  1080
+ ],
+ "splitdeck_fps_limit": 30,
+ "splitdeck_workdir": "Force of Nature",
+ "steam_appid": 568570,
+ "use_goldberg": true,
+ "splitdeck_share_steam_client": false,
+ "splitdeck_steam_allow_internet": true,
+ "splitdeck_steam_overlay": true,
+ "splitdeck_steam_api_paths": [
+  "Force of Nature/steam_api.dll"
+ ],
+ "splitdeck_steam_interfaces_source": "Force of Nature/steam_api.dll",
+ "env": "PROTON_USE_XALIA=0 SteamAppId=568570 SteamGameId=568570 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api=n;winmm=b;onlinefix=d",
+ "splitdeck_prefix_components": [
+  "d3dx9_28",
+  "d3dx9_43",
+  "d3dcompiler_43"
+ ],
+ "splitdeck_render_size": [
+  960,
+  600
+ ],
+ "splitdeck_input_map": "generic",
+ "splitdeck_input_map_only": true,
+ "splitdeck_gamedeck_executable": "Force of Nature/ForceOfNature.exe",
+ "splitdeck_notes": "Online-Fix build 1.1.20 (.NET 2.0 x86 with SlimDX, GameDeck), Steam app 568570. Qualified on 25 December 2026. Two fixes were needed under Proton. Microsoft's June 2010 d3dx9_43 and d3dcompiler_43 compile its effects (Wine's stops at « E5017 »). The game passes its OggVorbis_File struct to vorbisfile.dll as a .NET class copied on every call, and libvorbisfile keeps a pointer into that struct which then points into the freed copy: Windows reuses the block, Wine does not, and the game crashed in vorbis_synthesis just after « Device: OK ». This profile mounts, for the session only, a vorbisfile.dll rebuilt from libvorbis 1.3.7 (BSD, Xiph.Org; patch and licence beside this file) that re-anchors that pointer on every call. The mouse is read in relative mode. Lea: New game › « lea » › Save and Exit › Multiplayer › start new game › « lea » › Play; Tom: Multiplayer › « Lea [ lea ] »: « Lea (Creator) / Tom » on both, Play › same beach, each beside the other; Lea walks into the water while Tom's view stays still and shows her moving. Session stopped cleanly."
+}

@@ -1,0 +1,18 @@
+{
+  "spec_ver": 3,
+  "name": "Lethal Company",
+  "author": "SplitDeck",
+  "version": "2",
+  "info": "Windows build under Proton. Two separate clients tested in the same LAN ship with version 81.",
+  "path_gameroot": "",
+  "steam_appid": 1966720,
+  "runtime": "",
+  "exec": "Lethal Company.exe",
+  "args": "-screen-fullscreen 0 -screen-width $WIDTH -screen-height $HEIGHT",
+  "env": "PROTON_USE_XALIA=0",
+  "use_goldberg": false,
+  "pause_between_starts": 8,
+  "splitdeck_min_height": 480,
+  "max_players": 2,
+  "splitdeck_notes": "Choose LAN on both clients with the left stick and A. First: Host > Local-only > Confirm (move up from Back). Wait until the host can move in the ship, then second: Join LAN session; joining during host loading blocked a replay. Two players, separate movement/cameras and landing on Experimentation tested. X operates the ship lever. Terminal text entry, salvage objectives and Internet are not validated. Some editions require a keyboard for a launcher dialog."
+}

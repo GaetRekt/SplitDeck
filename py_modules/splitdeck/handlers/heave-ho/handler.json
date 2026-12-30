@@ -1,0 +1,17 @@
+{
+  "spec_ver": 3,
+  "name": "Heave Ho",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Native local shared-screen co-op. Windows GOG 1.01 (40814) tested.",
+  "path_gameroot": "",
+  "steam_appid": 905340,
+  "runtime": "",
+  "exec": "HeaveHo.exe",
+  "args": "-screen-fullscreen 0 -screen-width $WIDTH -screen-height $HEIGHT",
+  "env": "PROTON_USE_XALIA=0",
+  "use_goldberg": false,
+  "splitdeck_native_split": true,
+  "max_players": 2,
+  "splitdeck_notes": "Start, Cooperative, select a course, then A on each controller to join and confirm Ready. Sticks move arms; triggers grab. Hold A to skip the tutorial. GE-Proton11-12: two characters, separate arm movement and platform grabs verified in the tutorial and first course. Saves use the first SplitDeck profile. Course completion, four players and remote guests are not validated."
+}

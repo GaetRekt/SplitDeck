@@ -1,0 +1,40 @@
+{
+  "spec_ver": 3,
+  "name": "Rune Gold 1.07 (Linux, LAN)",
+  "version": "1",
+  "path_gameroot": "",
+  "exec": "Rune Original/game/System/rune-bin",
+  "splitdeck_workdir": "Rune Original/game/System",
+  "env": "LC_ALL=C RUNE_DATA_PATH=. LD_LIBRARY_PATH=.",
+  "args": "\"$SERVER?Name=$PROFILE\" -windowed -log",
+  "splitdeck_host_args": "\"DM-Hel?Game=RuneI.RuneMultiPlayer?Listen?Name=$PROFILE\" -windowed -log",
+  "splitdeck_join": {
+    "protocol": "udp",
+    "port": 7777
+  },
+  "splitdeck_isolated_network": true,
+  "splitdeck_game_overlay": true,
+  "splitdeck_render_size": [
+    960,
+    600
+  ],
+  "splitdeck_fps_limit": 45,
+  "pause_between_starts": 14,
+  "max_players": 2,
+  "splitdeck_ini_values": {
+    "Rune Original/game/System/Default.ini": {
+      "SDLDrv.SDLClient": {
+        "UseJoystick": "True",
+        "StartupFullscreen": "False",
+        "WindowedViewportX": "960",
+        "WindowedViewportY": "600"
+      }
+    }
+  },
+  "author": "SplitDeck",
+  "info": "Start two native clients. The guest joins the host's DM-Hel match automatically.",
+  "splitdeck_notes": "Loki Linux 1.07 (GameDeck, Rune Gold + Mods). Qualified on 13 December 2026: Lea hosts DM-Hel (RuneMultiPlayer, listen server), Tom connects to it automatically; « Tom entered the game » on the host, chat shared, independent movement and camera. 32-bit SDL 1.2 rune-bin started from System with RUNE_DATA_PATH=. and each player's ~/.loki/rune/System created beforehand, as Loki's « rune » script does (the script itself splits the install path at its spaces). The URL must come first on the command line. Game folder copied per player. Exit: console (~) then exit. Gamepad axes not tuned yet.",
+  "splitdeck_profile_defaults": {
+    ".loki/rune/System/splitdeck.txt": "Rune preferences folder for this player (SplitDeck).\n"
+  }
+}

@@ -1,0 +1,30 @@
+{
+ "spec_ver": 3,
+ "name": "Eggstraction (Windows, network)",
+ "author": "SplitDeck",
+ "version": "1",
+ "info": "Online chickens-against-farmer heist: the first player presses Host, then Start; the second player presses Join and the host's lobby. Each picks a character, the second player presses Ready and the host starts the game. With two players one of them is the farmer. The game reads the mouse and keyboard.",
+ "path_gameroot": "",
+ "exec": "Eggstraction/Eggstraction/Binaries/Win64/ChickenGame-Win64-Shipping.exe",
+ "args": "-windowed -ResX=$WIDTH -ResY=$HEIGHT",
+ "max_players": 4,
+ "pause_between_starts": 12,
+ "splitdeck_proton": "GE-Proton11-12-x86_64",
+ "splitdeck_fps_limit": 30,
+ "splitdeck_workdir": "Eggstraction/Eggstraction/Binaries/Win64",
+ "steam_appid": 2355860,
+ "use_goldberg": true,
+ "splitdeck_share_steam_client": false,
+ "splitdeck_steam_allow_internet": true,
+ "splitdeck_steam_overlay": true,
+ "splitdeck_steam_api_paths": [
+  "Eggstraction/Engine/Binaries/ThirdParty/Steamworks/Steamv151/Win64/steam_api64.dll"
+ ],
+ "splitdeck_steam_interfaces_source": "Eggstraction/Engine/Binaries/ThirdParty/Steamworks/Steamv151/Win64/steam_api64.dll",
+ "env": "PROTON_USE_XALIA=0 SteamAppId=2355860 SteamGameId=2355860 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b;onlinefix64=d",
+ "splitdeck_render_size": [
+  1280,
+  720
+ ],
+ "splitdeck_notes": "Online-Fix build 23052024 (Unreal Engine 4, Steam online subsystem, GameDeck), Steam app 2355860. Qualified on 26 December 2026. The game refuses a window shorter than 720 pixels (« The current resolution is too low to run this game »), hence the fixed 1280x720 render scaled into each half. Lea: Host, Start (« Lea's Lobby »). Tom: Join, « Lea's Lobby 1/5 », characters picked, Ready; Lea starts. Lea plays a chicken and Tom the farmer on the same farm with a shared countdown; they meet near the tractor, each sees the other, and each moves alone. A new round starts by itself when the countdown ends. The session ended cleanly. No automatic DeckLink join endpoint."
+}

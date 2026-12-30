@@ -1,0 +1,31 @@
+{
+  "spec_ver": 3,
+  "name": "Drive Beyond Horizons (Windows, co-op)",
+  "author": "SplitDeck",
+  "version": "1",
+  "path_gameroot": "",
+  "steam_appid": 2625420,
+  "exec": "DriveBeyondHorizons.exe",
+  "args": "-windowed -ResX=$WIDTH -ResY=$HEIGHT",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=2625420 SteamGameId=2625420 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=onlinefix64=d;steam_api64=n;winmm=b",
+  "use_goldberg": true,
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_share_steam_client": false,
+  "splitdeck_workdir": ".",
+  "splitdeck_notes": "Tested Online-Fix 09072026 (build 24130387) with GE11 and the experimental isolated Steam API. Set Low graphics on each player. Host: New (or Continue) > No Limit > Multiplayer, Public, 2 players, Start; set Game Type back to Multiplayer when continuing a save. Host pause: left-click the guest in the built-in friends panel to send an invitation; guest: accept it in the overlay (AcceptGameInvite), the guest loads into the host's world. Mutual avatars and separate controls (sticks move/look, jump, crouch); RT opens the garage door and takes the wheel, X leaves the seat. Host Save and Exit, guest returns to title and Quit: normal 0/0 exits. Menus, overlay and invitation are pointer-assisted and sometimes need the window focus back. Driving the starting car was not obtained (fuel, ignition and pedals not checked); save reload and external friends untested.",
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_steam_api_paths": [
+    "DriveBeyondHorizons/Plugins/SteamCorePro/Source/ThirdParty/SteamLibrary/redistributable_bin/win64/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "DriveBeyondHorizons/Plugins/SteamCorePro/Source/ThirdParty/SteamLibrary/redistributable_bin/win64/steam_api64.dll",
+  "splitdeck_steam_api_variant": "experimental",
+  "info": "Two players walk around the same garage world with separate controllers; the guest joins by in-game invitation."
+}

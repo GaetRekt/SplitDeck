@@ -1,0 +1,33 @@
+{
+ "spec_ver": 3,
+ "name": "Praetorians HD Remaster (réseau)",
+ "author": "SplitDeck",
+ "version": "1",
+ "info": "Multiplayer through the game's own server list, SplitDeck's Steam API isolated per player. The game is played with the mouse: each controller drives its own pointer (right stick pointer, A left click, B right click). The first player opens Multiplayer, Create, Accept, picks a map and Accept; the second opens Multiplayer, Refresh, selects the host's game and Join, then Ready; the host starts the battle.",
+ "path_gameroot": "",
+ "exec": "Praetorians HD Remaster/Praetorians/Binaries/Win64/Praetorians-Win64-Shipping.exe",
+ "args": "-windowed -ResX=$WIDTH -ResY=$HEIGHT",
+ "max_players": 4,
+ "pause_between_starts": 12,
+ "splitdeck_proton": "GE-Proton11-19-x86_64",
+ "splitdeck_render_max": [
+  1920,
+  1080
+ ],
+ "splitdeck_fps_limit": 30,
+ "splitdeck_workdir": "Praetorians HD Remaster/Praetorians/Binaries/Win64",
+ "steam_appid": 1100420,
+ "use_goldberg": true,
+ "splitdeck_share_steam_client": false,
+ "splitdeck_steam_allow_internet": true,
+ "splitdeck_steam_overlay": true,
+ "splitdeck_steam_api_paths": [
+  "Praetorians HD Remaster/Engine/Binaries/ThirdParty/Steamworks/Steamv139/Win64/steam_api64.dll"
+ ],
+ "splitdeck_steam_interfaces_source": "Praetorians HD Remaster/Engine/Binaries/ThirdParty/Steamworks/Steamv139/Win64/steam_api64_of.dll",
+ "env": "PROTON_USE_XALIA=0 SteamAppId=1100420 SteamGameId=1100420 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b;onlinefix64=d",
+ "splitdeck_min_height": 720,
+ "splitdeck_input_map": "generic",
+ "splitdeck_input_map_only": true,
+ "splitdeck_notes": "Online-Fix edition 1.02 (GameDeck), Steam app 1100420. Qualified on 28 December 2026 with the automatic setup's api: the second player found « Lea's Game » after Refresh and joined (both names and pings in the host's room), Ready then Start, both armies on the Snowy Pass map in the same battle, and each player ordered their own units (Lea's auxiliary infantry and Tom's auxiliary archers moved separately). The translation api@kbm was checked afterwards: the right stick moves only that player's pointer and A clicks. Menus were clicked with the pointer during the test. The session stops in 5 s."
+}

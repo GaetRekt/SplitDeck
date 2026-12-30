@@ -1,0 +1,36 @@
+{
+  "spec_ver": 3,
+  "name": "Zeno Clash II",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Create a campaign game, then find it from the guest seat's campaign menu.",
+  "path_gameroot": "",
+  "exec": "Zeno Clash 2/Binaries/Win32/ZC2.exe",
+  "args": "-windowed -ResX=$WIDTH -ResY=$HEIGHT",
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_max": [
+    1920,
+    1080
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "Zeno Clash 2/Binaries/Win32",
+  "steam_appid": 215690,
+  "use_goldberg": true,
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_steam_api_paths": [
+    "Zeno Clash 2/Binaries/Win32/steam_api.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "Zeno Clash 2/Binaries/Win32/steam_api_o.dll",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=215690 SteamGameId=215690 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api=n;winmm=b",
+  "splitdeck_render_size": [
+    960,
+    600
+  ],
+  "splitdeck_steam_auto_send_invite": true,
+  "splitdeck_steam_auto_accept_invite": true,
+  "splitdeck_notes": "Verified on GameDeck 1.04. Each seat chooses Play Campaign and Chapter 1. Host: Create Game, turn Voice Chat off and choose Start Game. Guest: Find Game, then Find Games and Join Game when the session appears. Both players enter the same bar fight. The sticks move and look independently, and LT and RT throw punches. Press Start, choose Exit Game and Accept, then repeat at the title screen."
+}

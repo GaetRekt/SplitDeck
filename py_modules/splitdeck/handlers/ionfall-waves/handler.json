@@ -1,0 +1,26 @@
+{
+  "spec_ver": 3,
+  "name": "IONFALL (Linux, Co-op Waves)",
+  "author": "SplitDeck",
+  "version": "1",
+  "path_gameroot": "~/Games/IONFALL",
+  "exec": "ionfall.x86_64",
+  "args": "--resolution $RESOLUTION -- --join $SERVER --name $PROFILE",
+  "splitdeck_server": "$GAMEDIR/ionfall.x86_64 --headless -- --server --name SplitDeck --map station --mode waves --bots 0 --bot-difficulty easy --port 47710 --no-discovery",
+  "max_players": 2,
+  "pause_between_starts": 2,
+  "splitdeck_workdir": ".",
+  "splitdeck_render_size": [
+    960,
+    600
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_join": {
+    "protocol": "udp",
+    "port": 47710
+  },
+  "splitdeck_input_map": "generic",
+  "splitdeck_input_map_only": true,
+  "info": "Starts a local Co-op Waves server and joins both players automatically.",
+  "splitdeck_notes": "Official Linux 0.9.7 release. Both players join the local UDP 47710 Co-op Waves server and enter Station automatically. The controllers independently move, aim and fire."
+}

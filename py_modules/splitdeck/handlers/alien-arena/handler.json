@@ -1,0 +1,28 @@
+{
+  "spec_ver": 3,
+  "name": "Alien Arena (Linux packages)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Official Debian/Ubuntu Alien Arena 7.71.7 package and data required. Two native clients join a private dedicated arena.",
+  "path_gameroot": "/usr/games",
+  "exec": "alien-arena",
+  "args": "+set cl_IRC_connect_at_startup 0 +set vid_fullscreen 0 +set gl_mode -1 +set vid_width $WIDTH +set vid_height $HEIGHT +set name $PROFILE +exec splitdeck-controls.cfg +connect $SERVER",
+  "env": "",
+  "use_goldberg": false,
+  "max_players": 2,
+  "pause_between_starts": 4,
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_input_map": "openarena",
+  "splitdeck_profile_defaults": {
+    ".local/share/cor-games/arena/splitdeck-controls.cfg": "bind ENTER \"+moveup\"\nbind CTRL \"+movedown\"\nbind e \"weapnext\"\nbind q \"weapprev\"\n"
+  },
+  "splitdeck_join": {
+    "protocol": "udp",
+    "port": 27910
+  },
+  "splitdeck_server": "/usr/games/alien-arena +set cl_IRC_connect_at_startup 0 +set dedicated 1 +set deathmatch 1 +set sv_public 0 +set port 27910 +set maxclients 4 +map dm-purgatory",
+  "splitdeck_notes": "Two players tested in dm-purgatory: separate movement, aim, firing, jump and clean menu exits after disabling automatic IRC. A jumps/confirms, B crouches, RT fires, LT secondary fire, X/RB cycle weapons, Y/Back scores, Start menu, D-pad navigates. Wait for each menu transition before confirming Quit Game > Yes. The first trial with automatic IRC left one client stuck during shutdown; disabling it passed a replay, without proving the exact engine fault. Config bindings are seeded once per profile and remain editable. Bots are present. Four players and external DeckLink joins unverified."
+}

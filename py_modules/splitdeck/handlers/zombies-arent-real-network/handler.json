@@ -1,0 +1,35 @@
+{
+  "spec_ver": 3,
+  "name": "Zombies Aren't Real (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "The guest automatically joins after the invitation. Each controller independently points and places units on the shared map.",
+  "path_gameroot": "",
+  "exec": "Zombies-Arent-Real-NEW/zombies-arent-real.exe",
+  "args": "",
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "Zombies-Arent-Real-NEW",
+  "splitdeck_input_map": "generic",
+  "splitdeck_input_map_only": true,
+  "splitdeck_game_overlay": true,
+  "steam_appid": 5185890,
+  "use_goldberg": true,
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_steam_api_paths": [
+    "Zombies-Arent-Real-NEW/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "Zombies-Arent-Real-NEW/steam_api64.dll",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=5185890 SteamGameId=5185890 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b",
+  "splitdeck_steam_auto_send_invite": true,
+  "splitdeck_steam_auto_accept_invite": true,
+  "splitdeck_notes": "GameDeck build 0.44.0. Open Free Play on the host. Select Invite Friend, wait for the guest to connect, then play an included map. Right stick moves the pointer, A or RT clicks, D-pad left selects the first deploy slot."
+}

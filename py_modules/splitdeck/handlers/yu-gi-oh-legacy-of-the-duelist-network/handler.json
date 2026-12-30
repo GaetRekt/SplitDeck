@@ -1,0 +1,32 @@
+{
+ "spec_ver": 3,
+ "name": "Yu-Gi-Oh! Legacy of the Duelist (Windows, network)",
+ "author": "SplitDeck",
+ "version": "1",
+ "info": "Online duel through Steam lobbies (SplitDeck's emulator). Menus move with the left stick (the d-pad does not). The first player opens Multiplayer, Player Match, Create Match, then Create; the second opens Multiplayer, Player Match, Find Match, Search and joins the listed lobby with A. The first player presses A (Start); both play rock-paper-scissors, then duel each other, each controller playing its own hand (read natively).",
+ "path_gameroot": "",
+ "exec": "Yu-Gi-Oh Legacy of the Duelist/YuGiOh.exe",
+ "args": "",
+ "max_players": 4,
+ "pause_between_starts": 12,
+ "splitdeck_proton": "GE-Proton11-12-x86_64",
+ "splitdeck_render_max": [
+  1920,
+  1080
+ ],
+ "splitdeck_fps_limit": 30,
+ "splitdeck_workdir": "Yu-Gi-Oh Legacy of the Duelist",
+ "steam_appid": 480650,
+ "use_goldberg": true,
+ "splitdeck_share_steam_client": false,
+ "splitdeck_steam_allow_internet": true,
+ "splitdeck_steam_overlay": true,
+ "splitdeck_steam_unknown_stats": true,
+ "splitdeck_steam_api_paths": [
+  "Yu-Gi-Oh Legacy of the Duelist/steam_api64.dll"
+ ],
+ "splitdeck_steam_interfaces_source": "Yu-Gi-Oh Legacy of the Duelist/steam_api64.of",
+ "env": "PROTON_USE_XALIA=0 SteamAppId=480650 SteamGameId=480650 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b;onlinefix64=d",
+ "splitdeck_min_height": 480,
+ "splitdeck_notes": "Online-Fix edition (GameDeck), Steam app 480650. Qualified on 28 December 2026 with SplitDeck's Steam API isolated per player: lobby with both names, the duel starts and a card summoned by one player appears on the other's field. Leave with the session stop."
+}

@@ -1,0 +1,30 @@
+{
+  "spec_ver": 3,
+  "name": "Last Train Outta' Wormtown (Windows, online)",
+  "author": "SplitDeck",
+  "version": "1",
+  "path_gameroot": "",
+  "steam_appid": 2318480,
+  "exec": "Last Train Out Of WormTown.exe",
+  "args": "-screen-fullscreen 0 -screen-width $WIDTH -screen-height $HEIGHT",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=2318480 SteamGameId=2318480 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b;onlinefix64=d",
+  "use_goldberg": true,
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    960,
+    600
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": ".",
+  "splitdeck_share_steam_client": false,
+  "splitdeck_notes": "Tested Online-Fix 06072023 (early access) with GE11 and the isolated Steam API; the lobby goes through Unity Relay and needs the online service. Each player: dismiss the welcome message, Play. Host: Host (private lobby), read the Game Code at the top right. Guest: type the code in Enter Lobby Code, Join. One player must be the Worm: the guest presses Switch Sides, then both press Ready Up. Humans and Worm share the round with separate controls (the game's native controller support). Pause > Leave Game on each player, Leave on the host's result screen, then Quit: normal 0/0 exits. Menus are pointer-assisted. Objectives, a full round and external friends untested.",
+  "splitdeck_steam_api_paths": [
+    "Last Train Out Of WormTown_Data/Plugins/x86_64/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "Last Train Out Of WormTown_Data/Plugins/x86_64/steam_api64.dll",
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "info": "A human and the Worm play the same online round, each with their own controller."
+}

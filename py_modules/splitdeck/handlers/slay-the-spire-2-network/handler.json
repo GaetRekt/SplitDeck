@@ -1,0 +1,26 @@
+{
+  "spec_ver": 3,
+  "name": "Slay the Spire 2 (Linux, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Co-op deckbuilder: two players climb the Spire together, each with their own hand and screen.",
+  "path_gameroot": "",
+  "steam_appid": 2868840,
+  "runtime": "",
+  "exec": "SlayTheSpire2",
+  "splitdeck_workdir": ".",
+  "args": "--rendering-driver vulkan --windowed --resolution $WIDTHx$HEIGHT",
+  "env": "",
+  "use_goldberg": true,
+  "max_players": 2,
+  "pause_between_starts": 8,
+  "splitdeck_steam_api_paths": [
+    "data_sts2_linuxbsd_x86_64/libsteam_api.so"
+  ],
+  "splitdeck_render_size": [
+    960,
+    600
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_notes": "Native Linux build 0.113.1 (Godot) tested on the test machine with the emulated Steam API per player; point the game folder at the directory that contains SlayTheSpire2 (the package's 'game' folder, not its zenity 'start' script). Both instances detect their own Xbox controller. First launch per player: Early Access notice (Y), then Multiplayer and the first-run warning (B = Ignore). Host: Multiplayer > Host, choose the character. Guest: Multiplayer > Join, 'Choose Friend to Join' lists the host by name, select it. Both lobbies list Lea and Tom; both confirm, decline tutorials (B), and the run starts on the same map with the same timer; the first fight shows both characters against the same enemy, each player with their own hand. Controller input to an instance can lag when the other window has focus; a click in the lagging window (or waiting a second between presses) restores it. Full run, four players and remote friends untested."
+}

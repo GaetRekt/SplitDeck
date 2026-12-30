@@ -1,0 +1,21 @@
+{
+  "spec_ver": 3,
+  "name": "SuperTuxKart",
+  "author": "SplitDeck",
+  "version": "2",
+  "info": "Free and open-source kart racer (supertuxkart.net), fully playable with a controller. A local LAN server starts once; each player joins it from the menu with their own controller.",
+  "path_gameroot": "~/Games/SuperTuxKart-1.5-linux-x86_64",
+  "steam_appid": null,
+  "runtime": "",
+  "exec": "run_game.sh",
+  "args": "--windowed --screensize=$RESOLUTION",
+  "splitdeck_first_run_args": "--init-user --windowed --screensize=$RESOLUTION",
+  "env": "USER=$PROFILE LOGNAME=$PROFILE",
+  "use_goldberg": false,
+  "pause_between_starts": 2.0,
+  "game_null_paths": [],
+  "max_players": 4,
+  "splitdeck_min_height": 480,
+  "splitdeck_server": "$GAMEDIR/run_game.sh --lan-server=SplitDeck --no-graphics --port=2759 --max-players=8 --owner-less --min-players=$INSTANCECOUNT",
+  "splitdeck_notes": "Each player: Online > Local networking > Find Server > SplitDeck > Join (left stick and A; the D-pad is not bound by default). Wait for the lobby countdown. Xbox race controls: Y accelerate, X brake, left stick steer, LB nitro, RB drift, B fire, Back rescue. Two local players tested in a race; race finish and remote guests remain unverified. Automatic connection is disabled because it selected the keyboard instead of the pad in testing. Free game: supertuxkart.net (1.5 for Linux)."
+}

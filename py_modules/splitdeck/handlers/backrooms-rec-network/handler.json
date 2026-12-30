@@ -1,0 +1,40 @@
+{
+ "spec_ver": 3,
+ "name": "Backrooms Rec. (Windows, network)",
+ "author": "SplitDeck",
+ "version": "1",
+ "info": "Online co-op found-footage horror: each player accepts the brightness screen; the first player opens Multiplayer › Create Lobby › Create; the second player opens Multiplayer › Refresh Lobbies and Join on the host's lobby; the host picks Launch. Played with keyboard and mouse: left stick moves, right stick looks and steers the menu pointer.",
+ "path_gameroot": "",
+ "exec": "Backrooms Rec/SCPExperiences/Binaries/Win64/SCPExperiences-Win64-Shipping.exe",
+ "args": "-windowed -ResX=$WIDTH -ResY=$HEIGHT",
+ "max_players": 4,
+ "pause_between_starts": 12,
+ "splitdeck_proton": "GE-Proton11-19-x86_64",
+ "splitdeck_render_max": [
+  1920,
+  1080
+ ],
+ "splitdeck_fps_limit": 30,
+ "splitdeck_workdir": "Backrooms Rec/SCPExperiences/Binaries/Win64",
+ "steam_appid": 2275020,
+ "use_goldberg": true,
+ "splitdeck_share_steam_client": false,
+ "splitdeck_steam_allow_internet": true,
+ "splitdeck_steam_overlay": true,
+ "splitdeck_steam_unknown_stats": true,
+ "splitdeck_steam_api_paths": [
+  "Backrooms Rec/Engine/Binaries/ThirdParty/Steamworks/Steamv153/Win64/steam_api64.dll"
+ ],
+ "splitdeck_steam_interfaces_source": "Backrooms Rec/Engine/Binaries/ThirdParty/Steamworks/Steamv153/Win64/steam_api64.dll",
+ "env": "PROTON_USE_XALIA=0 SteamAppId=2275020 SteamGameId=2275020 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=n,b;onlinefix64=n",
+ "splitdeck_ini_values": {
+  "Backrooms Rec/SCPExperiences/Binaries/Win64/OnlineFix.ini": {
+   "Main": {
+    "FakeAppId": "2275020"
+   }
+  }
+ },
+ "splitdeck_min_height": 720,
+ "splitdeck_input_map": "generic",
+ "splitdeck_input_map_only": true
+}

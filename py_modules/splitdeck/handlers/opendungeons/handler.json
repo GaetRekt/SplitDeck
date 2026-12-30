@@ -1,0 +1,19 @@
+{
+  "spec_ver": 3,
+  "name": "OpenDungeons (Linux)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Official0.7.1 Linux64 portable archive; bundled Ogre/CEGUI libraries and libzzip-0-13t64 required.",
+  "exec": "opendungeons.x86_64",
+  "args": "",
+  "env": "LD_LIBRARY_PATH=\"$GAMEDIR/lib\" LD_PRELOAD=\"\"",
+  "use_goldberg": false,
+  "max_players": 2,
+  "pause_between_starts": 4,
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_input_map": "opendungeons",
+  "splitdeck_notes": "Multiplayer > lower Host/Join (not master server), select a two-player map, enter separate names and127.0.0.1, assign factions then Start. Tested Small1vs1 with two Keepers, each summons a Kobold on their temple. Sticks coarse/fine pointer; A select/cast, B cancel/drop/slap, D-pad camera, LB/RB zoom, L3 temple, R3 view, X skills, Y help, Back objectives, Start menu. Quit Game > Yes returns to title, then Quit. TCP31222 integrated host, manual join; no automatic DeckLink join. Supplied fresh-profile replay passed: each Keeper summons a Kobold, camera movement/temple centering and Start menu verified, native0/0 exits. Full rooms/combat/save reload untested."
+}

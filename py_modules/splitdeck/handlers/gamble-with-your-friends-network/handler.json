@@ -1,0 +1,31 @@
+{
+  "spec_ver": 3,
+  "name": "Gamble With Your Friends (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "path_gameroot": "",
+  "steam_appid": 3892270,
+  "exec": "Gamble With Your Friends/Gamble With Your Friends.exe",
+  "args": "-screen-fullscreen 0 -screen-width $WIDTH -screen-height $HEIGHT",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=3892270 SteamGameId=3892270 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b;onlinefix64=d",
+  "use_goldberg": true,
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "Gamble With Your Friends",
+  "splitdeck_steam_api_paths": [
+    "Gamble With Your Friends/Gamble With Your Friends_Data/Plugins/x86_64/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "Gamble With Your Friends/Gamble With Your Friends_Data/Plugins/x86_64/steam_api64.dll",
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_steam_auto_send_invite": true,
+  "splitdeck_steam_auto_accept_invite": true,
+  "info": "Two gamblers in the same apartment, each with their own screen, through an isolated Steam API per player and automatic lobby invites.",
+  "splitdeck_notes": "Online-Fix edition 1.0.11 (Unity Mono, Mirror over Steam lobbies, Dissonance voice; GameDeck rc860). Found by the automatic setup (variant api@invite) and confirmed in a session. At the start the game asks « Are you feeling lucky? »: answer NO, since YES is a gamble that may quit the game. Host: click the + at the top right once: the host's emulator sends the invite and the guest's accepts it; both show LEA'S LOBBY. Do not click again where the guest's square appears: that kicks the guest, who can then no longer rejoin that lobby. Host: Host Game, YES I AM, New Game. Both wake up in the same apartment."
+}

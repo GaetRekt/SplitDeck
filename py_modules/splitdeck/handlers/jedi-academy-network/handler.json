@@ -1,0 +1,49 @@
+{
+  "spec_ver": 3,
+  "name": "Star Wars Jedi Knight: Jedi Academy (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Two Jedi on the same server: the first player's game hosts a Free For All arena, the second joins it on its own.",
+  "path_gameroot": "",
+  "steam_appid": 6020,
+  "exec": "GameData/jamp.exe",
+  "args": "+set r_fullscreen 0 +set r_mode 6 +set in_joystick 1 +set name $PROFILE +connect $SERVER",
+  "splitdeck_host_args": "+set r_fullscreen 0 +set r_mode 6 +set in_joystick 1 +set name $PROFILE +set sv_maxclients 4 +set g_gametype 0 +map mp/ffa1",
+  "env": "PROTON_USE_XALIA=0 __GL_ExtensionStringVersion=17700 MESA_EXTENSION_MAX_YEAR=2003",
+  "use_goldberg": false,
+  "max_players": 2,
+  "pause_between_starts": 25,
+  "splitdeck_join": {
+    "protocol": "udp",
+    "port": 29070
+  },
+  "splitdeck_join_lan": true,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "GameData",
+  "splitdeck_game_overlay": true,
+  "splitdeck_console": {
+    "key": "asciitilde",
+    "window": "jedi",
+    "close": true,
+    "host": {
+      "delay": 15,
+      "commands": [
+        "team free"
+      ]
+    },
+    "guest": {
+      "delay": 20,
+      "commands": [
+        "team free"
+      ]
+    }
+  },
+  "splitdeck_share_steam_client": false,
+  "splitdeck_gamedeck_executable": "JediAcademy.exe",
+  "splitdeck_notes": "GOG 1.01 (Appnetica package, GameDeck rc884); the multiplayer executable jamp.exe does not use GOG Galaxy. Qualified on 20 December 2026: the first player's game starts a Free For All server on mp/ffa1, the second connects to it on its own (+connect $SERVER, UDP 29070), then SplitDeck types team free in each console, so both enter the arena with no menu. At start the engine writes its game libraries (uix86.dll, cgamex86.dll) into GameData/base: each player gets its own copy of the game folder (splitdeck_game_overlay), otherwise the second start overwrites the libraries the host is using and the host quits. The Quake III engine crashes on today's long OpenGL extension string: the environment limits it. Window in 1024x768 (r_mode 6). Each player has its own controller (joystick enabled, sticks turn and look; bind them to movement in Controls if you prefer), keyboard and mouse. Console: Shift+`. Type quit there to leave."
+}

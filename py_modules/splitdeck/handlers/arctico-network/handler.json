@@ -1,0 +1,21 @@
+{
+  "spec_ver": 3,
+  "name": "Arctico (Windows GOG, local Photon)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Start a local Photon session and join the host's expedition with its game ID.",
+  "path_gameroot": "",
+  "exec": "Arctico.exe",
+  "args": "-screen-fullscreen 0 -screen-width $WIDTH -screen-height $HEIGHT",
+  "env": "PROTON_USE_XALIA=0",
+  "steam_appid": 325210,
+  "use_goldberg": false,
+  "splitdeck_photon_server": true,
+  "splitdeck_workdir": ".",
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [1280, 720],
+  "splitdeck_fps_limit": 30,
+  "pause_between_starts": 12,
+  "max_players": 2,
+  "splitdeck_notes": "GameDeck GOG 3.0. Host: start an expedition, open the pause menu and select CO-OP mode > Take my game online. Guest: Join a friend > Continue, then enter the four-digit Game ID. The 1280x720 window keeps the dog-naming Done button accessible."
+}

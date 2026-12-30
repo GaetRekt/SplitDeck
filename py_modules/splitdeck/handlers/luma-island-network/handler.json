@@ -1,0 +1,27 @@
+{
+  "spec_ver": 3,
+  "name": "Luma Island (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Two separate characters share a network farm.",
+  "path_gameroot": "",
+  "steam_appid": 2408820,
+  "exec": "Luma Island.exe",
+  "args": "-screen-fullscreen 0 -screen-width $WIDTH -screen-height $HEIGHT",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=2408820 SteamGameId=2408820 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n",
+  "use_goldberg": true,
+  "max_players": 2,
+  "pause_between_starts": 8,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_api_paths": [
+    "Luma Island_Data/Plugins/x86_64/steam_api64.dll"
+  ],
+  "splitdeck_notes": "Windows 1.1.9.26376. Complete the Steam emulator installation when prompted. Each player keeps a separate identity and saves. Host: Load / New, select character and mode, then Start > Multiplayer > All Friends and confirm. Guest: Join Game, select the host and wait for loading. Native sticks move; A uses the nearby tool. Guest quits the world first, then Quit from the title; host saves and quits next. In Quit confirmation, press left then A: Cancel is selected by default. Private and bundled trials verified a shared farm, separate movement and harvesting. Bundled replay recovered the saved farm and inventories; host Hay+1 and guest Hay+2 observed. The replay setup and controls used native controllers; first character creation used the pointer. Full campaign and external DeckLink guests remain unverified."
+}

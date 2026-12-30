@@ -1,0 +1,30 @@
+{
+  "spec_ver": 3,
+  "name": "Nine-Ball Roulette (network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Steam lobby game: the first player creates a public lobby, the second joins it from the lobby list.",
+  "path_gameroot": "",
+  "exec": "Nine-Ball Roulette/Nine_Ball_Roulette.exe",
+  "args": "",
+  "max_players": 4,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_max": [
+    1920,
+    1080
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "Nine-Ball Roulette",
+  "steam_appid": 3376250,
+  "use_goldberg": true,
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_steam_api_paths": [
+    "Nine-Ball Roulette/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "Nine-Ball Roulette/steam_api64.dll",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=3376250 SteamGameId=3376250 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b;onlinefix64=d",
+  "splitdeck_notes": "Online-Fix edition 1.1.5 (GameDeck), Steam app 3376250, Unity. Qualified on 21 December 2026 with SplitDeck's Steam API isolated per player. Menus are driven with the controller (the pointer only activates the highlighted line): Lea selects Start Game, Create Lobby, OK; Tom selects Start Game, then the line « 1/4 Lea's Lobby » above Refresh. Both sit at the same table (2/4), Lea selects Start Game: in the match each player sees the other across the pool table, each controller moves its own player or cue ball. Leave with Start, Quit Game (back to the lobby list), Back, then Quit Game and OK on the main menu."
+}

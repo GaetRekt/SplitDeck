@@ -1,0 +1,25 @@
+{
+  "spec_ver": 3,
+  "name": "Rainbow Six Vegas 2 (Windows, LAN co-op)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Two operators in the same LAN co-op story mission, each player in a network of their own on the console.",
+  "path_gameroot": "",
+  "steam_appid": 15120,
+  "exec": "Binaries/R6Vegas2_Game.exe",
+  "args": "-windowed ResX=$WIDTH ResY=$HEIGHT",
+  "env": "PROTON_USE_XALIA=0",
+  "use_goldberg": false,
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "Binaries",
+  "splitdeck_share_steam_client": false,
+  "splitdeck_isolated_network": true,
+  "splitdeck_notes": "SteamRIP package 252092 (1.03, no Steam API; GameDeck rc852). LAN co-op: each player runs in a network of their own (splitdeck_isolated_network). Started directly with R6Vegas2_Game.exe in a 1280x800 window. Keyboard menus. Press a key on the title; the first launch opens the character customization (Return through the defaults). Host: STORY > HOST A COOP MATCH > LAN > START NEW GAME, pick a difficulty: the mission starts. Guest: STORY > JOIN A COOP MATCH > LAN: the host's match is listed (COOP STORY, 1/2, join in progress), Return to join. Both operators then play the same mission."
+}

@@ -1,0 +1,25 @@
+{
+  "spec_ver": 3,
+  "name": "Splinter Cell: Chaos Theory (Windows, LAN co-op)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Two players in the same LAN co-op mission, each player in a network of their own on the console.",
+  "path_gameroot": "",
+  "steam_appid": 13570,
+  "exec": "System/splintercell3.exe",
+  "args": "",
+  "env": "PROTON_USE_XALIA=0",
+  "use_goldberg": false,
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "System",
+  "splitdeck_share_steam_client": false,
+  "splitdeck_isolated_network": true,
+  "splitdeck_notes": "SteamRIP package 252084 (1.05, no Steam API; GameDeck rc852). LAN co-op: each player runs in a network of their own (splitdeck_isolated_network). Escape skips the intro videos; keyboard menus. COOP > LAN on both sides. Host: CREATE GAME, keep the settings (Training mission by default), CREATE GAME, then LAUNCH once the guest is ready. Guest: JOIN GAME, the host's game is listed (Mission, Training), Return to join, then READY. Both players start the same mission, each with the partner's bar in the HUD."
+}

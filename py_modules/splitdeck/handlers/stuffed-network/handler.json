@@ -1,0 +1,34 @@
+{
+ "spec_ver": 3,
+ "name": "Stuffed (Windows, network)",
+ "author": "SplitDeck",
+ "version": "1",
+ "info": "Online co-op shooter against nightmares: the first player opens Play › Online › Host Public; the second player opens Play › Online › Join and arrives in the same lobby; the host starts the game. The game reads each player's controller.",
+ "path_gameroot": "",
+ "exec": "Stuffed.exe",
+ "args": "-screen-fullscreen 0 -screen-width $WIDTH -screen-height $HEIGHT -screen-quality \"Very Low\"",
+ "max_players": 4,
+ "pause_between_starts": 12,
+ "splitdeck_proton": "GE-Proton11-12-x86_64",
+ "splitdeck_render_max": [
+  1920,
+  1080
+ ],
+ "splitdeck_fps_limit": 30,
+ "splitdeck_workdir": ".",
+ "steam_appid": 1243200,
+ "use_goldberg": true,
+ "splitdeck_share_steam_client": false,
+ "splitdeck_steam_allow_internet": true,
+ "splitdeck_steam_overlay": true,
+ "splitdeck_steam_api_paths": [
+  "Stuffed_Data/Plugins/x86_64/steam_api64.dll"
+ ],
+ "splitdeck_steam_interfaces_source": "Stuffed_Data/Plugins/x86_64/steam_api64.dll",
+ "env": "PROTON_USE_XALIA=0 SteamAppId=1243200 SteamGameId=1243200 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b DXVK_CONFIG=dxgi.maxDeviceMemory=1024;dxgi.maxSharedMemory=1024;dxvk.maxMemoryBudget=3396",
+ "splitdeck_min_height": 540,
+ "splitdeck_playfab": true,
+ "splitdeck_isolated_network": true,
+ "splitdeck_photon_server": true,
+ "splitdeck_notes": "FitGirl build 1.0.0 (Unity Mono, Photon Bolt, PlayFab login by Steam ticket, GameDeck), Steam app 1243200. Qualified on 27 December 2026 with the automatic @playfab and @low variants: the publisher's PlayFab refused the emulator's ticket (OFFLINE), and at full quality the host's game crashed while loading the level with 7.1 of 8 GiB of video memory in use. Lea: Play › Online › Host Public › Start Game. Tom: Play › Online › Join. Both names in the lobby and on the score screen; in wave 1 Tom sees « LEA » ahead, Lea turns and sees « TOM » by the door while Tom strafes. Session stopped cleanly."
+}

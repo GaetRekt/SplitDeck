@@ -1,0 +1,31 @@
+{
+  "spec_ver": 3,
+  "name": "Saints Row IV: Re-Elected (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "The whole campaign for two, each player in a network of their own on the console.",
+  "path_gameroot": "",
+  "steam_appid": 206420,
+  "exec": "Saints Row IV/SaintsRowIV.exe",
+  "args": "",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=206420 SteamGameId=206420 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api=n;winmm=b;onlinefix=d",
+  "use_goldberg": true,
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "Saints Row IV",
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_api_paths": [
+    "Saints Row IV/steam_api.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "Saints Row IV/steam_api_of.dll",
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_isolated_network": true,
+  "splitdeck_notes": "Online-Fix edition Complete (32-bit; GameDeck rc844). Like Saints Row: The Third, the game listens on a fixed port, so each player runs in a network of their own (splitdeck_isolated_network). Found by the automatic setup. Native controllers. Host: CO-OP CAMPAIGN > LAN GAME > NEW GAME, difficulty, then wait. Guest: CO-OP CAMPAIGN > LAN GAME > FIND GAME, select the host. The host accepts the join request (\u00ab Tom joined the game \u00bb), then START CO-OP GAME: both players are in the same opening."
+}

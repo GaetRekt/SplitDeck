@@ -1,0 +1,18 @@
+{
+  "spec_ver": 3,
+  "name": "Lovers in a Dangerous Spacetime",
+  "author": "SplitDeck",
+  "version": "2",
+  "info": "Native local shared-screen co-op. Windows 1.4.5 tested.",
+  "path_gameroot": "",
+  "steam_appid": 252110,
+  "runtime": "",
+  "exec": "LoversInADangerousSpacetime.exe",
+  "args": "-screen-fullscreen 0 -screen-width $WIDTH -screen-height $HEIGHT",
+  "env": "PROTON_USE_XALIA=0",
+  "use_goldberg": false,
+  "splitdeck_native_split": true,
+  "max_players": 2,
+  "splitdeck_notes": "Play Game, choose a save slot, then join and confirm each character with A on both selected controllers. GE-Proton11-12: separate movement and gun stations tested with two players. Tutorial partly played, then skipped through the game menu; first sector replayed with simultaneous ship movement and separate shield control. X enters/uses a station; A leaves it. Saves belong to the first SplitDeck profile. Full levels, four players and remote guests are not validated.",
+  "splitdeck_share_steam_client": true
+}

@@ -1,0 +1,29 @@
+{
+  "spec_ver": 3,
+  "name": "Satisfactory (Windows, IP network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "path_gameroot": "",
+  "steam_appid": 526870,
+  "exec": "FactoryGameSteam.exe",
+  "args": "-windowed -ResX=$WIDTH -ResY=$HEIGHT",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=526870 SteamGameId=526870 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b",
+  "use_goldberg": true,
+  "max_players": 2,
+  "pause_between_starts": 8,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_notes": "Tested Windows1.2.5.0 CL517554 from GameDeck SteamRIP build26281294. Select the root containing FactoryGameSteam.exe; the Shipping executable in Engine/Binaries/Win64 does not locate the project when launched directly. This edition supplies EOSSDK-Win64-Shipping.of, mounted read-only over its sibling DLL; original installation unchanged. First launch offers the supplied Visual C++ prerequisite installer (completed in both test profiles). Allow several minutes for initial shader/world loading. Host: New Game, name the session, choose Grass Fields and Skip Intro; Multiplayer Settings > IP > Apply > Confirm, return and Start Game > Confirm. Guest: Join Game > Join game directly, enter 127.0.0.1. Sticks move/look, Y opens inventory, X collects leaves, A equips, LB plus D-pad Down selects the first hotbar building, RT builds. Guest starts without the host's materials. Host construction and both players' harvesting verified, separate inventories and views. Save Game writes the shared world; reload unverified. Exit each through Escape > Exit to Desktop > Confirm, guest first. Setup/save/exit used a pointer/keyboard; this is not a controller-only flow. UDP7777 observed locally, but automatic join arguments and external DeckLink joins unverified: no remote endpoint advertised. Factory progression, other editions, four players and long sessions unverified.",
+  "splitdeck_share_steam_client": false,
+  "splitdeck_workdir": ".",
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": false,
+  "splitdeck_file_overrides": {
+    "Engine/Binaries/Win64/EOSSDK-Win64-Shipping.dll": "Engine/Binaries/Win64/EOSSDK-Win64-Shipping.of"
+  },
+  "info": "Two independent clients share a world through the game's IP session mode. Native controllers in game; pointer and keyboard assistance for setup and exit."
+}

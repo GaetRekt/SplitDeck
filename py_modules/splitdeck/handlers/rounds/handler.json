@@ -1,0 +1,17 @@
+{
+  "spec_ver": 3,
+  "name": "ROUNDS",
+  "author": "SplitDeck",
+  "version": "2",
+  "info": "Windows build under Proton. Native local versus with one instance and two selected controllers.",
+  "path_gameroot": "",
+  "steam_appid": 1557740,
+  "runtime": "",
+  "exec": "ROUNDS.exe",
+  "args": "-screen-fullscreen 0 -screen-width $WIDTH -screen-height $HEIGHT",
+  "env": "PROTON_USE_XALIA=0",
+  "use_goldberg": false,
+  "splitdeck_native_split": true,
+  "max_players": 2,
+  "splitdeck_notes": "Local > Versus. Press A on each controller, then Menu/Start on each to ready up. Colours follow join order and may change in a new match. Movement, aiming, shooting, round/card transitions and returning to a new local match tested in 1.1.1. Both players share the first profile. A full five-round match and online play are not validated."
+}

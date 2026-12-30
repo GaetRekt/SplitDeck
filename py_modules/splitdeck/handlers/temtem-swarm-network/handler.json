@@ -1,0 +1,33 @@
+{
+  "spec_ver": 3,
+  "name": "Temtem: Swarm (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Co-op survivors-like: two Tamers in the same run, each with their own screen and controller, through the free EOS Reimagined library.",
+  "path_gameroot": "",
+  "steam_appid": 2510960,
+  "exec": "TemtemSwarm.exe",
+  "args": "",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=2510960 SteamGameId=2510960 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b;onlinefix64=d",
+  "use_goldberg": true,
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    960,
+    600
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": ".",
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_api_paths": [
+    "TemtemSwarm_Data/Plugins/x86_64/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "TemtemSwarm_Data/Plugins/x86_64/steam_api64.dll",
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_eos_paths": [
+    "TemtemSwarm_Data/Plugins/x86_64/EOSSDK-Win64-Shipping.dll"
+  ],
+  "splitdeck_notes": "Online-Fix 1.0.6 (Unity, EOS lobbies, [EOSAuthWrapper]) tested with GE11, the isolated Steam API and EOS Reimagined (downloaded and checked by SplitDeck) over the game EOS library: one Epic identity per player on the local mesh. Native controllers. Host: Play > Create Party > Public Lobby. Guest: Play > Join Party: Find Match lists the host lobby with its signal > select it. Both Tamers in the lobby; each chooses a Tem (X, then A Choose); guest Ready; host Choose Stage (Cipanku) then Ready: both in the same run, each HUD showing the other player. Full run, four players and remote friends untested."
+}

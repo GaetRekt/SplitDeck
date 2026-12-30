@@ -1,0 +1,31 @@
+{
+  "spec_ver": 3,
+  "name": "Warhammer 40,000: Gladius (network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Multiplayer: the first player creates a private game; the second joins with Direct Connect to 127.0.0.1, port 6120, listening on another port.",
+  "path_gameroot": "",
+  "exec": "Binaries/Windows-x86_64/Gladius.exe",
+  "args": "",
+  "max_players": 4,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_max": [
+    1920,
+    1080
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "Binaries/Windows-x86_64",
+  "steam_appid": 489630,
+  "use_goldberg": true,
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": false,
+  "env": "PROTON_USE_XALIA=0 SteamAppId=489630 SteamGameId=489630 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b",
+  "splitdeck_steam_window": true,
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_notes": "FitGirl edition 1.18.0 « Eradication Pack » (GameDeck, Complete Edition), Steam app 489630. Qualified on 22 December 2026 with the emulated Steam client started by steam.exe. Rendered at 1280×800: at the size of a half screen the menus are cut off. The Multiplayer page lists the game's public internet games; Lea uses Create, sets Game Visibility to Private (a public game is listed on the publisher's server). Tom opens Direct Connect: Remote Address 127.0.0.1, Remote Port 6120, Listen Port 6121 (not 6120, which Lea already uses), Connect: he takes a slot of Lea's lobby. Both press Ready: the same world, a faction each, and turn 2 starts only once both have ended turn 1. The game is played with the pointer. Leave with Menu, Exit to Desktop (guest first); the host then goes back to the Multiplayer page, Back, Quit."
+}

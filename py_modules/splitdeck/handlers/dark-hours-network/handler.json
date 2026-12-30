@@ -1,0 +1,27 @@
+{
+  "spec_ver": 3,
+  "name": "Dark Hours (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Two isolated burglars share a network contract.",
+  "path_gameroot": "",
+  "steam_appid": 2208570,
+  "runtime": "",
+  "exec": "darkhours/Binaries/Win64/darkhours-Win64-Shipping.exe",
+  "args": "-windowed -ResX=$WIDTH -ResY=$HEIGHT -NoSplash -novid",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=2208570 SteamGameId=2208570 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b",
+  "use_goldberg": true,
+  "max_players": 2,
+  "pause_between_starts": 8,
+  "splitdeck_min_height": 720,
+  "splitdeck_share_steam_client": false,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_fps_limit": 30,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_notes": "Windows 0.5.13077 observed. Use the original Steam API with separate player identities; shared Steam client disabled. Host: Play > Create a Lobby > Continue (public). Guest: Play > Join a Lobby > Refresh, then select the host. Both choose Ready, contract A and Continue. A skips the intro, Back marks ready in the van; generation can take several minutes. Native sticks move/look, R3 toggles the torch, A interacts, X uses the selected item, B throws it and LB/RB changes the item. Aim the centre reticle directly at the object: the nearby prompt alone does not establish a valid target. Private and bundled tests verified a shared Parlor, separate controls, host chalice pickup (450 dollars), guest locked-door response and guest light switch changing both views. Start > Back to Main Menu, then Quit; guest first, host remains responsive. Full contract completion, campaign persistence and external DeckLink guests remain unverified. Bundled replay exited both instances normally (0/0). Some setup and exit steps used the pointer; full controller-only navigation remains unverified."
+}

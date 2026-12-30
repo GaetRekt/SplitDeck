@@ -1,0 +1,33 @@
+{
+  "spec_ver": 3,
+  "name": "PILGRIM (Windows, co-op)",
+  "author": "SplitDeck",
+  "version": "1",
+  "path_gameroot": "",
+  "steam_appid": 2965660,
+  "exec": "PILGRIM.exe",
+  "args": "-windowed -ResX=$WIDTH -ResY=$HEIGHT",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=2965660 SteamGameId=2965660 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=onlinefix64=n;steam_api64=n;winmm=n,b",
+  "use_goldberg": true,
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": ".",
+  "splitdeck_share_steam_client": false,
+  "info": "Two isolated pilgrims share one expedition.",
+  "splitdeck_notes": "Tested Online-Fix 0.1.2.0.1336 with source helpers and experimental isolated Steam API, GE11. Public enabled, LAN disabled; host Create New Game and choose save slot. Guest Search For Games, Join host, then host Start Game. Muck translated controls only: sticks move/look, X picks up a lantern, RT lights it, Start opens settings. Menus and exit buttons used pointer assistance. Two shared-world passes, independent controls and normal exits verified. Existing slot loaded on replay; advanced progression, voice, item persistence and external friends untested.",
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_steam_api_variant": "experimental",
+  "splitdeck_steam_api_paths": [
+    "Engine/Binaries/ThirdParty/Steamworks/Steamv153/Win64/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "Engine/Binaries/ThirdParty/Steamworks/Steamv153/Win64/steam_api64.dll",
+  "splitdeck_input_map": "muck",
+  "splitdeck_input_map_only": true
+}

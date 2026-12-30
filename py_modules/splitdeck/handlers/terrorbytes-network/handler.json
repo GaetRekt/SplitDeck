@@ -1,0 +1,31 @@
+{
+ "spec_ver": 3,
+ "name": "Terrorbytes (Windows, network)",
+ "author": "SplitDeck",
+ "version": "1",
+ "info": "Online co-op horror: the first player walks to the lobby console, presses A for the cursor, then Host Game › New Save Data › Create Public; the second player uses the console, Join Public, picks the room and presses JOIN. Both stand in the same lobby room before the first run. Rendered at 1280×720 so the console cursor lands where it points.",
+ "path_gameroot": "",
+ "exec": "Terrorbytes/Terrorbytes.exe",
+ "args": "-frontend -screen-fullscreen 0 -screen-width $WIDTH -screen-height $HEIGHT",
+ "max_players": 4,
+ "pause_between_starts": 12,
+ "splitdeck_proton": "GE-Proton11-12-x86_64",
+ "splitdeck_fps_limit": 30,
+ "splitdeck_workdir": "Terrorbytes",
+ "steam_appid": 3172770,
+ "use_goldberg": true,
+ "splitdeck_share_steam_client": false,
+ "splitdeck_steam_allow_internet": true,
+ "splitdeck_steam_overlay": true,
+ "splitdeck_steam_api_paths": [
+  "Terrorbytes/Terrorbytes_Data/Plugins/x86_64/steam_api64.dll"
+ ],
+ "splitdeck_steam_interfaces_source": "Terrorbytes/Terrorbytes_Data/Plugins/x86_64/steam_api64.dll",
+ "env": "PROTON_USE_XALIA=0 SteamAppId=3172770 SteamGameId=3172770 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b;onlinefix64=d",
+ "splitdeck_photon_server": true,
+ "splitdeck_render_size": [
+  1280,
+  720
+ ],
+ "splitdeck_notes": "Online-Fix build (Unity, GameDeck), Steam app 3172770. Qualified on 25 December 2026. Rendered at 1280×720: at 1280×400 the in-world console clicks land off target. Photon is served locally. At a console, A enters cursor mode, the left stick moves it and A clicks. Lea: Host Game › New Save Data › Create Public (room « All Welcome! »). Tom: console › Join Public › « All Welcome! 1/4 » › JOIN; the board lists « Lea (H) / Tom (C) ». Lea walks off while Tom stays still and sees her go; Lea turns and sees Tom by name at the console. Session stopped cleanly."
+}

@@ -1,0 +1,23 @@
+{
+  "spec_ver": 3,
+  "name": "OpenRA Tiberian Dawn (Linux AppImage)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Official OpenRA Tiberian Dawn release20250330 AppImage, extracted with --appimage-extract. Install required content using the native Quick Install.",
+  "path_gameroot": "",
+  "exec": "AppRun",
+  "args": "Graphics.Mode=Windowed Graphics.WindowedSize=$WIDTH,$HEIGHT Player.Name=$PROFILE",
+  "env": "",
+  "use_goldberg": false,
+  "max_players": 2,
+  "pause_between_starts": 4,
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_input_map": "openra",
+  "splitdeck_profile_defaults": {
+    ".config/openra/settings.yaml": "Player:\n\tName: $PROFILE\nServer:\n\tAdvertiseOnline: False\nDebug:\n\tSendSystemInformation: False\n"
+  },
+  "splitdeck_notes": "Two native clients with isolated HOME. Use Quick Install for official content; finish setup and choose distinct names (the wizard may reset the seeded name). Host Multiplayer > Create with Advertise Online off, TCP1234; guest Direct IP localhost:1234. Ready then Start. Mt. Nukebait tested: both MCVs moved independently and deployed into construction yards. Sticks point, A selects, B orders; tap X once to deploy and wait for the animation, Y stops. Start > Abort Mission > Leave, then Back > Quit. No full battle, save reload or external DeckLink guest verified."
+}

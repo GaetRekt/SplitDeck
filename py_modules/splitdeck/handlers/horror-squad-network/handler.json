@@ -1,0 +1,33 @@
+{
+  "spec_ver": 3,
+  "name": "Horror Squad (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Online co-op horror squad: the first player creates a game and reads its key; the second player opens Join Game › Play with Friend, types the key and presses Ready. Left stick walks, right stick looks and moves the menu pointer, A clicks.",
+  "path_gameroot": "",
+  "exec": "Horror Squad/Horror Squad.exe",
+  "args": "-screen-fullscreen 0 -screen-width $WIDTH -screen-height $HEIGHT",
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_max": [
+    1920,
+    1080
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "Horror Squad",
+  "steam_appid": 1506620,
+  "use_goldberg": true,
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_steam_api_paths": [
+    "Horror Squad/Horror Squad_Data/Plugins/x86_64/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "Horror Squad/Horror Squad_Data/Plugins/x86_64/steam_api64.dll",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=1506620 SteamGameId=1506620 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b;onlinefix64=d",
+  "splitdeck_photon_server": true,
+  "splitdeck_input_map": "generic",
+  "splitdeck_input_map_only": true,
+  "splitdeck_notes": "Online-Fix build 26022021 (Unity, Photon, GameDeck), Steam app 1506620. Qualified on 24 December 2026. The library row points to Launcher.exe; the game executable is started directly. Photon on the local server started by SplitDeck. The camera answers only the mouse: generic mapping. Each player connects with their profile name and picks a character. Lea: Create Game › Build your squad, key shown at the top; Tom: Join Game › Play with Friend › key › Join › Ready; Lea Start. Both appear in the garage: Lea first sees Tom in front of her, Tom then watches Lea turn and walk to the garage door. Leave by ending the session. Missions, four players and remote friends untested."
+}

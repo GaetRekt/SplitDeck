@@ -1,0 +1,47 @@
+{
+ "spec_ver": 3,
+ "name": "Knockout Party (Windows, network)",
+ "author": "SplitDeck",
+ "version": "1",
+ "info": "Online ragdoll brawler: the first player opens Create Game, types a name and presses Start; the second player opens Join Game and presses JOIN on that room. Both fight on the same map. Each instance uses its own network, and hole punching is turned off for the session so the join goes through the Photon relay. The game reads the mouse and keyboard.",
+ "path_gameroot": "",
+ "exec": "Knockout Party/KnockOutParty.exe",
+ "args": "-screen-fullscreen 0 -screen-width $WIDTH -screen-height $HEIGHT",
+ "max_players": 4,
+ "pause_between_starts": 12,
+ "splitdeck_proton": "GE-Proton11-12-x86_64",
+ "splitdeck_render_max": [
+  1920,
+  1080
+ ],
+ "splitdeck_fps_limit": 30,
+ "splitdeck_workdir": "Knockout Party",
+ "steam_appid": 1162050,
+ "use_goldberg": true,
+ "splitdeck_share_steam_client": false,
+ "splitdeck_steam_allow_internet": true,
+ "splitdeck_steam_overlay": true,
+ "splitdeck_steam_api_paths": [
+  "Knockout Party/KnockOutParty_Data/Plugins/steam_api64.dll"
+ ],
+ "splitdeck_steam_interfaces_source": "Knockout Party/KnockOutParty_Data/Plugins/steam_api64.dll",
+ "env": "PROTON_USE_XALIA=0 SteamAppId=1162050 SteamGameId=1162050 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b;onlinefix64=d",
+ "splitdeck_keep_window": true,
+ "splitdeck_isolated_network": true,
+ "splitdeck_input_map": "generic",
+ "splitdeck_input_map_only": true,
+ "splitdeck_unity_dialog": true,
+ "splitdeck_byte_patches": {
+  "Knockout Party/KnockOutParty_Data/resources.assets": {
+   "sha256": "a16a6c2b49d8604fb0cf041aa251af84dda427d1fc1b56946b3f4dcdac4b0917",
+   "patches": [
+    {
+     "offset": 5347984,
+     "from": "01",
+     "to": "00"
+    }
+   ]
+  }
+ },
+ "splitdeck_notes": "Online-Fix build 16092020 (Unity 2019.2, Photon Bolt 1.2.10, GameDeck), Steam app 1162050. Qualified on 25 December 2026. The Photon room was always found, but JOIN seemed to do nothing: with -logFile the guest log shows « Trying to connect via punch through », then « Room Join failed due to exceeded max time to join » 20 s later. The three STUN servers built into this Bolt release no longer answer, its puncher then stops without reporting a failure, and the relay is only tried after one. photonUsePunch is set to 0 in a session copy of resources.assets (byte 5347984, edition pinned by SHA-256): the guest goes « RelayPending » then « Connected » within a second. Lea: Create Game › « lea » › Start (map Construction); Tom: Join Game › « lea 1/4 » › JOIN. Each sees the other move on the same site while the other view stays still. Session stopped cleanly."
+}

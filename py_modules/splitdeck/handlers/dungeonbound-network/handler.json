@@ -1,0 +1,32 @@
+{
+  "spec_ver": 3,
+  "name": "Dungeonbound (Windows, Steam)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "The guest joins automatically after Invite. Both players choose relics independently on the first floor.",
+  "path_gameroot": "",
+  "exec": "Dungeonbound/game/dungeonbound.exe",
+  "args": "",
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "Dungeonbound/game",
+  "steam_appid": 5200620,
+  "use_goldberg": true,
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_steam_api_paths": [
+    "Dungeonbound/game/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "Dungeonbound/game/steam_api64.dll.bak",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=5200620 SteamGameId=5200620 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b",
+  "splitdeck_steam_auto_send_invite": true,
+  "splitdeck_steam_auto_accept_invite": true,
+  "splitdeck_notes": "GameDeck Windows edition. Host: Play, Multiplayer, Co-op, Unranked, Host a Lobby, Invite. Both players select Ready before entering the climb."
+}

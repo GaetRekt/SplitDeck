@@ -1,0 +1,34 @@
+{
+ "spec_ver": 3,
+ "name": "DeadPoly",
+ "author": "SplitDeck",
+ "version": "1",
+ "info": "Édition Online-Fix 0.0.5d : serveur hébergé par la console, l'hôte rapproche l'invité par son panneau admin",
+ "path_gameroot": "",
+ "exec": "DeadPoly/DeadPoly/Binaries/Win64/DeadPoly-Win64-Shipping.exe",
+ "args": "-windowed -ResX=$WIDTH -ResY=$HEIGHT",
+ "max_players": 4,
+ "pause_between_starts": 12,
+ "splitdeck_proton": "GE-Proton11-12-x86_64",
+ "splitdeck_render_max": [
+  1920,
+  1080
+ ],
+ "splitdeck_fps_limit": 30,
+ "splitdeck_workdir": "DeadPoly/DeadPoly/Binaries/Win64",
+ "steam_appid": 1621070,
+ "use_goldberg": true,
+ "splitdeck_share_steam_client": false,
+ "splitdeck_steam_allow_internet": true,
+ "splitdeck_steam_overlay": true,
+ "splitdeck_steam_unknown_stats": true,
+ "splitdeck_steam_api_paths": [
+  "DeadPoly/Engine/Binaries/ThirdParty/Steamworks/Steamv147/Win64/steam_api64.dll"
+ ],
+ "splitdeck_steam_interfaces_source": "DeadPoly/Engine/Binaries/ThirdParty/Steamworks/Steamv147/Win64/steam_api64.dll",
+ "env": "PROTON_USE_XALIA=0 SteamAppId=1621070 SteamGameId=1621070 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b;onlinefix64=d",
+ "splitdeck_min_height": 720,
+ "splitdeck_input_map": "generic",
+ "splitdeck_input_map_only": true,
+ "splitdeck_notes": "29/12/2026, Online-Fix 0.0.5d (UE4, auto api@kbm). Lea : Multiplayer › Host Server (Public coché) › Create Server ; Tom : Multiplayer › Server Browser › My Server. L'invité apparaît loin, au hasard : l'hôte est administrateur d'office, M (menu) › Admin Panel › aimant sur la ligne de Tom le téléporte à côté d'elle. Chacun voit l'autre ; manettes converties (stick gauche marche, stick droit caméra), Tom s'éloigne seul pendant que Lea reste. Sortie : arrêt de session, code 0."
+}

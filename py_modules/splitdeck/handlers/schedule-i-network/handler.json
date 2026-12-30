@@ -1,0 +1,32 @@
+{
+  "spec_ver": 3,
+  "name": "Schedule I (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "path_gameroot": "",
+  "steam_appid": 3164500,
+  "exec": "Schedule I/Schedule I.exe",
+  "args": "-screen-fullscreen 0 -screen-width $WIDTH -screen-height $HEIGHT",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=3164500 SteamGameId=3164500 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b;onlinefix64=d",
+  "use_goldberg": true,
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "Schedule I",
+  "splitdeck_steam_api_paths": [
+    "Schedule I/Schedule I_Data/Plugins/x86_64/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "Schedule I/Schedule I_Data/Plugins/x86_64/steam_api64.dll",
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_steam_auto_send_invite": true,
+  "splitdeck_steam_auto_accept_invite": true,
+  "info": "Two partners in the same town, each with their own screen, through an isolated Steam API per player and automatic lobby invites.",
+  "splitdeck_notes": "Online-Fix edition 0.4.7f12 (Unity IL2CPP, FishNet over Steam lobbies; GameDeck rc860). Found by the automatic setup (variant api@invite) and confirmed in a session. Each player gets an isolated emulated Steam API; Online-Fix's layer is turned off (onlinefix64=d). Host: at the main menu, click the + next to Lobby once to create the lobby. The guest's game waits for that lobby and starts with +connect_lobby (splitdeck_steam_join_lobby); a second click also sends a Steam invite, which the guest's emulator accepts. Both show Lobby (2/4). Host: New Game, a slot, an organisation name, Begin Game; the guest loads the same world.",
+  "splitdeck_steam_join_lobby": true
+}

@@ -1,0 +1,32 @@
+{
+  "spec_ver": 3,
+  "name": "CASE 2: Animatronics Survival (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Online asymmetric horror, one animatronic against survivors: the first player opens Multiplayer › Play with friends; the second player starts straight in the host's lobby; the host presses Start. The game reads the mouse and keyboard.",
+  "path_gameroot": "",
+  "exec": "CASE 2 Animatronics Survival/Case2/Binaries/Win64/Case2-Win64-Shipping.exe",
+  "args": "-windowed -ResX=$WIDTH -ResY=$HEIGHT",
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "CASE 2 Animatronics Survival/Case2/Binaries/Win64",
+  "steam_appid": 722960,
+  "use_goldberg": true,
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_steam_api_paths": [
+    "CASE 2 Animatronics Survival/Engine/Binaries/ThirdParty/Steamworks/Steamv139/Win64/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "CASE 2 Animatronics Survival/Engine/Binaries/ThirdParty/Steamworks/Steamv139/Win64/steam_api64.of",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=722960 SteamGameId=722960 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b;onlinefix64=d",
+  "splitdeck_steam_join_lobby": true,
+  "splitdeck_render_size": [
+    1280,
+    720
+  ],
+  "splitdeck_keep_window": true,
+  "splitdeck_notes": "Online-Fix edition (Unreal Engine 4, Steamworks 1.39, GameDeck), Steam app 722960; the Online-Fix layer stays unloaded. Qualified on 24 December 2026. Without the transition window the first instance's gamescope stopped (code -6) when the second started: splitdeck_keep_window. Rendered at 1280×720. Menus take a held click. Lea: Multiplayer › Play with friends: « Waiting for players »; Tom starts with +connect_lobby and appears in her lobby (Tom, Lea « In Game » on both screens); Lea: Start. Both on the same forest map, Lea as the animatronic Emma A-1, Tom as a survivor; Tom turns with his own mouse while Lea's view stays still; Tom sees Lea's red-eyed animatronic among the trees, gone when she alone steps left and back when she steps right. Leave by ending the session. Four players and remote friends untested."
+}

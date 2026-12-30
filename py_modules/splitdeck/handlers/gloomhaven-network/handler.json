@@ -1,0 +1,30 @@
+{
+  "spec_ver": 3,
+  "name": "Gloomhaven (Windows, co-op)",
+  "author": "SplitDeck",
+  "version": "1",
+  "path_gameroot": "",
+  "steam_appid": 780290,
+  "exec": "GH.exe",
+  "args": "-screen-fullscreen 0 -screen-width $WIDTH -screen-height $HEIGHT",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=780290 SteamGameId=780290 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b;onlinefix64=d",
+  "use_goldberg": true,
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    960,
+    600
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": ".",
+  "splitdeck_share_steam_client": false,
+  "splitdeck_notes": "Tested Online-Fix 1.0.10439.27972 (Unity) with GE11 and the isolated Steam API. Host: Guildmaster > New (or Load) > Quick Start, then on the world map Pause > Multiplayer > Host Session; the session shows an invite code. Guest: Multiplayer > Join Session, type the code, Submit. Host: Pause > Multiplayer > Roles, give a mercenary to the guest. Quests are proposed by the host and accepted by each player; both enter the same scenario board, each with their own battle goals. Menus mostly by pointer (in the 960x600 game window). Known limit: Exit Game hangs while saving (SaveData OnApplicationQuit); stop the session from SplitDeck — the guild save is kept and reloads. Full scenario turns, remote friends untested.",
+  "splitdeck_steam_api_paths": [
+    "GH_Data/Plugins/x86_64/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "GH_Data/Plugins/x86_64/steam_api64.dll",
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "info": "Two mercenaries of the same guild play the same board-game scenario, each on their own screen."
+}

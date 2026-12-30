@@ -1,0 +1,31 @@
+{
+  "spec_ver": 3,
+  "name": "Roots of Pacha (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Two players in the same clan, through a Photon server started on this console.",
+  "path_gameroot": "",
+  "steam_appid": 1245560,
+  "exec": "Roots of Pacha.exe",
+  "args": "-screen-fullscreen 0 -screen-width $WIDTH -screen-height $HEIGHT",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=1245560 SteamGameId=1245560 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b;onlinefix64=d",
+  "use_goldberg": true,
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": ".",
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_api_paths": [
+    "Roots of Pacha_Data/Plugins/x86_64/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "Roots of Pacha_Data/Plugins/x86_64/steam_api64.dll",
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_photon_server": true,
+  "splitdeck_notes": "Online-Fix edition 1.0.4 (Unity Mono, Photon PUN 2; GameDeck rc831) tested with GE11, the isolated Steam API and the local Photon server. With Photon's cloud the guest loaded, then fell back to the menu. Native controllers. Host: Play > New game > Multiplayer; the cave screen shows a six-letter Cave ID. Guest: Join, X to type the Cave ID, Accept, Join. Each player names their character (X, then the name) and confirms with Space; the guest's Join turns them Ready, the host's Start loads both. Both players go through the opening together and arrive in the same village."
+}

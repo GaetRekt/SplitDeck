@@ -1,0 +1,38 @@
+{
+  "spec_ver": 3,
+  "name": "Backseat Drivers",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Open a Story lobby. SplitDeck starts the guest and sends the invitation once the game has loaded.",
+  "path_gameroot": "",
+  "exec": "Backseat Drivers/BDS/Binaries/Win64/BDS-Win64-Shipping.exe",
+  "args": "-windowed -ResX=$WIDTH -ResY=$HEIGHT",
+  "max_players": 4,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_max": [
+    1920,
+    1080
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "Backseat Drivers/BDS/Binaries/Win64",
+  "splitdeck_game_overlay": true,
+  "steam_appid": 3558400,
+  "use_goldberg": true,
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": false,
+  "splitdeck_steam_api_paths": [
+    "Backseat Drivers/Engine/Binaries/ThirdParty/Steamworks/Steamv157/Win64/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "Backseat Drivers/Engine/Binaries/ThirdParty/Steamworks/Steamv157/Win64/steam_api64.dll",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=3558400 SteamGameId=3558400 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b",
+  "splitdeck_steam_join_lobby": true,
+  "splitdeck_render_size": [
+    960,
+    600
+  ],
+  "splitdeck_steam_lobby_invite": true,
+  "splitdeck_steam_lobby_invite_after": 60,
+  "splitdeck_notes": "Verified on GameDeck build 21670839 (1.0.2.323). Choose Arcade Mode if prompted. On the host, select Play, then Story. Keep the guest at the title after the initial presets. When the game displays the invitation, choose Join on the guest seat. Select Play on the host. The driver steers with the left stick and accelerates with RT. The passenger looks around with the right stick. Use Pause, Quit, and confirm to return to the lobby before closing both windows."
+}

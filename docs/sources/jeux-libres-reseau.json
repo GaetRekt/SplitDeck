@@ -1,0 +1,245 @@
+{
+  "schema": "gamesourcehub-manifest-v1",
+  "generatedAt": "2026-12-11T12:20:40Z",
+  "source": "splitdeck-free-network",
+  "sourceName": "Jeux libres en réseau · sources officielles",
+  "items": [
+    {
+      "id": "hypersomnia-linux-appimage-20261112",
+      "source": "splitdeck-free-network",
+      "title": "Hypersomnia",
+      "version": "2026-11-12",
+      "steam_appid": 2660970,
+      "page_url": "https://hypersomnia.io/",
+      "description": "Jeu de tir libre vu de dessus, en ligne et en réseau local. AppImage Linux officielle publiée par Team Hypersomnia (licence AGPL-3.0 pour le code). Le jeu se met à jour lui-même au démarrage.",
+      "platforms": [
+        "linux"
+      ],
+      "genres": [
+        "Shooter",
+        "Indie"
+      ],
+      "developers": [
+        "Team Hypersomnia"
+      ],
+      "publishers": [
+        "Team Hypersomnia"
+      ],
+      "multiplayer": true,
+      "size_bytes": 44055032,
+      "release_date": "2026-11-12T05:39:26Z",
+      "published_at": "2026-11-12T05:39:26Z",
+      "artwork": {
+        "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2660970/library_600x900.jpg",
+        "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2660970/library_hero.jpg",
+        "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2660970/header.jpg",
+        "logo": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2660970/logo.png"
+      },
+      "uris": [
+        {
+          "url": "https://hypersomnia.io/builds/latest/Hypersomnia.AppImage",
+          "kind": "direct",
+          "label": "AppImage Linux officielle",
+          "filename": "Hypersomnia.AppImage",
+          "size_bytes": 44055032,
+          "checksum": "sha256:a448497e8031f206fd3b6f261d389640f6f8430e1fa640eb7c244a4904205ff0"
+        }
+      ]
+    },
+    {
+      "id": "veloren-linux-weekly-2026-11-10",
+      "source": "splitdeck-free-network",
+      "title": "Veloren",
+      "version": "weekly-2026-11-10",
+      "page_url": "https://veloren.net/download/",
+      "description": "Jeu de rôle en monde ouvert libre (GPL-3.0), en voxels, coopératif. Build Linux hebdomadaire officielle du projet Veloren, client (veloren-voxygen) et serveur (veloren-server-cli) dans la même archive.",
+      "platforms": [
+        "linux"
+      ],
+      "genres": [
+        "Role-playing (RPG)",
+        "Adventure",
+        "Indie"
+      ],
+      "developers": [
+        "Veloren Team"
+      ],
+      "publishers": [
+        "Veloren Team"
+      ],
+      "multiplayer": true,
+      "coop": true,
+      "size_bytes": 512494732,
+      "release_date": "2026-11-10T13:04:00Z",
+      "published_at": "2026-11-10T13:04:00Z",
+      "artwork": {
+        "logo": "https://veloren.net/images/Logo_Square.png",
+        "icon": "https://veloren.net/images/Logo_Square.png",
+        "hero": "https://veloren.net/processed_images/gallery-0.50cacb0aa6b9efab.jpg",
+        "header": "https://veloren.net/processed_images/gallery-1.d9d7c2ae50411199.jpg"
+      },
+      "screenshots": [
+        "https://veloren.net/processed_images/gallery-0.50cacb0aa6b9efab.jpg",
+        "https://veloren.net/processed_images/gallery-2.aad0ddaa8cb1e1a1.jpg"
+      ],
+      "uris": [
+        {
+          "url": "https://github.com/veloren/veloren/releases/download/weekly/weekly-linux-x86_64-2026-11-10T13_04.zip",
+          "kind": "direct",
+          "label": "Archive Linux officielle (hebdomadaire)",
+          "filename": "weekly-linux-x86_64-2026-11-10T13_04.zip",
+          "size_bytes": 512494732,
+          "checksum": "sha256:d048c2f156e7812c9e954067376244fcad022a4a43f15f10087bc7612b6e7b73"
+        }
+      ]
+    },
+    {
+      "id": "warsow-linux-2.1.2",
+      "source": "splitdeck-free-network",
+      "title": "Warsow",
+      "version": "2.1.2",
+      "page_url": "https://www.warsow.net/download",
+      "description": "Jeu de tir d'arène rapide, gratuit (moteur qfusion, GPL ; données sous licence libre de Warsow). Archive officielle unifiée Linux + Windows publiée sur warsow.net ; serveur dédié inclus (wsw_server).",
+      "platforms": [
+        "linux"
+      ],
+      "genres": [
+        "Shooter"
+      ],
+      "developers": [
+        "Chasseur de bots"
+      ],
+      "publishers": [
+        "Chasseur de bots"
+      ],
+      "multiplayer": true,
+      "size_bytes": 465567628,
+      "release_date": "2017-05-31T00:00:00Z",
+      "published_at": "2017-05-31T00:00:00Z",
+      "artwork": {
+        "logo": "https://www.warsow.net/images/warsow-logo-256x256.png",
+        "icon": "https://www.warsow.net/images/warsow-logo-256x256.png"
+      },
+      "uris": [
+        {
+          "url": "https://warsow.net/warsow-2.1.2.tar.gz",
+          "kind": "direct",
+          "label": "Archive officielle Linux + Windows",
+          "filename": "warsow-2.1.2.tar.gz",
+          "size_bytes": 465567628,
+          "checksum": "sha256:2c6f05b3ca365557a53013e20a7ecc424869b551c3b0e056d0e3e1c27354c21f"
+        }
+      ]
+    },
+    {
+      "id": "world-of-padman-unified-1.7.0",
+      "source": "splitdeck-free-network",
+      "title": "World of Padman",
+      "version": "1.7.0",
+      "page_url": "https://worldofpadman.net/en/download/",
+      "description": "Jeu de tir coloré et gratuit (moteur ioquake3, GPL-2.0). Archive officielle unifiée Linux/Windows/macOS de l'édition des 20 ans, publiée sur GitHub par PadWorld Entertainment ; serveur dédié inclus (wopded).",
+      "platforms": [
+        "linux"
+      ],
+      "genres": [
+        "Shooter"
+      ],
+      "developers": [
+        "PadWorld Entertainment"
+      ],
+      "publishers": [
+        "PadWorld Entertainment"
+      ],
+      "multiplayer": true,
+      "size_bytes": 1200906511,
+      "release_date": "2024-12-06T06:46:31Z",
+      "published_at": "2024-12-06T06:46:31Z",
+      "artwork": {
+        "logo": "https://worldofpadman.net/wp-content/uploads/cropped-wop_logo-270x270.png",
+        "icon": "https://worldofpadman.net/wp-content/uploads/cropped-wop_logo-270x270.png"
+      },
+      "uris": [
+        {
+          "url": "https://github.com/PadWorld-Entertainment/worldofpadman/releases/download/v1.7.0/wop-1.7.0-unified.zip",
+          "kind": "direct",
+          "label": "Archive officielle unifiée (GitHub)",
+          "filename": "wop-1.7.0-unified.zip",
+          "size_bytes": 1200906511,
+          "checksum": "sha256:2eb94c0d98dadc70ce0f2e87780280cdbffd4a838b267f523835dc91bed30714"
+        }
+      ]
+    },
+    {
+      "id": "ionfall-linux-0.9.7",
+      "source": "splitdeck-free-network",
+      "title": "IONFALL",
+      "version": "0.9.7",
+      "page_url": "https://github.com/Lunavael-Studios/IONFALL/releases/tag/v0.9.7",
+      "description": "Jeu de tir en arène avec un mode coopératif par vagues en réseau local. Archive Linux officielle avec serveur dédié.",
+      "platforms": [
+        "linux"
+      ],
+      "genres": [
+        "Shooter",
+        "Indie"
+      ],
+      "developers": [
+        "Lunavael Studios"
+      ],
+      "publishers": [
+        "Lunavael Studios"
+      ],
+      "multiplayer": true,
+      "coop": true,
+      "size_bytes": 127152333,
+      "release_date": "2026-11-05T15:59:57Z",
+      "published_at": "2026-11-05T15:59:57Z",
+      "uris": [
+        {
+          "url": "https://github.com/Lunavael-Studios/IONFALL/releases/download/v0.9.7/ionfall-0.9.7-linux.zip",
+          "kind": "direct",
+          "label": "Archive Linux officielle",
+          "filename": "ionfall-0.9.7-linux.zip",
+          "size_bytes": 127152333,
+          "checksum": "sha256:87e671e668fa7d445ef17262aecb946f39f993d8a6f5b706fd64e34c3763bf20"
+        }
+      ]
+    },
+    {
+      "id": "tinybox-linux-beta-14.0",
+      "source": "splitdeck-free-network",
+      "title": "Tinybox",
+      "version": "beta 14.0",
+      "page_url": "https://github.com/caelan-douglas/tinybox/releases/tag/beta-14.0",
+      "description": "Bac à sable de construction et de physique en réseau local. Archive Linux officielle de la beta 14.0.",
+      "platforms": [
+        "linux"
+      ],
+      "genres": [
+        "Sandbox",
+        "Indie"
+      ],
+      "developers": [
+        "Caelan Douglas"
+      ],
+      "publishers": [
+        "Caelan Douglas"
+      ],
+      "multiplayer": true,
+      "coop": true,
+      "size_bytes": 124946011,
+      "release_date": "2026-05-12T03:41:41Z",
+      "published_at": "2026-05-12T03:41:41Z",
+      "uris": [
+        {
+          "url": "https://github.com/caelan-douglas/tinybox/releases/download/beta-14.0/Tinybox-b14.0-linux.zip",
+          "kind": "direct",
+          "label": "Archive Linux officielle",
+          "filename": "Tinybox-b14.0-linux.zip",
+          "size_bytes": 124946011,
+          "checksum": "sha256:6e9c973b07f9ba62b8bc5c7b9e3228968b352f315591a0300741d829dcd1128a"
+        }
+      ]
+    }
+  ]
+}

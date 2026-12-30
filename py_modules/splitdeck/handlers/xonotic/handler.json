@@ -1,0 +1,23 @@
+{
+  "spec_ver": 3,
+  "name": "Xonotic",
+  "author": "SplitDeck",
+  "version": "2",
+  "info": "Free and open-source arena shooter (xonotic.org). A local LAN server starts once; every player joins it with their own controller.",
+  "path_gameroot": "~/Games/Xonotic",
+  "steam_appid": null,
+  "runtime": "",
+  "exec": "xonotic-linux64-sdl",
+  "args": "+set _cl_name $PROFILE +set cl_allow_uid2name 0 +vid_fullscreen 0 +vid_width $WIDTH +vid_height $HEIGHT +joy_enable 1 +joy_axisyaw 3 +joy_axispitch 4 +joy_axisup -1 +bind JOY1 '\"+jump\"' +bind JOY2 '\"+crouch\"' +bind JOY7 '\"+showscores\"' +connect $SERVER",
+  "env": "",
+  "use_goldberg": false,
+  "pause_between_starts": 2.0,
+  "game_null_paths": [],
+  "max_players": 4,
+  "splitdeck_join": {
+    "protocol": "udp",
+    "port": 26000
+  },
+  "splitdeck_server": "$GAMEDIR/xonotic-linux64-dedicated +sv_public 0 +port 26000 +maxplayers 8 +net_connectfloodblockingtimeout 0 +net_challengefloodblockingtimeout 0 +map solarium",
+  "splitdeck_notes": "Each player connects to the local server; choose Join on the welcome dialog with the pointer; press A to enter play if still spectating. Xbox controls: left stick move, right stick aim, A jump, B crouch, RB fire, LB alternate fire, X/Y change weapon, Back scores. Two local players tested; remote joining needs a separately verified DeckLink connection. Free game: xonotic.org (0.8.6)."
+}

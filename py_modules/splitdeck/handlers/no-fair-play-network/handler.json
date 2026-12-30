@@ -1,0 +1,32 @@
+{
+ "spec_ver": 3,
+ "name": "No Fair Play (réseau)",
+ "author": "SplitDeck",
+ "version": "1",
+ "info": "Matches through the game's own server list, SplitDeck's Steam API isolated per player. The first player opens Match, Start Hosting (bots fill the free places); the second opens Match, Refresh List, selects the host's server and confirms, takes a bot's place and clicks Not Ready to become Ready; the host clicks Start.",
+ "path_gameroot": "",
+ "exec": "No Fair Play/NoFairPlay/Binaries/Win64/NoFairPlay-Win64-Shipping.exe",
+ "args": "-windowed -ResX=$WIDTH -ResY=$HEIGHT",
+ "max_players": 4,
+ "pause_between_starts": 12,
+ "splitdeck_proton": "GE-Proton11-12-x86_64",
+ "splitdeck_render_max": [
+  1920,
+  1080
+ ],
+ "splitdeck_fps_limit": 30,
+ "splitdeck_workdir": "No Fair Play/NoFairPlay/Binaries/Win64",
+ "steam_appid": 1771180,
+ "use_goldberg": true,
+ "splitdeck_share_steam_client": false,
+ "splitdeck_steam_allow_internet": true,
+ "splitdeck_steam_overlay": true,
+ "splitdeck_steam_unknown_stats": true,
+ "splitdeck_steam_api_paths": [
+  "No Fair Play/Engine/Binaries/ThirdParty/Steamworks/Steamv151/Win64/steam_api64.dll"
+ ],
+ "splitdeck_steam_interfaces_source": "No Fair Play/Engine/Binaries/ThirdParty/Steamworks/Steamv151/Win64/steam_api64.of",
+ "env": "PROTON_USE_XALIA=0 SteamAppId=1771180 SteamGameId=1771180 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b;onlinefix64=d",
+ "splitdeck_min_height": 720,
+ "splitdeck_notes": "Online-Fix edition 1.06 (GameDeck), Steam app 1771180. Qualified on 28 December 2026 with the automatic setup's api: the guest's menu shows « 1 friends playing », Refresh List shows the host's server 1/6, the guest joins (Tom in the host's room, ping about 85 ms, in place of a bot), Ready then Start: both in the Training Day match, the same goals and score on both screens (Blues 2, Red 1), each controller moves its own player and each sees the other's name over the head. In this build the menus react to a click or the A button only once the next input arrives, so a short pointer movement after each click helps. The session stops in 6 s."
+}

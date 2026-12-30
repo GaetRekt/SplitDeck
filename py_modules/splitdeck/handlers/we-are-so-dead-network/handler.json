@@ -1,0 +1,33 @@
+{
+  "spec_ver": 3,
+  "name": "We Are So Dead (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Online co-op séance horror: the first player opens Host, then Enter Lobby; the second player is invited by SplitDeck and joins the host's lobby on their own. Both meet in the séance room. Left stick walks, right stick looks.",
+  "path_gameroot": "",
+  "exec": "WE ARE SO DEAD/OUTSIDE/Binaries/Win64/OUTSIDE.exe",
+  "args": "-windowed -ResX=$WIDTH -ResY=$HEIGHT",
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "WE ARE SO DEAD/OUTSIDE/Binaries/Win64",
+  "splitdeck_game_overlay": true,
+  "steam_appid": 4796830,
+  "use_goldberg": true,
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_steam_api_paths": [
+    "WE ARE SO DEAD/Engine/Binaries/ThirdParty/Steamworks/Steamv164/Win64/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "WE ARE SO DEAD/Engine/Binaries/ThirdParty/Steamworks/Steamv164/Win64/steam_api64.dll",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=4796830 SteamGameId=4796830 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b;onlinefix64=d;directml=d",
+  "splitdeck_render_size": [
+    1280,
+    720
+  ],
+  "splitdeck_steam_lobby_invite": true,
+  "splitdeck_steam_lobby_invite_after": 150,
+  "splitdeck_notes": "SteamRIP build 24859746 « + Co-op » (Unreal Engine 5, GameDeck), Steam app 4796830; the Online-Fix layer stays unloaded. Qualified on 24 December 2026. Rendered at 1280×720: in a 1280×400 cell Unreal quits at once (« PlatformPreInit.ResolutionTooLow »). The game needs a microphone that delivers sound before its menu unlocks (« TALK WITH YOUR MIC TO CONTINUE! »): on a console both players share its microphone; the test machine used a virtual microphone fed with a tone. The game joins a friend only through Steam's friend list, so SplitDeck hands the guest the host's lobby invitation; the guest's menu is ready about two minutes after start, hence the invitation at 150 s (sent at 15 s it is lost). Lea: Host, then Enter Lobby once « 2 CONNECTED PLAYERS » lists Tom; Tom waits on « Waiting for host… ». Both stand in the séance room by the table, each sees the other; Lea's sidestep shows on Tom's screen while Tom turns on his own pad. Leave by ending the session. Four players and remote friends untested."
+}

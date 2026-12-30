@@ -1,0 +1,27 @@
+{
+  "spec_ver": 3,
+  "name": "Nuclear Nightmare (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "path_gameroot": "",
+  "steam_appid": 2909110,
+  "exec": "NuclearNightmare.exe",
+  "args": "-windowed -ResX=$WIDTH -ResY=$HEIGHT -ExecCmds=\"sg.TextureQuality 0,sg.ShadowQuality 0,sg.PostProcessQuality 0,sg.ViewDistanceQuality 0\"",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=2909110 SteamGameId=2909110 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n",
+  "use_goldberg": true,
+  "max_players": 2,
+  "pause_between_starts": 8,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": false,
+  "splitdeck_steam_api_paths": [
+    "Engine/Binaries/ThirdParty/Steamworks/Steamv157/Win64/steam_api64.dll"
+  ],
+  "splitdeck_notes": "SteamRIP 1.4.4 tested with two isolated profiles, GE-Proton11-12 and native controllers. Memory-heavy: a 16 GiB VM without swap exhausted memory when the guest joined. Successful short trial used 8 GiB temporary swap and all ten visible graphics quality settings set to Low in each game menu. ExecCmds alone did not change the displayed settings. No swap or graphics configuration is installed automatically. Host Start Game > public session; guest Join Game > Find Session, select the host and Join Game. Host Enter skips the aircraft countdown. Shared terrain, replicated character movement, separate native sticks and guest snowmobile entry/exit with X observed. Vehicle driving, combat, extraction, save reload and sustained performance unverified. Menus and setup used pointer/keyboard. Guest Leave Session did not visibly return to title during this trial; host Leave Session returned both to title, guest acknowledged connection lost, then both used Quit and exited normally. DeckLink presence only, no automatic join endpoint or external LAN/Internet trial.",
+  "splitdeck_workdir": "."
+}

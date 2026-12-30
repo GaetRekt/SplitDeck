@@ -1,0 +1,26 @@
+{
+  "spec_ver": 3,
+  "name": "Hypersomnia (network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Free top-down shooter. Official Linux AppImage (GameDeck source « Jeux libres en réseau »). A local dedicated server with bots; every player joins it automatically.",
+  "path_gameroot": "~/Games/Hypersomnia",
+  "steam_appid": 2660970,
+  "runtime": "",
+  "exec": "Hypersomnia.AppImage",
+  "args": "--appdata-dir \"$PROFILEDIR/home/hypersomnia\" --no-update-on-launch --connect $SERVER",
+  "env": "APPIMAGE_EXTRACT_AND_RUN=1",
+  "use_goldberg": false,
+  "pause_between_starts": 3,
+  "max_players": 2,
+  "splitdeck_server": "/usr/bin/env APPIMAGE_EXTRACT_AND_RUN=1 $GAMEDIR/Hypersomnia.AppImage --dedicated-server --no-update-on-launch",
+  "splitdeck_join": {
+    "protocol": "udp",
+    "port": 8412
+  },
+  "splitdeck_input_map": "hypersomnia",
+  "splitdeck_profile_defaults": {
+    "hypersomnia/user/conf.d/splitdeck.json": "{\n  \"skip_tutorial\": true,\n  \"client\": { \"nickname\": \"$PROFILE\" }\n}\n"
+  },
+  "splitdeck_notes": "Tested on a console (1920x1080, top/bottom layout) with the AppImage of 12 November 2026 installed by GameDeck. Each player joins the local server at start. Choose a faction with the pointer: right stick moves it, RT clicks (Auto-assign). Left stick moves, right stick aims, RT fires, LT secondary fire, A dash, B reload, X interact, Y last weapon, LB sprint, RB buy menu, Back scoreboard, Start menu, L3 wield the bomb, R3 drop, D-pad weapons 1-4. Leave with Start then Quit game. Bots fill the server; remote DeckLink guests are not verified."
+}

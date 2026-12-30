@@ -1,0 +1,26 @@
+{
+  "spec_ver": 3,
+  "name": "Girls vs Zombies (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Online co-op lawn defence: the first player opens Multiplayer › Host Game › Host Game, then Select Map and Start Game; the second player opens Multiplayer › Server Browser › JOIN, then Join Game; the host presses Start. Menus answer the keyboard arrows and Enter; the lawn takes mouse clicks.",
+  "path_gameroot": "",
+  "exec": "GVZ/Binaries/Win64/GVZ-Win64-Shipping.exe",
+  "args": "-windowed -ResX=$WIDTH -ResY=$HEIGHT",
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "GVZ/Binaries/Win64",
+  "steam_appid": 2090050,
+  "use_goldberg": true,
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": false,
+  "env": "PROTON_USE_XALIA=0 SteamAppId=2090050 SteamGameId=2090050 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b;directml=d",
+  "splitdeck_render_size": [
+    1280,
+    720
+  ],
+  "splitdeck_notes": "RuTracker edition 1.00 (Unreal Engine 5, GameDeck), Steam app 2090050; the game's own Steam library stays in place behind SplitDeck's emulated Steam client. Qualified on 25 December 2026. With SplitDeck's isolated Steam API, the guest joins the lobby but « Join Game » stays greyed once the host starts the level; with the emulated client it becomes active. Rendered at 1280×720. Lea: Multiplayer › Host Game › Host Game (« Your room »), Select Map › level 1, Start Game: « 1 / 2 Waiting for other players ». Tom: Multiplayer › Server Browser › « Your room 1/2 » › JOIN, then Join Game: « 2 / 2 » on both lawns; Lea: Start. Same lawn and same zombies on both screens; Lea's placement grid shows only on her screen, and the unit she places appears on Tom's lawn too. Leave by ending the session. Four players and remote friends untested."
+}

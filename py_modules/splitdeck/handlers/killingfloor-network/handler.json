@@ -1,0 +1,31 @@
+{
+  "spec_ver": 3,
+  "name": "Killing Floor (network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Co-op zombie shooter, Steam Linux edition (app 1250, bought on Steam). A local dedicated server from the game; every player joins it with an emulated Steam identity of their own.",
+  "path_gameroot": "",
+  "steam_appid": 1250,
+  "runtime": "",
+  "exec": "System/killingfloor-bin",
+  "splitdeck_workdir": "System",
+  "args": "$SERVER?Name=$PROFILE",
+  "env": "",
+  "use_goldberg": true,
+  "max_players": 2,
+  "pause_between_starts": 5,
+  "splitdeck_server": "/usr/bin/env -C $GAMEDIR/System LD_LIBRARY_PATH=$STEAM_EMULATOR/api32:. GseAppPath=$SERVERHOME/steam-app GseSavePath=$SERVERHOME/steam SteamAppId=1250 ./ucc-bin-real server KF-BioticsLab.rom?game=KFmod.KFGameType?VACSecured=false?MaxPlayers=6",
+  "splitdeck_join": {
+    "protocol": "udp",
+    "port": 7707
+  },
+  "splitdeck_steam_api_paths": [
+    "System/libsteam_api.so"
+  ],
+  "splitdeck_render_size": [
+    800,
+    600
+  ],
+  "splitdeck_input_map": "killingfloor",
+  "splitdeck_notes": "Tested on a console (1920x1080, top/bottom and side by side) with the Steam Linux edition: two players joined the local server, readied up, played wave 1 together; after a wiped squad the server moved to the next map and both came back to the lobby by themselves. The game runs at 800x600, its default: a larger render left black bars where the pointer escaped the game. The server and both players load the Steam emulator's library and the game's interface versions; the server keeps its settings in SplitDeck's server home, never in the game folder. Menus use the pointer: right stick moves it, RT clicks. Known issue: a player's clicks can stop registering in the menus; one LT press, then a click elsewhere, restores them. In game: left stick moves, right stick aims, RT fires, LT toggles iron sights, A jump, B crouch, X reload, Y quick heal, LB grenade, RB use (doors, trader), L3 flashlight, R3 alternate fire, D-pad weapon groups 1-4, Back scores, Start menu. Leave the session with Steam's Quit game. Remote DeckLink guests unverified."
+}

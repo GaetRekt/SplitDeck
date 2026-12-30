@@ -1,0 +1,37 @@
+{
+  "spec_ver": 3,
+  "name": "Football Pitch Simulator",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Online co-op: the first player picks Multiplayer › Create Lobby, a save and Create Lobby; the second picks Multiplayer › Find Lobby and joins.",
+  "path_gameroot": "",
+  "exec": "Football Pitch Simulator [by etiska]/Football Pitch Simulator.exe",
+  "args": "-screen-fullscreen 0 -screen-width $WIDTH -screen-height $HEIGHT",
+  "max_players": 4,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_max": [
+    1920,
+    1080
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "Football Pitch Simulator [by etiska]",
+  "steam_appid": 3154800,
+  "use_goldberg": true,
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_steam_api_paths": [
+    "Football Pitch Simulator [by etiska]/Football Pitch Simulator_Data/Plugins/x86_64/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "Football Pitch Simulator [by etiska]/Football Pitch Simulator_Data/Plugins/x86_64/steam_api64.dll",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=3154800 SteamGameId=3154800 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b",
+  "splitdeck_steam_api_variant": "experimental",
+  "splitdeck_steam_auto_accept_invite": true,
+  "splitdeck_steam_auto_send_invite": true,
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_notes": "RuTracker edition 1.0 (GameDeck), Steam app 3154800 (SOVEREIGN.ini holds the ID). Unity IL2CPP; Steam API replaced, the edition's winmm.dll loader is left out. Rendered at 1280×800. Qualified on 23 December 2026. Lea: Multiplayer, Create Lobby, New Game 1, a lobby name, Create Lobby: she arrives in front of her pitch (1/4). Tom: Multiplayer, Find Lobby, Join on « Lea »: both counters read 2/4, each player sees the other, Tom sees « Lea » walk away, and each moves and looks with their own pad. Leave by ending the session."
+}

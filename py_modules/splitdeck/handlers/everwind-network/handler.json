@@ -1,0 +1,43 @@
+{
+ "spec_ver": 3,
+ "name": "Everwind",
+ "author": "SplitDeck",
+ "version": "1",
+ "info": "Édition SteamRIP 0.4.404 : EOS Reimagined, l'invité rejoint automatiquement le salon de l'hôte",
+ "path_gameroot": "",
+ "exec": "Everwind/skyverse/Binaries/Win64/Everwind-Win64-Shipping.exe",
+ "args": "-windowed -ResX=$WIDTH -ResY=$HEIGHT -dx11 -ExecCmds=\"sg.ResolutionQuality 50,sg.ViewDistanceQuality 0,sg.AntiAliasingQuality 0,sg.ShadowQuality 1,sg.PostProcessQuality 0,sg.TextureQuality 0,sg.EffectsQuality 0,sg.FoliageQuality 0\"",
+ "max_players": 4,
+ "pause_between_starts": 12,
+ "splitdeck_proton": "GE-Proton11-19-x86_64",
+ "splitdeck_render_max": [
+  1920,
+  1080
+ ],
+ "splitdeck_fps_limit": 30,
+ "splitdeck_workdir": "Everwind/skyverse/Binaries/Win64",
+ "steam_appid": 2253100,
+ "use_goldberg": true,
+ "splitdeck_share_steam_client": false,
+ "splitdeck_steam_allow_internet": true,
+ "splitdeck_steam_overlay": true,
+ "splitdeck_steam_api_paths": [
+  "Everwind/Engine/Binaries/ThirdParty/Steamworks/Steamv157/Win64/steam_api64.dll"
+ ],
+ "splitdeck_steam_interfaces_source": "Everwind/Engine/Binaries/ThirdParty/Steamworks/Steamv157/Win64/steam_api64.dll",
+ "env": "PROTON_USE_XALIA=0 SteamAppId=2253100 SteamGameId=2253100 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b;directml=d DXVK_CONFIG=dxgi.maxDeviceMemory=1024;dxgi.maxSharedMemory=1024;dxvk.maxMemoryBudget=3396",
+ "splitdeck_eos_paths": [
+  "Everwind/Engine/Binaries/Win64/EOSSDK-Win64-Shipping.dll"
+ ],
+ "splitdeck_min_height": 720,
+ "splitdeck_render_size": [
+  960,
+  600
+ ],
+ "splitdeck_eosr_auto_join": {
+  "log": "AppData/Local/Everwind/Saved/Logs/Skyverse.log",
+  "guest_ready_pattern": "Login callback completed",
+  "timeout": 1200
+ },
+ "splitdeck_notes": "29/12/2026, SteamRIP 0.4.404 (UE5, api+eosr@960@dx11@low). Lea : Play › monde › Start › Online › Open Lobby. SplitDeck envoie alors la jonction au port de contrôle EOS Reimagined de Tom (« jonction EOS automatique du joueur 2 : salon du joueur 1 rejoint ») : aucun code à saisir. Même monde, chacun dans le groupe de l'autre, Tom voit Lea et Lea voit « Tom » devant la tour. Manettes natives : Tom recule pendant que Lea tourne la caméra. Sortie : arrêt de session, code 0, sans rapport de plantage."
+}

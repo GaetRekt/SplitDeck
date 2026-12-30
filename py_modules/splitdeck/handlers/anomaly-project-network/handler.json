@@ -1,0 +1,33 @@
+{
+ "spec_ver": 3,
+ "name": "The Anomaly Project (Windows, network)",
+ "author": "SplitDeck",
+ "version": "1",
+ "info": "Online co-op anomaly hunt: each player presses a button on the title screen; the first player opens Create Game and confirms Create Game; the second player opens Join Game and picks Join on the host's session. Both players meet in the hub of pipes. Played with keyboard and mouse: left stick moves, right stick looks and steers the menu pointer, L3 opens the chat.",
+ "path_gameroot": "",
+ "exec": "The Anomaly Project/TheAnomalyProject/Binaries/Win64/TheAnomalyProject.exe",
+ "args": "-windowed -ResX=$WIDTH -ResY=$HEIGHT",
+ "max_players": 4,
+ "pause_between_starts": 12,
+ "splitdeck_proton": "GE-Proton11-12-x86_64",
+ "splitdeck_render_max": [
+  1920,
+  1080
+ ],
+ "splitdeck_fps_limit": 30,
+ "splitdeck_workdir": "The Anomaly Project/TheAnomalyProject/Binaries/Win64",
+ "steam_appid": 2960770,
+ "use_goldberg": true,
+ "splitdeck_share_steam_client": false,
+ "splitdeck_steam_allow_internet": true,
+ "splitdeck_steam_overlay": true,
+ "splitdeck_steam_unknown_stats": true,
+ "splitdeck_steam_api_paths": [
+  "The Anomaly Project/Engine/Binaries/ThirdParty/Steamworks/Steamv157/Win64/steam_api64.dll"
+ ],
+ "splitdeck_steam_interfaces_source": "The Anomaly Project/Engine/Binaries/ThirdParty/Steamworks/Steamv157/Win64/steam_api64.dll",
+ "env": "PROTON_USE_XALIA=0 SteamAppId=2960770 SteamGameId=2960770 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b;onlinefix64=d",
+ "splitdeck_min_height": 720,
+ "splitdeck_input_map": "generic",
+ "splitdeck_input_map_only": true
+}

@@ -1,0 +1,30 @@
+{
+  "spec_ver": 3,
+  "name": "Grocery Store Simulator (Windows, cooperative)",
+  "author": "SplitDeck",
+  "version": "1",
+  "path_gameroot": "",
+  "exec": "Simulatorita.exe",
+  "args": "",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=2961880 SteamGameId=2961880 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n",
+  "steam_appid": 2961880,
+  "use_goldberg": true,
+  "splitdeck_share_steam_client": false,
+  "max_players": 2,
+  "pause_between_starts": 8,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_steam_api_paths": [
+    "Engine/Binaries/ThirdParty/Steamworks/Steamv153/Win64/steam_api64.dll"
+  ],
+  "info": "Two isolated employees share the same grocery store.",
+  "splitdeck_notes": "Tested Online-Fix 1.1 with isolated experimental Steam API and GE11. Host: Invite the other local profile from the main menu, then New Game, choose an empty slot and dismiss Welcome. Guest: LB+Y opens overlay, close warning, double-click host row and Accept invitation; close overlay with LB+Y. Host must have loaded the store before acceptance. Y closes the employee panel if Tab also reached the game. Left stick moves, right stick looks/points, RT clicks (hold to pick up shelf, then aim at floor and RT to place), X opens/closes checkout, RB leaves checkout, Start pauses. Guest then host: Quit to Menu, confirm, wait for saving, Quit and confirm. Menus/invitation assisted. Shelf pickup/placement and checkout interaction verified; sales, ordering, rotation, progression reload and external friends untested. F/G/T and precise commerce input may need keyboard.",
+  "splitdeck_input_map": "muck",
+  "splitdeck_input_map_only": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_steam_api_variant": "experimental"
+}

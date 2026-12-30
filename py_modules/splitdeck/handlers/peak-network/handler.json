@@ -1,0 +1,40 @@
+{
+  "spec_ver": 3,
+  "name": "PEAK (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "path_gameroot": "",
+  "steam_appid": 3527290,
+  "exec": "PEAK.exe",
+  "args": "-screen-fullscreen 0 -screen-width $WIDTH -screen-height $HEIGHT",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=3527290 SteamGameId=3527290 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b",
+  "use_goldberg": true,
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": ".",
+  "splitdeck_steam_api_paths": [
+    "PEAK_Data/Plugins/x86_64/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "PEAK_Data/Plugins/x86_64/steam_api64.dll",
+  "splitdeck_steam_api_variant": "experimental",
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_steam_auto_send_invite": true,
+  "splitdeck_steam_auto_accept_invite": true,
+  "splitdeck_photon_server": true,
+  "splitdeck_ini_values": {
+    "PEAK.ini": {
+      "Photon": {
+        "OfflineMode": "false"
+      }
+    }
+  },
+  "info": "Two climbers on the same island, each with their own screen, through SplitDeck's local Photon server.",
+  "splitdeck_notes": "FitGirl edition 1.61.b (Unity Mono, Photon PUN 2; GameDeck rc860). The edition's PEAK.ini forces Photon offline (OfflineMode=default): each player gets a copy with OfflineMode=false (splitdeck_ini_values), and SplitDeck's local Photon server (Luxon) carries the rooms. Isolated experimental Steam API with automatic invites: the host's emulator sends the invite, the guest's accepts it. Host: HOST GAME, then in the airport open the pause menu (Escape) and INVITE FRIENDS. The guest, waiting at the main menu, joins on their own and appears in the host's airport; both are listed in the room."
+}

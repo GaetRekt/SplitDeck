@@ -1,0 +1,24 @@
+{
+  "spec_ver": 3,
+  "name": "Tesseract (Linux, 20140512)",
+  "author": "SplitDeck",
+  "version": "1",
+  "exec": "bin_unix/linux_64_client",
+  "args": "-u\"$PROFILEDIR/home/.tesseract\" -f0 -w1280 -h800 -x\"name $PROFILE; maxfps 60; sleep 2000 [connect $SERVER_HOST $SERVER_PORT]\"",
+  "env": "",
+  "use_goldberg": false,
+  "max_players": 2,
+  "pause_between_starts": 4,
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_input_map": "muck",
+  "splitdeck_server": "python3 \"$SPLITDECKDIR/tesseract_server.py\" \"$GAMEDIR/bin_unix/linux_64_server\"",
+  "splitdeck_join": {
+    "protocol": "udp",
+    "port": 42000
+  },
+  "info": "Official first edition Linux64; dedicated private UDP42000 server.",
+  "splitdeck_notes": "Clients connect automatically to a private server. Initially Edit: each client votes for the same mode/map (tested console / then mode 1; map complex, Enter). Left stick moves, right aims, A jumps and RT fires. Shared rDM movement/aim/firing tested. Quit via console /quit. Menu and vote require keyboard/pointer. No full match, frag or external DeckLink guest verified."
+}

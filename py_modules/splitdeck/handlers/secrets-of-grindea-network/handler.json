@@ -1,0 +1,22 @@
+{
+  "spec_ver": 3,
+  "name": "Secrets of Grindea (Windows, LAN)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Two heroes in the same Arcade run via direct IP.",
+  "path_gameroot": "",
+  "exec": "Secrets Of Grindea.exe",
+  "args": "",
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [960, 600],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": ".",
+  "steam_appid": 269770,
+  "use_goldberg": false,
+  "splitdeck_share_steam_client": false,
+  "splitdeck_isolated_network": true,
+  "env": "PROTON_USE_XALIA=0",
+  "splitdeck_notes": "GameDeck GOG 1.10h. Use IP in Options > Game > Network Type. Host chooses Arcade Mode > Multiplayer > Host Game. Guest joins the host seat IP on port 6000. Both controllers move their own character."
+}

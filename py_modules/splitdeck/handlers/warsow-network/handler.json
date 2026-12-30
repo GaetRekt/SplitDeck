@@ -1,0 +1,28 @@
+{
+  "spec_ver": 3,
+  "name": "Warsow (network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Free arena shooter, official 2.1.2 archive (GameDeck source « Jeux libres en réseau »). A private local server; both players connect automatically and use the game's own controller support.",
+  "path_gameroot": "~/Games/Warsow/warsow-2.1.2",
+  "runtime": "",
+  "exec": "warsow.x86_64",
+  "args": "+set fs_basepath \"$GAMEDIR\" +set fs_usehomedir 1 +set name $PROFILE +set vid_fullscreen 0 +set vid_mode -1 +set vid_customwidth $WIDTH +set vid_customheight $HEIGHT +set cl_maxfps 60 +connect $SERVER",
+  "env": "",
+  "use_goldberg": false,
+  "max_players": 2,
+  "pause_between_starts": 4,
+  "splitdeck_server": "python3 \"$SPLITDECKDIR/warsow_server.py\" \"$GAMEDIR/wsw_server.x86_64\"",
+  "splitdeck_join": {
+    "protocol": "udp",
+    "port": 44400
+  },
+  "splitdeck_local_hosts": [
+    "::1",
+    "127.0.0.1"
+  ],
+  "splitdeck_notes": "Tested on a console (1920x1080, top/bottom layout) with the official 2.1.2 archive installed by GameDeck. Both players connect automatically (IPv6 and IPv4 loopback, so the engine tells them apart; IPv6 loopback must be on). Start closes the in-game menu; Y joins the game and marks the player ready, then the match starts. The game's own pad support: left stick moves, right stick aims, RT fires, LT jumps, LB zoom, RB special, A/B class actions, D-pad weapons, R3 scores. The in-game menu needs a pointer: leave the session with Steam's Quit game. Remote DeckLink guests unverified.",
+  "splitdeck_profile_defaults": {
+    ".local/share/warsow-2.1/basewsw/autoexec.cfg": "// SplitDeck: Y joins the game from spectator mode and marks the player ready (Warsow has no Back/Start key names).\nbind Y_BUTTON \"join; ready\"\n"
+  }
+}

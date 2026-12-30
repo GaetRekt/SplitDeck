@@ -1,0 +1,24 @@
+{
+  "spec_ver": 3,
+  "name": "Call of Duty: World at War — Zombies (Plutonium LAN)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Two local players on Nacht der Untoten using the official community client installed by GameDeck.",
+  "path_gameroot": "",
+  "steam_appid": 10090,
+  "exec": "CoDWaW.exe",
+  "args": "+set r_fullscreen 0 +set r_mode $RESOLUTION +set logfile 2",
+  "env": "PROTON_USE_XALIA=0 UMU_ID=0 UMU_USE_STEAM=0",
+  "use_goldberg": false,
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_community_launcher": "plutonium-t4sp",
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_notes": "Verified short two-player Nacht der Untoten session on the test machine with the official GameDeck-managed Plutonium r5369 client and a complete English WaW 1.7.1263 base. Requires GE-Proton11-12-x86_64. Wait for both main menus, press Back on host, wait for the host spectator screen, then Back on guest. Loading can take several minutes. Back startup sequence runs once per launch; native movement, camera, firing and pause remain separate. Quit normally verified. Other maps, campaign, more than two players, external DeckLink/LAN and Internet are not qualified.",
+  "splitdeck_input_map": "waw"
+}

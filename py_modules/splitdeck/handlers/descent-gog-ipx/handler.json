@@ -1,0 +1,27 @@
+{
+  "spec_ver": 3,
+  "name": "Descent (GOG, IPX)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "The DOSBox tunnel connects automatically. Start a Cooperative network game and pick it from the second seat.",
+  "path_gameroot": "",
+  "exec": "DOSBOX/DOSBox.exe",
+  "splitdeck_workdir": "DOSBOX",
+  "args": "-noconsole -conf ../dosboxDescent.conf -conf 'C:\\users\\steamuser\\AppData\\Local\\SplitDeck\\Descent-isolated-guest.conf'",
+  "splitdeck_host_args": "-noconsole -conf ../dosboxDescent.conf -conf 'C:\\users\\steamuser\\AppData\\Local\\SplitDeck\\Descent-host.conf'",
+  "steam_appid": 273570,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_game_overlay": true,
+  "splitdeck_proton_defaults": {
+    "AppData/Local/SplitDeck/Descent-host.conf": "[sdl]\r\nfullscreen=false\r\nwindowresolution=800x600\r\noutput=openglnb\r\n\r\n[render]\r\naspect=true\r\n\r\n[joystick]\r\njoysticktype=4axis\r\n\r\n[ipx]\r\nipx=true\r\n\r\n[autoexec]\r\nmount C \"..\"\r\nC:\r\nIPXNET STARTSERVER 33213\r\nDescent.bat\r\nexit\r\n",
+    "AppData/Local/SplitDeck/Descent-isolated-guest.conf": "[sdl]\r\nfullscreen=false\r\nwindowresolution=800x600\r\noutput=openglnb\r\n\r\n[render]\r\naspect=true\r\n\r\n[joystick]\r\njoysticktype=4axis\r\n\r\n[ipx]\r\nipx=true\r\n\r\n[autoexec]\r\nmount C \"..\"\r\nC:\r\nIPXNET CONNECT $SERVER_HOST 33213\r\nDescent.bat\r\nexit\r\n"
+  },
+  "splitdeck_render_size": [
+    800,
+    600
+  ],
+  "max_players": 2,
+  "pause_between_starts": 8,
+  "splitdeck_isolated_network": true,
+  "splitdeck_notes": "GameDeck GOG 1.4a, DOSBox 0.74. The host starts the IPX tunnel and the second seat joins it automatically on the isolated SplitDeck network. Create a different pilot on each seat. Choose Gravis GamePad and calibrate the three positions with A. Host: Multiplayer > Start A Network Game > Descent: First Strike > Cooperative. Guest: Multiplayer > Join A Network Game and select the host. The host confirms the two pilots with Enter. Gravis input controls the ship independently on each seat. Quit from the game menu. Pilot files and controls are kept in each seat’s copy-on-write game folder."
+}

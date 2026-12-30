@@ -1,0 +1,33 @@
+{
+  "spec_ver": 3,
+  "name": "Paver: Tidy Up Together (Windows, Steam)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Both players move independently in the same plaza using their controllers.",
+  "path_gameroot": "",
+  "exec": "Paver Tidy Up Together/PaverTogether/Binaries/Win64/PaverTogether-Win64-Shipping.exe",
+  "args": "-windowed -ResX=$WIDTH -ResY=$HEIGHT",
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "Paver Tidy Up Together/PaverTogether/Binaries/Win64",
+  "steam_appid": 5120650,
+  "use_goldberg": true,
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_steam_api_paths": [
+    "Paver Tidy Up Together/Engine/Binaries/ThirdParty/Steamworks/Steamv147/Win64/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "Paver Tidy Up Together/Engine/Binaries/ThirdParty/Steamworks/Steamv147/Win64/steam_api64.dll",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=5120650 SteamGameId=5120650 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b",
+  "splitdeck_steam_auto_send_invite": true,
+  "splitdeck_steam_auto_accept_invite": true,
+  "splitdeck_notes": "GameDeck build 25385319. Host: New Game, Online Co-Op, confirm Start, then open Invite and select the other player.",
+  "splitdeck_gamedeck_executable": "Paver Tidy Up Together/PaverTogether.exe"
+}

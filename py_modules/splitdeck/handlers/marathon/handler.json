@@ -1,0 +1,23 @@
+{
+  "spec_ver": 3,
+  "name": "Marathon (Windows)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Official Marathon20260930 / AlephOne1.11.1 standalone Windows.",
+  "exec": "Classic Marathon.exe",
+  "args": "--windowed --skip-intro --nojoystick",
+  "env": "",
+  "use_goldberg": false,
+  "max_players": 2,
+  "pause_between_starts": 4,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    640,
+    480
+  ],
+  "splitdeck_input_map": "muck",
+  "splitdeck_proton_defaults": {
+    "AppData/Local/AlephOne/Marathon Preferences": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<mara_prefs version=\"20260930\"><player name=\"$PROFILE\"/><network local_game_port=\"422$INSTANCENUM\" advertise_on_metaserver=\"false\" attempt_upnp=\"false\" use_remote_hub=\"false\" join_by_address=\"true\" join_address=\"127.0.0.1:4221\"/></mara_prefs>\n"
+  },
+  "splitdeck_notes": "Fresh profiles receive distinct local ports4221/4222. First player Gather Network Game: keep internet advertising, remote server and UPnP off. Guest Join Network Game by address127.0.0.1:4221; host selects the arriving player then Play. Left stick movement, right aim, RT primary/LT secondary, A action; Start explains Alt+Q to leave the match, then OK and Quit. Menu/IP setup and quitting still need pointer/keyboard. Existing profiles keep their prior settings and may require port correction; swapping host roles requires the matching address. Supplied handler replay passed on fresh profiles: shared match, independent movement/aim/fire and clean exits. No external DeckLink join verified."
+}

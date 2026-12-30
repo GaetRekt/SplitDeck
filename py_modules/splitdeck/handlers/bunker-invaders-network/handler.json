@@ -1,0 +1,30 @@
+{
+ "spec_ver": 3,
+ "name": "Bunker Invaders (Windows, network)",
+ "author": "SplitDeck",
+ "version": "1",
+ "info": "Online co-op bunker survival: the first player opens Create Room, sets Lobby Type to Public and presses Create Room; the second player opens Join Room and presses JOIN beside the host's room. Both start in the same bunker. Each player's controller moves their own character; the menus need the mouse.",
+ "path_gameroot": "",
+ "exec": "Bunker Invaders/Bunker Invaders.exe",
+ "args": "-screen-fullscreen 0 -screen-width $WIDTH -screen-height $HEIGHT",
+ "max_players": 4,
+ "pause_between_starts": 12,
+ "splitdeck_proton": "GE-Proton11-12-x86_64",
+ "splitdeck_render_max": [
+  1920,
+  1080
+ ],
+ "splitdeck_fps_limit": 30,
+ "splitdeck_workdir": "Bunker Invaders",
+ "steam_appid": 2780470,
+ "use_goldberg": true,
+ "splitdeck_share_steam_client": false,
+ "splitdeck_steam_allow_internet": true,
+ "splitdeck_steam_overlay": true,
+ "splitdeck_steam_api_paths": [
+  "Bunker Invaders/Bunker Invaders_Data/Plugins/x86_64/steam_api64.dll"
+ ],
+ "splitdeck_steam_interfaces_source": "Bunker Invaders/Bunker Invaders_Data/Plugins/x86_64/steam_api64.dll",
+ "env": "PROTON_USE_XALIA=0 SteamAppId=2780470 SteamGameId=2780470 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b;onlinefix64=d",
+ "splitdeck_notes": "Online-Fix build (game 0.1.1.0, Unity IL2CPP, FishNet with the Heathen Steamworks transport, GameDeck), Steam app 2780470. Qualified on 26 December 2026. Lea: Create Room, Lobby Type Public (the default Friend's Only room was not tried), Create Room. Tom: Join Room, « Lea's room », JOIN. Both stand in the same bunker room: Tom sees Lea's yellow suit and name, Lea turns and sees Tom; Tom steps back alone while Lea's view stays still. The session ended cleanly. No automatic DeckLink join endpoint. Controllers checked on a fresh reinstall on 26 December 2026: each player's own pad moves only their character."
+}

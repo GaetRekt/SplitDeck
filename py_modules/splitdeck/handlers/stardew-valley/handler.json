@@ -1,0 +1,17 @@
+{
+  "spec_ver": 3,
+  "name": "Stardew Valley",
+  "author": "SplitDeck",
+  "version": "2",
+  "info": "Windows build under Proton. Native split screen with two selected controllers, tested with 1.6.15.",
+  "path_gameroot": "",
+  "steam_appid": 413150,
+  "runtime": "",
+  "exec": "Stardew Valley.exe",
+  "args": "",
+  "env": "PROTON_USE_XALIA=0",
+  "use_goldberg": false,
+  "splitdeck_native_split": true,
+  "max_players": 2,
+  "splitdeck_notes": "Create a co-op farm with at least one cabin. In the farm, use Start Local Co-op if needed, then Menu/Start on the second controller and choose a farmer. The game has a controller keyboard for character names. Both players and the farm share the first profile; sleep with both players to save the day. Four players and Internet are not validated. LT/RT select tools, X uses a tool, A interacts and plants. Two-player farming, one planted/watered crop and saving day 3 tested; mature harvest is not validated."
+}

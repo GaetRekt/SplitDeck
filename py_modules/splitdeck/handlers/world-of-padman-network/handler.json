@@ -1,0 +1,22 @@
+{
+  "spec_ver": 3,
+  "name": "World of Padman (network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Free shooter, official 1.7.0 unified archive (GameDeck source « Jeux libres en réseau »). A local dedicated server; every player connects automatically.",
+  "path_gameroot": "~/Games/World of Padman",
+  "runtime": "",
+  "exec": "wop.x86_64",
+  "args": "+set name $PROFILE +set r_fullscreen 0 +set r_mode -1 +set r_customwidth $WIDTH +set r_customheight $HEIGHT +set in_joystick 0 +set com_maxfps 60 +set cl_allowDownload 0 +bind q weapnext +bind ENTER '\"+moveup\"' +connect $SERVER",
+  "env": "",
+  "use_goldberg": false,
+  "max_players": 2,
+  "pause_between_starts": 3,
+  "splitdeck_server": "$GAMEDIR/wopded.x86_64 +set dedicated 1 +set net_ip 0.0.0.0 +set net_port 27960 +set sv_maxclients 4 +set sv_master1 \"\" +set sv_master2 \"\" +set sv_master3 \"\" +set bot_enable 0 +set g_gametype 0 +map wop_padcastle",
+  "splitdeck_join": {
+    "protocol": "udp",
+    "port": 27960
+  },
+  "splitdeck_notes": "Tested on a console (1920x1080, top/bottom layout) with the official 1.7.0 unified archive installed by GameDeck. Both players join the local server automatically on wop_padcastle. The game's own pad support stays off: each pad is translated in its own window. Left stick moves, right stick aims, RT fires, LT zoom, A jumps and confirms menus, X uses, LB walk, RB next weapon, Start menu (hold it a moment), D-pad navigates menus. To leave: Start, D-pad up to EXIT GAME, A, D-pad left to YES, A, then A on the closing screen. A forced stop leaves the game's pid file and an « Abnormal Exit » dialog at the next start. Four players and remote DeckLink guests unverified.",
+  "splitdeck_input_map": "openarena"
+}

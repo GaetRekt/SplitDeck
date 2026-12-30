@@ -1,0 +1,31 @@
+{
+ "spec_ver": 3,
+ "name": "REKKR: Sunken Land (Windows, LAN)",
+ "author": "SplitDeck",
+ "version": "1",
+ "info": "Co-op on GZDoom's own network, without Steam: the first player hosts from the command line (-host), the second joins its address (-join); the co-op game starts by itself once both are in, no menu to go through. Each player has a network of their own.",
+ "path_gameroot": "",
+ "exec": "rekkr.exe",
+ "args": "-width $WIDTH -height $HEIGHT +vid_fullscreen 0 +fullscreen 0 +name $PROFILE -join $SERVER",
+ "max_players": 4,
+ "pause_between_starts": 15,
+ "splitdeck_proton": "GE-Proton11-12-x86_64",
+ "splitdeck_render_max": [
+  1920,
+  1080
+ ],
+ "splitdeck_fps_limit": 30,
+ "splitdeck_workdir": ".",
+ "use_goldberg": false,
+ "splitdeck_share_steam_client": false,
+ "splitdeck_isolated_network": true,
+ "steam_appid": 1715690,
+ "env": "PROTON_USE_XALIA=0",
+ "splitdeck_host_args": "-width $WIDTH -height $HEIGHT +vid_fullscreen 0 +fullscreen 0 +name $PROFILE -host $INSTANCECOUNT -port 5029",
+ "splitdeck_join": {
+  "protocol": "udp",
+  "port": 5029
+ },
+ "splitdeck_min_height": 480,
+ "splitdeck_notes": "GOG edition 1.12 (GameDeck), Steam app 1715690, a game on GZDoom. Qualified on 28 December 2026 by the automatic setup's new GZDoom recipe, first choice: both Vikings in the same first level as soon as they start, each sees the other, each controller moves its own view. The session stops in 5 s."
+}

@@ -1,0 +1,27 @@
+{
+  "spec_ver": 3,
+  "name": "OpenSoldat (Linux)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Official OpenSoldat1.8.0 Linux engine bundle; bind resources/opensoldat/opensoldat, not the Electron launcher.",
+  "exec": "opensoldat",
+  "args": "-fs_portable 0 -fs_basepath \"$GAMEDIR\" -fs_userpath \"$PROFILEDIR/home\" -r_fullscreen 0 -r_screenwidth 1280 -r_screenheight 800 -connect $SERVER_HOST $SERVER_PORT",
+  "env": "",
+  "use_goldberg": false,
+  "max_players": 2,
+  "pause_between_starts": 4,
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_input_map": "opensoldat",
+  "splitdeck_profile_defaults": {
+    "configs/player.cfg": "\"cl_player_name\" \"$PROFILE\"\n"
+  },
+  "splitdeck_server": "\"$GAMEDIR/opensoldatserver\" -fs_basepath \"$GAMEDIR\" -sv_lobby false -sv_gamemode 0 -sv_maxplayers 4",
+  "splitdeck_join": {
+    "protocol": "udp",
+    "port": 23073
+  },
+  "splitdeck_notes": "Private server UDP23073, optional map transfer TCP23083. Same installed maps tested; external transfer/join unverified. Fresh player configs and names isolated in each HOME; existing configs preserved. Left stick movement, right aim; A jump/B crouch/X reload/Y swap, LB prone/RB grenade, LT jets/RT fire, Back scoreboard. Choose weapons with D-pad/keyboard and close menu by firing outside it. Start then D-pad left exits this engine to launcher/ends the instance. Server writes its configs/logs in the game installation, which must be writable. Supplied replay passed: distinct names, shared ctf_Ash, separate movement/fire and X reload (29 to 40 / 11 to 30), native clean exits."
+}

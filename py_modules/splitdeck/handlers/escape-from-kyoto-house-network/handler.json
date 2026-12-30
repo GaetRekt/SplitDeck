@@ -1,0 +1,34 @@
+{
+ "spec_ver": 3,
+ "name": "Escape from Kyoto House",
+ "author": "SplitDeck",
+ "version": "1",
+ "info": "Édition Online-Fix : l'hôte invite l'autre joueur depuis la liste d'amis du jeu, acceptation automatique",
+ "path_gameroot": "",
+ "exec": "Escape from Kyoto House/EscapeRoom/Binaries/Win64/EscapeRoom-Win64-Shipping.exe",
+ "args": "-windowed -ResX=$WIDTH -ResY=$HEIGHT",
+ "max_players": 4,
+ "pause_between_starts": 12,
+ "splitdeck_proton": "GE-Proton11-12-x86_64",
+ "splitdeck_render_max": [
+  1920,
+  1080
+ ],
+ "splitdeck_fps_limit": 30,
+ "splitdeck_workdir": "Escape from Kyoto House/EscapeRoom/Binaries/Win64",
+ "steam_appid": 1316700,
+ "use_goldberg": true,
+ "splitdeck_share_steam_client": false,
+ "splitdeck_steam_allow_internet": true,
+ "splitdeck_steam_overlay": true,
+ "splitdeck_steam_unknown_stats": true,
+ "splitdeck_steam_api_paths": [
+  "Escape from Kyoto House/Engine/Binaries/ThirdParty/Steamworks/Steamv139/Win64/steam_api64.dll"
+ ],
+ "splitdeck_steam_interfaces_source": "Escape from Kyoto House/Engine/Binaries/ThirdParty/Steamworks/Steamv139/Win64/steam_api64.dll",
+ "env": "PROTON_USE_XALIA=0 SteamAppId=1316700 SteamGameId=1316700 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b;onlinefix64=d",
+ "splitdeck_min_height": 720,
+ "splitdeck_input_map": "generic",
+ "splitdeck_input_map_only": true,
+ "splitdeck_notes": "29/12/2026, Online-Fix (GE-Proton, auto api). Lea : Create Game ; la liste « Invite your Steam friends » affiche Tom, un clic l'invite et il arrive dans le salon sans action. Launch Game : même maison, Tom voit l'avatar de Lea pivoter quand elle tourne, puis Lea voit Tom. Manettes natives : stick droit = caméra, chaque joueur tourne seul. Sortie : arrêt de session, code 0."
+}

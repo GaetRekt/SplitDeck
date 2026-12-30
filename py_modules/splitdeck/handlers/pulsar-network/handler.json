@@ -1,0 +1,26 @@
+{
+  "spec_ver": 3,
+  "name": "PULSAR: Lost Colony (Linux, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Two isolated crew members aboard the same ship through the game's online lobby.",
+  "path_gameroot": "",
+  "steam_appid": 252870,
+  "exec": "PULSAR_LostColony.x86_64",
+  "args": "-screen-fullscreen 0 -screen-width $WIDTH -screen-height $HEIGHT",
+  "env": "LC_ALL=C SteamAppId=252870 SteamGameId=252870",
+  "use_goldberg": false,
+  "max_players": 2,
+  "pause_between_starts": 8,
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_input_map": "pulsar",
+  "splitdeck_profile_workdir": [
+    "progress.data",
+    "stored.aidata"
+  ],
+  "splitdeck_notes": "Linux 1.2.10 observed. Select the same online region and distinct player names. Host: Play > Start Crew > Online > Private Game, set a password, choose Intrepid, then Engage. Guest: Show Private Games, select the host and enter its password. Secured Game was not enabled in the observed session. Keep the game's Keyboard + Mouse bindings enabled; do not enable its Xbox preset. SplitDeck maps left stick to movement, right stick to view/cursor, RT to click/fire, LT/B to right click, X to interact, A held to unlock cursor, Y to flashlight, LB to sprint, RB to orders, Back to pause and Start to crew. D-pad selects equipment. Keyboard/pointer are used for initial names/passwords and save names. Settings and Saves are stored in each profile's private game-workdirs directory; only progress.data and stored.aidata are seeded once. Shared ship, distinct crew, movement, fire, captain's chair interaction, host save and clean exits observed in the private diagnostic. Bundled handler replay loaded the saved ship, rejoined the guest, repeated separate movement/fire and entered the pilot station with X; RT accelerated the ship to 209 m/s while the host remained free aboard. X left the pilot station; both instances exited normally. Jetpack, ship combat, voice and remote guests remain unverified. Guest Disconnect then Quit; host Save Game, Disconnect then Quit."
+}

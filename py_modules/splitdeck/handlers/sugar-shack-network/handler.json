@@ -1,0 +1,35 @@
+{
+  "spec_ver": 3,
+  "name": "Sugar Shack",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "The host starts or loads a farm; the guest starts straight into the host's Steam lobby.",
+  "path_gameroot": "",
+  "exec": "SugarShack/Binaries/Win64/SugarShack-Win64-Shipping.exe",
+  "args": "-windowed -ResX=$WIDTH -ResY=$HEIGHT",
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_max": [
+    1920,
+    1080
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "SugarShack/Binaries/Win64",
+  "steam_appid": 1813130,
+  "use_goldberg": true,
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_steam_api_paths": [
+    "Engine/Binaries/ThirdParty/Steamworks/Steamv151/Win64/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "Engine/Binaries/ThirdParty/Steamworks/Steamv151/Win64/steam_api64.dll",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=1813130 SteamGameId=1813130 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b",
+  "splitdeck_steam_join_lobby": true,
+  "splitdeck_render_size": [
+    960,
+    600
+  ],
+  "splitdeck_notes": "Verified on GameDeck 1.0.3-rev6153. Host: Play, pick a save slot, keep Enable Multiplayer ticked at the end of the character screen and choose Continue. The guest waits on a black screen, then joins the host's farm and creates a character; Continue enters the same world. Each stick moves its own farmer and each camera follows its player. The game has no join menu: without the lobby start, the Steam invitation alone did not bring the guest in. Quit: Start, last tab, Quit To Desktop."
+}

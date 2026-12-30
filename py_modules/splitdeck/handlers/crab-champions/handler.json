@@ -1,0 +1,20 @@
+{
+  "spec_ver": 3,
+  "name": "Crab Champions (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Two local identities, cooperative islands and native controllers. First-island combat tested; full runs and external joins unverified.",
+  "path_gameroot": "",
+  "exec": "CrabChampions/Binaries/Win64/CrabChampions-Win64-Shipping.exe",
+  "args": "",
+  "env": "PROTON_USE_XALIA=0 WINEDLLOVERRIDES=onlinefix64=n;steam_api64=n;winmm=n,b UMU_ID=0 UMU_USE_STEAM=0",
+  "steam_appid": 774801,
+  "use_goldberg": true,
+  "max_players": 2,
+  "pause_between_starts": 8,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [1280, 800],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "CrabChampions/Binaries/Win64",
+  "splitdeck_notes": "Tested Windows v1778 with separate local Steam identities and GE11 UMU. Wait until both players are in their island before inviting. Host approaches the green multiplayer totem, interacts with Y, and invites the other local profile; setup uses the pointer. Keep the experimental emulator overlay disabled. Enter the New Run portal after both names appear. Left stick moves, right stick looks, RT fires, B reloads, A jumps, Y interacts, Start pauses. Quit to Desktop then confirm; host departure returns the guest to its lobby. No full run, save resume or external DeckLink join qualified."
+}

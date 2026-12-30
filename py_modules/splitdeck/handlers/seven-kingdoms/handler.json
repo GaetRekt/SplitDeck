@@ -1,0 +1,20 @@
+{
+  "spec_ver": 3,
+  "name": "Seven Kingdoms: Ancient Adversaries (Linux)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Official Ubuntu 7kaa2.15.7, executable /usr/games/7kaa.",
+  "path_gameroot": "/usr/games",
+  "exec": "7kaa",
+  "args": "",
+  "env": "",
+  "use_goldberg": false,
+  "max_players": 2,
+  "pause_between_starts": 4,
+  "splitdeck_render_size": [
+    800,
+    600
+  ],
+  "splitdeck_input_map": "torchlight2",
+  "splitdeck_notes": "Multiplayer > New Game. Host chooses Local Area Network, enters a unique name, Create and confirms. Guest chooses Enter Address with another name, Join localhost. LAN discovery was empty in the trial; direct address worked. Set zero computer kingdoms, Ready both players, then Start. Sticks move pointer, A selects/recruits, B issues movement orders. Two kingdoms, peasants recruited and moved independently, native Menu > Quit to Windows > Yes exits0/0. Save reload, full battle and external DeckLink joins unverified. Menu setup and names still require pointer/keyboard."
+}

@@ -1,0 +1,29 @@
+{
+  "spec_ver": 3,
+  "name": "We Were Here Too (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Two independent Peasant and Lord roles share the first mission.",
+  "path_gameroot": "",
+  "steam_appid": 677160,
+  "exec": "We Were Here Too.exe",
+  "args": "-screen-fullscreen 0 -screen-width $WIDTH -screen-height $HEIGHT",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=677160 SteamGameId=677160 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b",
+  "use_goldberg": true,
+  "max_players": 2,
+  "pause_between_starts": 8,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_share_steam_client": false,
+  "splitdeck_workdir": ".",
+  "splitdeck_steam_overlay": true,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_api_paths": [
+    "We Were Here Too_Data/Plugins/steam_api64.dll"
+  ],
+  "splitdeck_notes": "Windows 1.2.0 tested with GE-Proton11-12-x86_64 at 1280x800 and 30 FPS per player. Select the nested We Were Here Too.exe. Isolated identities and a read-only regular API mount. In both menus choose the same region (Europe tested). Host Find Match > Create Room; enable the password checkbox if entering a password. Guest Find Match > Server Browser, select the host's room and enter its password. Both Ready starts a countdown. Both players must choose Skip to skip the intro. Peasant and Lord occupy different areas of the same cooperative mission. Native LS/RS move and look, A turns altar symbols, Y jumps, B crouches, L3 sprints and Start opens pause. Restore each game window's focus after setup if inputs do not respond. Preparation and exit were tested with keyboard/pointer. Switching from joystick to keyboard/mouse can consume initial input; allow the input mode to change before Escape > Quit Game > Yes, then Quit Game > Yes again at the main menu. Shared GameDeck Steam identities joined the lobby but stayed Waiting for all players to be ready. Voice, full puzzle resolution, campaign progression/persistence and external DeckLink connections remain unverified. Viewing both screens changes the information-sharing challenge."
+}

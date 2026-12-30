@@ -1,0 +1,24 @@
+{
+  "spec_ver": 3,
+  "author": "SplitDeck",
+  "version": "1",
+  "use_goldberg": false,
+  "max_players": 2,
+  "pause_between_starts": 4,
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "name": "Urban Terror (Linux, 4.3.4)",
+  "exec": "Quake3-UrT.x86_64",
+  "args": "+set fs_homepath \"$PROFILEDIR/home/.q3a\" +set name $PROFILE +set r_fullscreen 0 +set r_mode -1 +set r_customwidth 1280 +set r_customheight 800 +set com_maxfps 60 +set cl_allowDownload 0 +connect $SERVER",
+  "env": "",
+  "splitdeck_input_map": "unvanquished",
+  "splitdeck_server": "\"$GAMEDIR/Quake3-UrT-Ded.x86_64\" +set dedicated 1 +set fs_basepath \"$GAMEDIR\" +set net_port 27960 +set sv_master1 \"\" +set sv_master2 \"\" +set sv_maxclients 4 +set g_gametype 0 +set g_warmup 0 +map ut4_casa",
+  "splitdeck_join": {
+    "protocol": "udp",
+    "port": 27960
+  },
+  "info": "Official UrbanTerror4.3.4 Linux64, local unlisted dedicated FFA server.",
+  "splitdeck_notes": "Two players join ut4_casa automatically. Start/Escape closes initial equipment menu. Left stick moves, right aims, A jumps, RT fires, X reloads. Independent movement/aim/firing and X reload25 to30 tested. Exit through native console Shift+Escape then /quit. Menus may need keyboard/pointer. LAN server uses built-in local mode, no online account bypass. Other modes, four players and external DeckLink guest unverified."
+}

@@ -1,0 +1,40 @@
+{
+ "spec_ver": 3,
+ "name": "Pathless Woods (Windows, network)",
+ "author": "SplitDeck",
+ "version": "1",
+ "info": "Online co-op survival: the first player opens New Game, picks Local Game as the connection method, creates the world and a character; the second player opens Join Game, picks Local Game (127.0.0.1:7777 is filled in) and presses Connect, then creates a character. Both arrive side by side. The game reads the mouse and keyboard; its pointer is read in relative mode, Enter confirms a highlighted button.",
+ "path_gameroot": "",
+ "exec": "Pathless Woods/Pathless Woods.exe",
+ "args": "-screen-fullscreen 0 -screen-width $WIDTH -screen-height $HEIGHT steam_call",
+ "max_players": 4,
+ "pause_between_starts": 12,
+ "splitdeck_proton": "GE-Proton11-12-x86_64",
+ "splitdeck_fps_limit": 30,
+ "splitdeck_workdir": "Pathless Woods",
+ "steam_appid": 1726130,
+ "use_goldberg": true,
+ "splitdeck_share_steam_client": false,
+ "splitdeck_steam_allow_internet": true,
+ "splitdeck_steam_overlay": true,
+ "splitdeck_steam_api_paths": [
+  "Pathless Woods/Pathless Woods_Data/Plugins/x86_64/steam_api64.dll"
+ ],
+ "splitdeck_steam_interfaces_source": "Pathless Woods/Pathless Woods_Data/Plugins/x86_64/steam_api64.dll",
+ "env": "PROTON_USE_XALIA=0 SteamAppId=1726130 SteamGameId=1726130 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=n,b;onlinefix64=n",
+ "splitdeck_ini_values": {
+  "Pathless Woods/OnlineFix.ini": {
+   "Main": {
+    "FakeAppId": "1726130"
+   }
+  }
+ },
+ "splitdeck_render_size": [
+  1280,
+  720
+ ],
+ "splitdeck_proton_defaults": {
+  "Documents/AniYa Games/Pathless Woods/Saves/setting.json": "{\"isAfterGuide\": true, \"connectMode\": 0}\n"
+ },
+ "splitdeck_notes": "Online-Fix build 0.5099 (Unity Mono, Mirror, GameDeck), Steam app 1726130, SteamStub kept by the Online-Fix loader. Qualified on 25 December 2026. « Online game » goes through the Noble Connect relay and needs a World ID typed by hand; « Local Game » is plain UDP on port 7777. Until a player has finished the opening island, the menu only offers « Land of Guidance »: each player's settings file is created with isAfterGuide true and connectMode 0 (Local). Lea: New Game › Local Game › Create World › Create character › Enter World (port 7777 listening). Tom: Join Game › Local Game › Connect › Create character › Enter World: « Player [Tom] has joined the game », both side by side with their names; Tom walks off while Lea's view stays still. Session stopped cleanly."
+}

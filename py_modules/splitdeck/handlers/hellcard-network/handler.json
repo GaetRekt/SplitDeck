@@ -1,0 +1,25 @@
+{
+  "spec_ver": 3,
+  "name": "HELLCARD (network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Two heroes join the same network battle. Coordinated desktop exit required.",
+  "path_gameroot": "",
+  "steam_appid": 1201540,
+  "exec": "HELLCARD.exe",
+  "args": "",
+  "env": "PROTON_USE_XALIA=0 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api=n;winmm=b",
+  "use_goldberg": true,
+  "max_players": 2,
+  "pause_between_starts": 8,
+  "splitdeck_proton": "UMU-Proton-10.0-4",
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_overlay": false,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_notes": "Windows 1.1.240830 observed. UMU-Proton10.0-4 with overlay disabled; game API mounted read-only, installed files retained. Hold Escape for four seconds to skip intros, select the HELLCARD orb in Return2Games. Co-op Multiplayer > Standard > create/select a character. Host Create Lobby > Find a player; guest Quick Play. Each player chooses a destination and Ready. Native pad: A selects/plays/confirms cards, B cancels, Y ends turn, Start options. Setup was pointer-assisted. Supplied handler replay verified: shared battle, independent cards/mana, character saves and coordinated Exit to desktop. EXIT LIMIT: open Start options on BOTH players before anyone leaves, then choose Exit to desktop on both. Returning the host to the lobby after the guest disconnects crashed in the tested build, despite wrapper exit code 0. Do not treat that path as fixed. Character saves retained. Long runs, reconnect after disconnection and external DeckLink guests unverified."
+}

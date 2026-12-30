@@ -1,0 +1,27 @@
+{
+  "spec_ver": 3,
+  "name": "Men of War: Assault Squad 2 (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Two commanders in the same skirmish, each with their own screen.",
+  "path_gameroot": "",
+  "steam_appid": 244450,
+  "exec": "Men of War Assault Squad 2/mowas_2.exe",
+  "args": "",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=480 SteamGameId=480 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=onlinefix=n;steam_api=n;winmm=n,b",
+  "use_goldberg": true,
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "Men of War Assault Squad 2",
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": false,
+  "splitdeck_steam_window": true,
+  "splitdeck_notes": "Online-Fix edition 3.262.1 (32-bit OnlineFix.dll, SteamStub; GameDeck rc852). Qualified by the automatic setup (9 December 2026), variant of-steamclient: the edition's loader and the game's own steam_api.dll are kept (a replaced steam_api.dll fails the game's signature check), each player has an emulated Steam client, and the game starts through Proton's steam.exe because the loader looks for a window titled Steam (splitdeck_steam_window). The edition's menus are in Russian (Language in OnlineFix.ini). Host: Сеть (Network) > Интернет > Создать игру, keep a 1x1 map, Создать. Guest: Сеть > Интернет > Присоединиться, select the host's game (1/2) and Подключиться. Both tick Готов (ready), the host starts (Начать игру): both commanders arrive on the same map, one with each side."
+}

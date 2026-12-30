@@ -1,0 +1,25 @@
+{
+  "spec_ver": 3,
+  "name": "Lix (Linux)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Official Lix0.10.36 Linux; bind bin/lix in the extracted standalone package. Allegro5 and libenet.so required.",
+  "path_gameroot": "",
+  "exec": "bin/lix",
+  "args": "--resol=1280x800",
+  "env": "",
+  "use_goldberg": false,
+  "max_players": 2,
+  "pause_between_starts": 4,
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_input_map": "lix",
+  "splitdeck_profile_dirs": [
+    "user",
+    "replays",
+    "data/user"
+  ],
+  "splitdeck_notes": "First start asks for a player name. Network Game: host a game yourself, guest connect to localhost UDP22934. Open/join a room, choose different teams and a two-player map. Back confirms/marks ready; sticks move pointer, A assigns/selects, B pans, X builder, Y basher, LB climber, RB digger, L3 blocker, R3 jumper; D-pad left walker/right platformer/up floater/down miner. Start opens the game menu; select Exit to lobby, then return/disconnect/exit. Menu names/IP need keyboard. Supplied handler replay passed with fresh profiles, different teams and independent climber assignments. No automatic DeckLink join, save reload or complete round verified."
+}

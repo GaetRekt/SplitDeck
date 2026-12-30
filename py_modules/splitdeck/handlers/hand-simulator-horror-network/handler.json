@@ -1,0 +1,33 @@
+{
+  "spec_ver": 3,
+  "name": "Hand Simulator: Horror (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Online co-op horror on a farm: the first player opens New Game, names the server and creates it; the second player opens Join Game and joins it from the server list; the host presses Start. Left stick walks, right stick looks and moves the menu pointer, A clicks.",
+  "path_gameroot": "",
+  "exec": "Hand Simulator Horror/Hand Simulator Horror.exe",
+  "args": "-screen-fullscreen 0 -screen-width $WIDTH -screen-height $HEIGHT",
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_max": [
+    1920,
+    1080
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "Hand Simulator Horror",
+  "steam_appid": 1027820,
+  "use_goldberg": true,
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_steam_api_paths": [
+    "Hand Simulator Horror/Hand Simulator Horror_Data/Plugins/x86_64/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "Hand Simulator Horror/Hand Simulator Horror_Data/Plugins/x86_64/steam_api64.dll",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=1027820 SteamGameId=1027820 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b;onlinefix64=d",
+  "splitdeck_photon_server": true,
+  "splitdeck_input_map": "generic",
+  "splitdeck_input_map_only": true,
+  "splitdeck_notes": "Online-Fix build 1.0 (Unity, Photon, GameDeck), Steam app 1027820. Qualified on 24 December 2026. Photon on the local server started by SplitDeck. The camera answers only the mouse: generic mapping. Press any key on the title. Once a game exists the Play page gains a Continue tile and the tiles move (New Game, Join Game, Continue). Tom: New Game, server name typed with the keyboard, Create Game; Lea: Join Game lists « tom » › Join; Tom Start. Both on the farm: Tom watches Lea walk to the goat, then Lea turns and sees him. Leave by ending the session. Four players and remote friends untested."
+}

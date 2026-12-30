@@ -1,0 +1,30 @@
+{
+  "spec_ver": 3,
+  "name": "Star Wars Jedi Knight II: Jedi Outcast (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Two Jedi on the same server: the first player's game hosts Bespin, the second joins it on its own.",
+  "path_gameroot": "",
+  "steam_appid": 6030,
+  "exec": "GameData/jk2mp.exe",
+  "args": "+set r_fullscreen 0 +set r_mode 6 +set name $PROFILE +connect $SERVER",
+  "splitdeck_host_args": "+set r_fullscreen 0 +set r_mode 6 +set name $PROFILE +set sv_maxclients 4 +set g_gametype 0 +map ffa_bespin",
+  "env": "PROTON_USE_XALIA=0 __GL_ExtensionStringVersion=17700 MESA_EXTENSION_MAX_YEAR=2003",
+  "use_goldberg": false,
+  "max_players": 2,
+  "pause_between_starts": 25,
+  "splitdeck_join": {
+    "protocol": "udp",
+    "port": 28070
+  },
+  "splitdeck_join_lan": true,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "GameData",
+  "splitdeck_share_steam_client": false,
+  "splitdeck_notes": "SteamRIP package 131483 (1.04, multiplayer executable without Steam; GameDeck rc852). The first player's game starts a Free For All server on ffa_bespin; the second connects to it on its own (+connect $SERVER, UDP 28070). The Quake III engine crashes on today's long OpenGL extension string: the environment limits it (__GL_ExtensionStringVersion on NVIDIA, MESA_EXTENSION_MAX_YEAR on Mesa). Window in 1024x768 (r_mode 6). Both arrive as spectators on the player configuration page: choose Join Game, or open the console (Shift+`) and type team free. Both players then fight in the same arena."
+}

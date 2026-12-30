@@ -1,0 +1,29 @@
+{
+  "spec_ver": 3,
+  "name": "UpGun (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Two independent players share an Airsoft Field match.",
+  "path_gameroot": "",
+  "steam_appid": 1575870,
+  "exec": "GunRandom/Binaries/Win64/GunRandom-Win64-Shipping.exe",
+  "args": "-windowed -ResX=$WIDTH -ResY=$HEIGHT",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=1575870 SteamGameId=1575870 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b",
+  "use_goldberg": true,
+  "max_players": 2,
+  "pause_between_starts": 8,
+  "splitdeck_proton": "UMU-Proton-10.0-4",
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_share_steam_client": false,
+  "splitdeck_workdir": "GunRandom/Binaries/Win64",
+  "splitdeck_steam_overlay": true,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_api_paths": [
+    "Engine/Binaries/ThirdParty/Steamworks/Steamv147/Win64/steam_api64.dll"
+  ],
+  "splitdeck_notes": "Windows 1.1.5 tested with UMU-Proton-10.0-4 at 1280x800/30 FPS per instance. Select GunRandom/Binaries/Win64/GunRandom-Win64-Shipping.exe under the nested UpGun folder. Host: Create a game, two players, Friends only enabled, LAN disabled. Invite the other local profile through the native friends button at bottom right. Guest Ready, host Start; Airsoft Field then loads for both. Sticks move/look and RT fires independently. Language and lobby setup were tested with keyboard/pointer; full controller-only setup remains unverified. Escape opens Pause, Main Menu leaves the match, Quit exits the game. The LAN browser failed with PendingConnectionFailure or endless Loading on the tested recipes, including -nosteam. GE-Proton11-12 failed with steamclient error 998. This handler uses isolated identities and a read-only API mount; game installation remains unchanged. Two seats tested; more players, match scoring, progression, voice and external DeckLink LAN/Internet remain unverified."
+}

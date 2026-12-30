@@ -1,0 +1,18 @@
+{
+  "spec_ver": 3,
+  "name": "Drox Operative (Linux, LAN)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Create or select one ship per seat. Start a Local Server, then find and join it from the other seat.",
+  "path_gameroot": "",
+  "exec": "game/DroxOperative",
+  "splitdeck_gamedeck_executable": "start.sh",
+  "splitdeck_workdir": "game",
+  "steam_appid": 274480,
+  "splitdeck_isolated_network": true,
+  "splitdeck_render_size": [1024, 768],
+  "splitdeck_fps_limit": 30,
+  "max_players": 2,
+  "pause_between_starts": 8,
+  "splitdeck_notes": "GameDeck GOG Linux 1.043. Multiplayer opens ship selection on each seat. Create a ship if needed. Host: Start Local Server, enter a name, then Create New Sector. Guest: Find Local Servers, select the host and Join Server. The left sticks steer separate ships. Use Save and Exit, then Quit at the title."
+}

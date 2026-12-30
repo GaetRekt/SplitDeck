@@ -1,0 +1,32 @@
+{
+  "spec_ver": 3,
+  "name": "Ale & Tale Tavern (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Two tavern keepers share a network world with separate controllers.",
+  "path_gameroot": "",
+  "steam_appid": 2683150,
+  "exec": "Ale and Tale Tavern.exe",
+  "args": "-screen-fullscreen 0 -screen-width $WIDTH -screen-height $HEIGHT",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=2683150 SteamGameId=2683150 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n",
+  "use_goldberg": true,
+  "max_players": 2,
+  "pause_between_starts": 8,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_share_steam_client": false,
+  "splitdeck_workdir": ".",
+  "splitdeck_steam_overlay": true,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_api_paths": [
+    "Ale and Tale Tavern_Data/Plugins/x86_64/steam_api64.dll"
+  ],
+  "splitdeck_profile_dirs": [
+    "Ale and Tale Tavern_Data/saves"
+  ],
+  "splitdeck_notes": "Tested FitGirl 1.6.16.0 with GE-Proton11-12-x86_64. Complete the Steam emulator installation when prompted; the regular Steam API is mounted read-only and the installed DLL remains intact. Set Video quality Low before starting on memory-limited devices. The test machine used 8 GiB temporary compressed swap; this handler does not configure swap. Press Start to activate gamepad menus. Host New Game, Y toggles Friends only, A starts; guest Join, select host and A. Left/right sticks move/look independently; X talks to the merchant. Shared dialogue, avatars and host Save verified. Guest Exit returns to title; Exit at title closes it. Host Save, Exit/confirm, then Exit at title. Leaving during an active merchant dialogue produced a nonfatal QuestGiver NullReferenceException on the host; both processes still exited normally. Save directories are isolated per profile; the game's settings.json is shared by this edition. Bundled replay loaded tavern0, rejoined and verified separate movement/views and saving into the host profile while the guest copy and original remained unchanged. Menus and replay controls used native gamepads. No dialogue was started in that replay. Full tavern progression and outside DeckLink guests remain unverified."
+}

@@ -1,0 +1,32 @@
+{
+  "spec_ver": 3,
+  "name": "From the Depths (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Two players in the same multiplayer game, each with their own screen and controller.",
+  "path_gameroot": "",
+  "steam_appid": 268650,
+  "exec": "From_The_Depths.exe",
+  "args": "-screen-fullscreen 0 -screen-width $WIDTH -screen-height $HEIGHT",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=268650 SteamGameId=268650 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b;onlinefix64=d",
+  "use_goldberg": true,
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": ".",
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_api_paths": [
+    "From_The_Depths_Data/Plugins/x86_64/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "From_The_Depths_Data/Plugins/x86_64/steam_api64.org",
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_input_map": "fromthedepths",
+  "splitdeck_input_map_only": true,
+  "splitdeck_notes": "FitGirl 4.2.1.1 (Unity, Steamworks lobbies and relay; GameDeck rc840) tested with GE11 and the isolated Steam API (interfaces from the original steam_api64.org). Each player creates a profile on first start. Host: Multiplayer > Host multiplayer > Host Game! (the network test says Steam relay connected). Guest: Multiplayer > Join multiplayer, the server browser lists the host's game (1/2), select it, Join. Both lobbies show Players 2/2 and the host's chat says the guest joined the Steam lobby. Keyboard and mouse game: SplitDeck translates the pad (left stick WASD, right stick pointer, A left click, B right click, X Space, Y Tab, LB/RB wheel, Start Escape), not yet checked in play. A battle together untested."
+}

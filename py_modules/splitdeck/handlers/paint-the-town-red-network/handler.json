@@ -1,0 +1,36 @@
+{
+  "spec_ver": 3,
+  "name": "Paint the Town Red (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Two players join the same scenario with independent controllers. Use the in-game multiplayer menu.",
+  "path_gameroot": "",
+  "exec": "Paint the Town Red/PaintTheTownRed.exe",
+  "args": "-screen-fullscreen 0 -screen-width $WIDTH -screen-height $HEIGHT",
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "Paint the Town Red",
+  "steam_appid": 337320,
+  "use_goldberg": true,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_steam_api_paths": [
+    "Paint the Town Red/PaintTheTownRed_Data/Plugins/x86_64/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "Paint the Town Red/PaintTheTownRed_Data/Plugins/x86_64/steam_api64.dll",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=337320 SteamGameId=337320 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=n,b;onlinefix64=n",
+  "splitdeck_ini_values": {
+    "Paint the Town Red/OnlineFix.ini": {
+      "Main": {
+        "FakeAppId": "337320"
+      }
+    }
+  },
+  "splitdeck_notes": "GameDeck Online-Fix 1.3.4. The host chooses Multiplayer, Host Game, two players and Biker Bar. The guest joins via Join Game, then the host selects Play."
+}

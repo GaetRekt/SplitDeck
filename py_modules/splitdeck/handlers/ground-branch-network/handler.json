@@ -1,0 +1,52 @@
+{
+  "spec_ver": 3,
+  "name": "Ground Branch",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "The host opens Arena as a listen server from the game's console, the guest joins it there; SplitDeck types both lines.",
+  "path_gameroot": "",
+  "exec": "GroundBranch/Binaries/Win64/GroundBranch-Win64-Shipping.exe",
+  "splitdeck_gamedeck_executable": "GroundBranch.exe",
+  "args": "-windowed -ResX=$WIDTH -ResY=$HEIGHT -ExecCmds=\"sg.ResolutionQuality 50,sg.ViewDistanceQuality 0,sg.AntiAliasingQuality 0,sg.ShadowQuality 0,sg.PostProcessQuality 0,sg.TextureQuality 0,sg.EffectsQuality 0,sg.FoliageQuality 0\"",
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "UMU-Proton-10.0-4",
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "GroundBranch/Binaries/Win64",
+  "steam_appid": 16900,
+  "use_goldberg": true,
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_steam_api_paths": [
+    "Engine/Binaries/ThirdParty/Steamworks/Steamv162/Win64/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "Engine/Binaries/ThirdParty/Steamworks/Steamv162/Win64/steam_api64.rne",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=16900 SteamGameId=16900 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b DXVK_CONFIG=dxgi.maxDeviceMemory=1024;dxgi.maxSharedMemory=1024;dxvk.maxMemoryBudget=3396",
+  "splitdeck_render_size": [
+    960,
+    600
+  ],
+  "splitdeck_steam_auto_send_invite": true,
+  "splitdeck_steam_auto_accept_invite": true,
+  "splitdeck_notes": "Verified on GameDeck FitGirl 1.1.0 Build 22612. Needs UMU-Proton 10 (GE-Proton 11 lacks dxva2 for the embedded browser: 0xc06d007e at start) and low settings (two Airbase instances ran a 16 GB console out of memory). Create Server in the menu does nothing under the Steam emulator, the server browser lists nothing, and a map given on the command line or in -ExecCmds is ignored: SplitDeck types the console lines once each menu is up (xdotool): the host « open Arena?listen » (typed again until its Steam port 27015 is open), then the guest « open steam.<player 1's Steam64 id> » (an IP address times out: SteamNetDriver). Without xdotool, type them yourself (console key ² / `). Both meet in the ready room, see each other on the roster and move independently with the controller. Starting a round needs Ready in the Roster menu (keyboard). Quit: stop the session from SplitDeck.",
+  "splitdeck_console": {
+    "key": "grave",
+    "window": "ground branch",
+    "host": {
+      "delay": 80,
+      "commands": [
+        "open Arena?listen"
+      ],
+      "udp_port": 27015,
+      "retry": 30,
+      "tries": 4
+    },
+    "guest": {
+      "delay": 30,
+      "commands": [
+        "open steam.$HOST_STEAMID"
+      ]
+    }
+  }
+}

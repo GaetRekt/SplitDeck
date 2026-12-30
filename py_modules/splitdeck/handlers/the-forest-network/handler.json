@@ -1,0 +1,30 @@
+{
+  "spec_ver": 3,
+  "name": "The Forest (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Two separate clients join one hosted world. Native controllers in game; pointer needed for the graphics selector and lobby selection.",
+  "path_gameroot": "",
+  "steam_appid": 242760,
+  "exec": "TheForest.exe",
+  "args": "-screen-fullscreen 0 -screen-width $WIDTH -screen-height $HEIGHT",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=242760 SteamGameId=242760 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;steam_api=n;winmm=b",
+  "use_goldberg": true,
+  "max_players": 2,
+  "pause_between_starts": 8,
+  "splitdeck_proton": "UMU-Proton-10.0-4",
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_keep_window": true,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_steam_api_paths": [
+    "steam_api64.dll",
+    "TheForest_Data/Plugins/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "steam_api64_of.dll",
+  "splitdeck_notes": "Tested Windows build 4175072 installed through GameDeck. Select the normal 64-bit TheForest.exe, not the VR/32-bit executables. This edition includes steam_api64_of.dll with the original Steam SDK interface metadata; the handler only reads it. Other editions require matching metadata and are not certified. Click Play in each Unity graphics selector. Host: Multiplayer > Host Game > New Game > Normal > create lobby > Start Game. Guest: Multiplayer > Join Game, refresh after host loads, select the host row with a pointer, then A/Join. Native sticks move/look, RT swings the axe, Start opens pause. Exit both clients with Start, select Exit to Windows, then A. No saved-world reload, extended combat or external DeckLink guest has been verified. Local presence only; no remote join endpoint is advertised."
+}

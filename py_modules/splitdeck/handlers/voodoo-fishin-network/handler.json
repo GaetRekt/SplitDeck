@@ -1,0 +1,32 @@
+{
+  "spec_ver": 3,
+  "name": "Voodoo Fishin' (network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Steam lobby game: the first player hosts a dock; the second player's game starts in that dock by itself.",
+  "path_gameroot": "",
+  "exec": "Voodoo Fishin/Voodoo Fishin'.exe",
+  "args": "-screen-fullscreen 0 -screen-width $WIDTH -screen-height $HEIGHT",
+  "max_players": 4,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_max": [
+    1920,
+    1080
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "Voodoo Fishin",
+  "steam_appid": 3071240,
+  "use_goldberg": true,
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_steam_build_id": 22585386,
+  "splitdeck_steam_api_paths": [
+    "Voodoo Fishin/Voodoo Fishin'_Data/Plugins/x86_64/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "Voodoo Fishin/Voodoo Fishin'_Data/Plugins/x86_64/steam_api64.dll",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=3071240 SteamGameId=3071240 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b;onlinefix64=d",
+  "splitdeck_steam_join_lobby": true,
+  "splitdeck_notes": "Online-Fix edition (GameDeck), Steam app 3071240, Unity. Qualified on 21 December 2026 with SplitDeck's Steam API isolated per player. Lea selects Host Dock, then Host Public; SplitDeck waits for her Steam lobby and starts Tom's game with +connect_lobby: both are on the same dock (same dock code in the menu). They start apart: walk along the planks toward the shop (the water around the dock sends a player back to the start). Lea sees Tom walking toward her; each controller moves its own player (read natively). Leave with Escape, Quit Game (guest first)."
+}

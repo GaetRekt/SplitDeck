@@ -1,0 +1,30 @@
+{
+ "spec_ver": 3,
+ "name": "Unpossess: Exorcism Simulator (Windows, network)",
+ "author": "SplitDeck",
+ "version": "1",
+ "info": "Online co-op exorcism horror: the first player opens Multiplayer › Host Session and presses Host; the second player opens Multiplayer › Find Sessions and joins the host's session. Both stand in the same church before the first exorcism. Rendered at 1280×720. The game reads the mouse and keyboard.",
+ "path_gameroot": "",
+ "exec": "Unpossess Exorcism Simulator/Steam_Unpossess/Binaries/Win64/Steam_Unpossess-Win64-Shipping.exe",
+ "args": "-windowed -ResX=$WIDTH -ResY=$HEIGHT",
+ "max_players": 4,
+ "pause_between_starts": 12,
+ "splitdeck_proton": "GE-Proton11-12-x86_64",
+ "splitdeck_fps_limit": 30,
+ "splitdeck_workdir": "Unpossess Exorcism Simulator/Steam_Unpossess/Binaries/Win64",
+ "steam_appid": 2976900,
+ "use_goldberg": true,
+ "splitdeck_share_steam_client": false,
+ "splitdeck_steam_allow_internet": true,
+ "splitdeck_steam_overlay": true,
+ "splitdeck_steam_api_paths": [
+  "Unpossess Exorcism Simulator/Engine/Binaries/ThirdParty/Steamworks/Steamv153/Win64/steam_api64.dll"
+ ],
+ "splitdeck_steam_interfaces_source": "Unpossess Exorcism Simulator/Engine/Binaries/ThirdParty/Steamworks/Steamv153/Win64/steam_api64.dll",
+ "env": "PROTON_USE_XALIA=0 SteamAppId=2976900 SteamGameId=2976900 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b;onlinefix64=d",
+ "splitdeck_render_size": [
+  1280,
+  720
+ ],
+ "splitdeck_notes": "Online-Fix build 2.2 (Unreal Engine 5, Steam sessions, GameDeck), Steam app 2976900. Qualified on 25 December 2026. Lea: Multiplayer › Host Session (Public, 4) › Host. Tom: Multiplayer › Find Sessions › « LEA 1/4 PLAYERS » › Join: both in the church corridor; Lea sees Tom's character beside her and his head turn while her view stays still; Tom turns and sees Lea in front of him. Session stopped cleanly."
+}

@@ -1,0 +1,23 @@
+{
+  "spec_ver": 3,
+  "name": "Factorio (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "path_gameroot": "",
+  "exec": "factorio.exe",
+  "args": "",
+  "env": "PROTON_USE_XALIA=0 WINEDLLOVERRIDES=onlinefix64=n;steam_api64=n UMU_ID=0 UMU_USE_STEAM=0",
+  "steam_appid": 427520,
+  "use_goldberg": true,
+  "max_players": 2,
+  "pause_between_starts": 8,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_notes": "Host: Multiplayer > Host new game or Host saved game. Keep LAN enabled; disable Public, Steam and Verify user identity for the local test lobby. Choose distinct player names. Guest: Browse LAN games or connect to the host address on UDP 34197. Left stick moves; right stick controls the pointer; X opens inventory; RT places/clicks; LT mines; RB clears the cursor; Start opens the menu. Initial setup needs pointer/text entry. Separate profile saves. External DeckLink joining unverified.",
+  "splitdeck_input_map": "muck",
+  "info": "Two isolated players in a common LAN factory. Windows 1.1.104 tested; external joins unverified."
+}

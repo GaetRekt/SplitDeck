@@ -1,0 +1,32 @@
+{
+  "spec_ver": 3,
+  "name": "Into the Flames (GameDeck)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Set the host to two players and launch online. On the second seat, search for the game and join it.",
+  "path_gameroot": "",
+  "exec": "IntoTheFlames/Binaries/Win64/Project_Flames-Win64-Shipping.exe",
+  "args": "-windowed -ResX=$WIDTH -ResY=$HEIGHT -ExecCmds=\"sg.ResolutionQuality 50,sg.ViewDistanceQuality 0,sg.AntiAliasingQuality 0,sg.ShadowQuality 0,sg.PostProcessQuality 0,sg.TextureQuality 0,sg.EffectsQuality 0,sg.FoliageQuality 0\"",
+  "max_players": 4,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "IntoTheFlames/Binaries/Win64",
+  "steam_appid": 1222300,
+  "use_goldberg": true,
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_steam_api_paths": [
+    "IntoTheFlames/Plugins/SteamCorePro/Source/ThirdParty/SteamLibrary/redistributable_bin/win64/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "IntoTheFlames/Plugins/SteamCorePro/Source/ThirdParty/SteamLibrary/redistributable_bin/win64/steam_api64.org",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=1222300 SteamGameId=1222300 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b DXVK_CONFIG=dxgi.maxDeviceMemory=1024;dxgi.maxSharedMemory=1024;dxvk.maxMemoryBudget=3396",
+  "splitdeck_render_size": [
+    1280,
+    720
+  ],
+  "splitdeck_steam_auto_send_invite": true,
+  "splitdeck_steam_auto_accept_invite": true,
+  "splitdeck_notes": "GameDeck build 2044. The Steam API is isolated per seat. The profile uses a fixed 720p display and lower graphics settings. Host Online/Offline, select two players and a map, and launch online. The guest searches for the host and joins from the list. Both controllers move and aim independently in play. Quit from the pause menu and again at the title screen."
+}

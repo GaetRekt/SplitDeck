@@ -1,0 +1,30 @@
+{
+  "spec_ver": 3,
+  "name": "Midnight Heist (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Online co-op heists: the first player opens Play › Multiplayer, names a public lobby and creates it; the second player opens Find Lobby and joins it. Both start in the hideout.",
+  "path_gameroot": "",
+  "exec": "Midnight Heist/Midnight Heist.exe",
+  "args": "-screen-fullscreen 0 -screen-width $WIDTH -screen-height $HEIGHT",
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_max": [
+    1920,
+    1080
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "Midnight Heist",
+  "steam_appid": 2204350,
+  "use_goldberg": true,
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_steam_api_paths": [
+    "Midnight Heist/Midnight Heist_Data/Plugins/x86_64/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "Midnight Heist/Midnight Heist_Data/Plugins/x86_64/steam_api64.dll",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=2204350 SteamGameId=2204350 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b;onlinefix64=d",
+  "splitdeck_notes": "Online-Fix build 05112023, Early Access 0.12 (Unity, Mirror over Steam, GameDeck), Steam app 2204350. Qualified on 24 December 2026. Native controllers in play; the menus answer the mouse. Content warning and Early Access notices on first start. Lea: Play › Multiplayer, Lobby Type Public, lobby name typed with the keyboard, Create Lobby; Tom: Play › Multiplayer › Find Lobby lists her lobby › Join. Both in the hideout: Lea watches Tom walk in, then walks in front of him and he sees her. Leave by ending the session. Heists, four players and remote friends untested."
+}

@@ -1,0 +1,35 @@
+{
+ "spec_ver": 3,
+ "name": "First Class Escape",
+ "author": "SplitDeck",
+ "version": "1",
+ "info": "Édition Online-Fix 1.5.4 : l'invité rejoint par le code du salon de l'hôte, manettes natives",
+ "path_gameroot": "",
+ "exec": "First Class Escape The Train of Thought/FirstClassEscape/Binaries/Win64/FirstClassEscape-Win64-Shipping.exe",
+ "args": "-windowed -ResX=$WIDTH -ResY=$HEIGHT",
+ "max_players": 4,
+ "pause_between_starts": 12,
+ "splitdeck_proton": "GE-Proton11-12-x86_64",
+ "splitdeck_render_max": [
+  1920,
+  1080
+ ],
+ "splitdeck_fps_limit": 30,
+ "splitdeck_workdir": "First Class Escape The Train of Thought/FirstClassEscape/Binaries/Win64",
+ "steam_appid": 1738610,
+ "use_goldberg": true,
+ "splitdeck_share_steam_client": false,
+ "splitdeck_steam_allow_internet": true,
+ "splitdeck_steam_overlay": true,
+ "splitdeck_steam_unknown_stats": true,
+ "splitdeck_steam_api_paths": [
+  "First Class Escape The Train of Thought/Engine/Binaries/ThirdParty/Steamworks/Steamv147/Win64/steam_api64.dll"
+ ],
+ "splitdeck_steam_interfaces_source": "First Class Escape The Train of Thought/Engine/Binaries/ThirdParty/Steamworks/Steamv147/Win64/steam_api64.dll",
+ "env": "PROTON_USE_XALIA=0 SteamAppId=1738610 SteamGameId=1738610 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b;onlinefix64=d",
+ "splitdeck_steam_join_lobby": true,
+ "splitdeck_min_height": 720,
+ "splitdeck_input_map": "generic",
+ "splitdeck_input_map_only": true,
+ "splitdeck_notes": "30/12/2026, Online-Fix 1.5.4 (UE4, api+lobby). Lea : Multiplayer › Host From the Beginning ; dans le wagon, menu (Échap) › Show Lobby Code. Tom : Multiplayer › Code (champ « Enter Lobby Code Here ») › Join Game. Même wagon : Lea voit Tom (étiquette « Tom ») et Tom voit Lea ; manettes natives, Tom tourne sa caméra seul. La jonction automatique au salon ne se déclenche pas : le code est nécessaire (« Join Through Friend List » ouvre l'overlay Steam). Sortie : arrêt de session, code 0."
+}

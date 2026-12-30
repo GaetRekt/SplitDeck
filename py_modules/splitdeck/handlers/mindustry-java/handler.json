@@ -1,0 +1,21 @@
+{
+  "spec_ver": 3,
+  "author": "SplitDeck",
+  "version": "1",
+  "env": "",
+  "use_goldberg": false,
+  "max_players": 2,
+  "pause_between_starts": 4,
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "name": "Mindustry (official Java)",
+  "info": "Official Mindustry160.8 JAR and system Java17+ required. Bind the downloaded Mindustry.jar.",
+  "path_gameroot": "",
+  "exec": "Mindustry.jar",
+  "args": "-width $WIDTH -height $HEIGHT -maximized false",
+  "splitdeck_java_heap_mb": 1024,
+  "splitdeck_input_map": "muck",
+  "splitdeck_notes": "Play > Custom Game, select a map, Play; Start > Host Multiplayer Game, enter name and Host. Guest Play > Join Game, enter a distinct name and select host under Local Servers (or Add Server). Sticks move/aim, RT fires/selects, LT cancels, Start opens menu. Both clients moved and fired in Ancient Caldera. Guest Quit/OK then Quit title; host Save & Quit/OK then Quit title. TCP+UDP6567 integrated host, no automatic DeckLink readiness; construction, long games and external joins unverified."
+}

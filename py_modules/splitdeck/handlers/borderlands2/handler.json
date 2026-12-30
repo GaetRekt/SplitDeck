@@ -1,0 +1,23 @@
+{
+  "spec_ver": 3,
+  "name": "Borderlands 2",
+  "author": "SplitDeck",
+  "version": "3",
+  "info": "Windows build under Proton. Uses an already installed copy selected for this handler.",
+  "path_gameroot": "",
+  "steam_appid": 49520,
+  "runtime": "",
+  "exec": "Binaries/Win32/Borderlands2.exe",
+  "args": "-windowed -ResX=$WIDTH -ResY=$HEIGHT -NoStartupMovies -nolauncher -AlwaysFocus -ControllerOffset=0",
+  "env": "PROTON_USE_XALIA=0",
+  "use_goldberg": true,
+  "pause_between_starts": 5.0,
+  "game_null_paths": [],
+  "max_players": 4,
+  "splitdeck_notes": "Two players tested in the same LAN game with isolated controllers. Use top/bottom layout. Select LAN in Network Options, host a game, then Find Games on the other instance. Four players and remote DeckLink joining are not verified. Fixed internal 1280x800 rendering keeps the character confirmation fully visible. After joining, choose Play, then press A again to confirm the saved character. Wait for the opening scripted dialogue before testing movement.",
+  "splitdeck_min_height": 480,
+  "splitdeck_render_size": [
+    1280,
+    800
+  ]
+}

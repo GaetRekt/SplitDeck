@@ -1,0 +1,34 @@
+{
+ "spec_ver": 3,
+ "name": "Observe and Report (Windows, network)",
+ "author": "SplitDeck",
+ "version": "1",
+ "info": "Online co-op camera watch: the first player opens Multiplayer, picks a building and a difficulty; the second player joins that party by itself. The host picks Start. Both players share the same camera feed, each one files reports on their own. The game is played with the pointer, moved by each player's right stick.",
+ "path_gameroot": "",
+ "exec": "Observe and Report/AnomolyHorror/Binaries/Win64/AnomolyHorror-Win64-Shipping.exe",
+ "args": "-windowed -ResX=$WIDTH -ResY=$HEIGHT",
+ "max_players": 4,
+ "pause_between_starts": 12,
+ "splitdeck_proton": "GE-Proton11-12-x86_64",
+ "splitdeck_render_max": [
+  1920,
+  1080
+ ],
+ "splitdeck_fps_limit": 30,
+ "splitdeck_workdir": "Observe and Report/AnomolyHorror/Binaries/Win64",
+ "steam_appid": 2818510,
+ "use_goldberg": true,
+ "splitdeck_share_steam_client": false,
+ "splitdeck_steam_allow_internet": true,
+ "splitdeck_steam_overlay": true,
+ "splitdeck_steam_unknown_stats": true,
+ "splitdeck_steam_api_paths": [
+  "Observe and Report/Engine/Binaries/ThirdParty/Steamworks/Steamv153/Win64/steam_api64.dll"
+ ],
+ "splitdeck_steam_interfaces_source": "Observe and Report/Engine/Binaries/ThirdParty/Steamworks/Steamv153/Win64/steam_api64.dll",
+ "env": "PROTON_USE_XALIA=0 SteamAppId=2818510 SteamGameId=2818510 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b;onlinefix64=d",
+ "splitdeck_steam_join_lobby": true,
+ "splitdeck_min_height": 720,
+ "splitdeck_input_map": "generic",
+ "splitdeck_input_map_only": true
+}

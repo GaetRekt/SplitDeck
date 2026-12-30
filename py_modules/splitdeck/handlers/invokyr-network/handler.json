@@ -1,0 +1,29 @@
+{
+  "spec_ver": 3,
+  "name": "Invokyr (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "path_gameroot": "",
+  "steam_appid": 3883570,
+  "exec": "Invokyr/Invokyr.exe",
+  "args": "-screen-fullscreen 0 -screen-width $WIDTH -screen-height $HEIGHT",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=3883570 SteamGameId=3883570 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b;onlinefix64=d",
+  "use_goldberg": true,
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "Invokyr",
+  "splitdeck_steam_api_paths": [
+    "Invokyr/Invokyr_Data/Plugins/x86_64/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "Invokyr/Invokyr_Data/Plugins/x86_64/steam_api64.dll",
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "info": "Two players around the same cursed board game, each with their own screen, through an isolated Steam API per player.",
+  "splitdeck_notes": "Online-Fix edition 0.44.10 (Unity IL2CPP, Steam lobbies; GameDeck rc860). Found by the automatic setup on its first attempt (variant api) and confirmed in a session. Each player gets an isolated emulated Steam API; Online-Fix's own layer is turned off (onlinefix64=d). Unity's single-instance line is turned off for the session. Host: Host a game, New Save, type a lobby name, Create the room. Guest: Join a game, pick the lobby. Both players stand in the same library room."
+}

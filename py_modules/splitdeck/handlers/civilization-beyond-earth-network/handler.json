@@ -1,0 +1,30 @@
+{
+  "spec_ver": 3,
+  "name": "Civilization: Beyond Earth (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Two leaders in the same game, each with their own screen and hidden information.",
+  "path_gameroot": "",
+  "steam_appid": 65980,
+  "exec": "Sid Meier's Civilization Beyond Earth/CivilizationBE_DX11.exe",
+  "args": "",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=65980 SteamGameId=65980 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api=n;winmm=b",
+  "use_goldberg": true,
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "Sid Meier's Civilization Beyond Earth",
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_api_paths": [
+    "Sid Meier's Civilization Beyond Earth/steam_api.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "Sid Meier's Civilization Beyond Earth/steam_api_o.dll",
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_notes": "Online-Fix edition 1.1.2.4035 with Rising Tide (original Steam library kept as steam_api_o.dll; GameDeck rc858). Qualified by the automatic setup (9 December 2026): isolated Steam API, first variant. Click to continue past the legal screen. Host: Multiplayer > Standard > Internet > Host Game, name the game, Host Game. Guest: Multiplayer > Standard > Internet: the host's game is listed (1/6), Join Game. « TOM Connected » shows in the staging room; both tick ready and the same game starts, both listed in each player's scoreboard."
+}

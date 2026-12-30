@@ -1,0 +1,33 @@
+{
+  "spec_ver": 3,
+  "name": "Scrapnaut (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "SplitDeck starts a local Photon server. Join the host’s room from the Multiplayer menu.",
+  "path_gameroot": "",
+  "exec": "Scrapnaut.exe",
+  "args": "-screen-fullscreen 0 -screen-width $WIDTH -screen-height $HEIGHT",
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    960,
+    600
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": ".",
+  "splitdeck_unity_dialog": true,
+  "splitdeck_keep_window": true,
+  "steam_appid": 1323900,
+  "use_goldberg": true,
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_steam_api_paths": [
+    "Scrapnaut_Data/Plugins/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "Scrapnaut_Data/Plugins/steam_api64.cdx",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=1323900 SteamGameId=1323900 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b",
+  "splitdeck_photon_server": true,
+  "splitdeck_notes": "GameDeck 1.4.16. Same region in both games. Host: Multiplayer > Create New > New World > Multiplayer > Visible to all. Guest: Multiplayer > Join, then Join on the host’s row."
+}

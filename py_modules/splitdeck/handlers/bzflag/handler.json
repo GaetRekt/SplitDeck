@@ -1,0 +1,21 @@
+{
+  "spec_ver": 3,
+  "name": "BZFlag 2.4.32 (Linux)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Official Linux 2.4.32 installed with bin/bzflag and bin/bzfs; Ubuntu 2.4.30 also tested privately. No game binary bundled.",
+  "path_gameroot": "~/Games/BZFlag-2.4.32",
+  "exec": "bin/bzflag",
+  "args": "-window $WIDTHx$HEIGHT -team rogue $PROFILE@127.0.0.1:5155",
+  "env": "",
+  "use_goldberg": false,
+  "max_players": 2,
+  "pause_between_starts": 3,
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_input_map": "openarena",
+  "splitdeck_server": "$GAMEDIR/bin/bzfs -p 5155 -i 0.0.0.0 -mp 4 -ms 3 -j -noMasterBanlist -disableBots -set _worldSize 200",
+  "splitdeck_notes": "Two tanks joined a private server, moved, fired and jumped independently; individual Quit exits and server shutdown verified. LT spawns, D-pad drives/turns, RT fires, Y jumps, A confirms, Start opens the menu. Left stick is not a driving control in this profile. Quit > Yes leaves the game. TCP and UDP both use 5155: the current single-protocol DeckLink contract cannot describe both, so remote joining is unavailable. No public server listing requested."
+}

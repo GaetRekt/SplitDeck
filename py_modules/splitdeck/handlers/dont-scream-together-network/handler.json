@@ -1,0 +1,27 @@
+{
+  "spec_ver": 3,
+  "name": "Don't Scream Together (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Co-op horror played in silence: the first player starts a Together game, the second player opens Join Friends and picks her name. Each player needs a microphone signal to finish the calibration.",
+  "path_gameroot": "",
+  "exec": "DONT.SCREAM.TOGETHER-STEAM.CHS/DontScream/Binaries/Win64/DontScreamTogether-Win64-Shipping.exe",
+  "args": "-windowed -ResX=$WIDTH -ResY=$HEIGHT",
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "DONT.SCREAM.TOGETHER-STEAM.CHS/DontScream/Binaries/Win64",
+  "splitdeck_game_overlay": true,
+  "steam_appid": 2692990,
+  "use_goldberg": true,
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": false,
+  "env": "PROTON_USE_XALIA=0 SteamAppId=2692990 SteamGameId=2692990 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b;directml=d",
+  "splitdeck_render_size": [
+    1280,
+    720
+  ],
+  "splitdeck_notes": "SteamRIP build 21083898 « + Online » (UE5, Steam, GameDeck), Steam app 2692990. Qualified on 24 December 2026. The build ships an unsteam loader that needs the real Steam client; the shipping executable is started instead, with the game's own Steam API loading the emulated Steam (the isolated API variant stops at « Engine Init (-1) »). Fixed 1280x720 render. The microphone screen keeps OK disabled until Automatic › Begin has heard a signal (a test source with a quiet tone was used on the test console); its OK button and the main menu answer the mouse, the calibration rows the D-pad. Lea: Play › Together › Start; Tom: Play › Join Friends › LEA. Both wake up in the watch tower on day 1, each turns and walks with their own pad and sees the other's character and name. Leave by ending the session. Voice detection during play, four players and remote friends untested."
+}

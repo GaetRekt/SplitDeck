@@ -1,0 +1,35 @@
+{
+ "spec_ver": 3,
+ "name": "Spanky! (Windows, network)",
+ "author": "SplitDeck",
+ "version": "1",
+ "info": "Online party brawler: after the first-launch screens (language, cursor, microphone, gameplay, disclaimer), the first player opens Play, Set your own rules, Host, Public; the second player opens Play, Set your own rules, Find Game. Both walk in the host's open lobby; Tab, Force Start begins a round. Each player's controller drives their own menus and character.",
+ "path_gameroot": "",
+ "exec": "Spanky/Spanky/Binaries/Win64/Spanky-Win64-Shipping.exe",
+ "args": "-windowed -ResX=$WIDTH -ResY=$HEIGHT",
+ "max_players": 4,
+ "pause_between_starts": 12,
+ "splitdeck_proton": "GE-Proton11-19-x86_64",
+ "splitdeck_fps_limit": 30,
+ "splitdeck_workdir": "Spanky/Spanky/Binaries/Win64",
+ "steam_appid": 1732420,
+ "use_goldberg": true,
+ "splitdeck_share_steam_client": false,
+ "splitdeck_steam_allow_internet": true,
+ "splitdeck_steam_overlay": true,
+ "splitdeck_steam_api_paths": [
+  "Spanky/Engine/Binaries/ThirdParty/Steamworks/Steamv153/Win64/steam_api64.dll"
+ ],
+ "splitdeck_steam_interfaces_source": "Spanky/Engine/Binaries/ThirdParty/Steamworks/Steamv153/Win64/steam_api64.dll",
+ "env": "PROTON_USE_XALIA=0 SteamAppId=1732420 SteamGameId=1732420 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b;onlinefix64=d",
+ "splitdeck_eos_paths": [
+  "Spanky/Spanky/Binaries/Win64/RedpointEOS/EOSSDK-Win64-Shipping.dll"
+ ],
+ "splitdeck_render_size": [
+  1280,
+  720
+ ],
+ "splitdeck_isolated_network": true,
+ "splitdeck_playfab": true,
+ "splitdeck_notes": "Online-Fix build (game 0.5.1.9, Unreal Engine 5.1, Steam and Redpoint EOS, GameDeck), Steam app 1732420. Qualified on 26 December 2026. Under GE-Proton11-12 the studio intro video (Media Foundation) never plays and the game stays on its splash at idle; Proton - Experimental and UMU-Proton 10 show a colour-bar placeholder that never ends; GE-Proton11-19 plays it. The game then logs in to PlayFab: the local PlayFab stand-in answers inside the players' isolated network (otherwise « Unknown error logging into playfab »). EOS goes through EOS Reimagined, 1280x720 render. Lea hosts a public custom server, Tom finds it; both walk in the open lobby, each sees the other's character and name, each moves alone; a forced Infection round on Flood Pit plays with a shared timer and roles swap between rounds. The session ended cleanly. No automatic DeckLink join endpoint. Controllers checked on a fresh reinstall on 26 December 2026: each player's own pad moves only their character."
+}

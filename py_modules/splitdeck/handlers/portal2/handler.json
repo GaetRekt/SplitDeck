@@ -1,0 +1,22 @@
+{
+  "spec_ver": 3,
+  "name": "Portal 2",
+  "author": "SplitDeck",
+  "version": "2",
+  "info": "Native local split-screen co-op. Windows Build8201171 edition tested.",
+  "path_gameroot": "",
+  "steam_appid": 620,
+  "runtime": "",
+  "exec": "portal2.exe",
+  "args": "-novid -windowed -w $WIDTH -h $HEIGHT",
+  "env": "PROTON_USE_XALIA=0",
+  "use_goldberg": false,
+  "splitdeck_native_split": true,
+  "max_players": 2,
+  "splitdeck_notes": "Play Cooperative Game, then press X in the Co-op Mode selection screen for Local Splitscreen; A opens online friend search. GE-Proton11-12: Atlas and P-body in the same co-op hub with two separate views, movement and camera controls; a fall and respawn were also replayed. The game configuration and save directories are copied once and isolated in the first SplitDeck profile. Chambers, long-term progression and remote guests are not validated.",
+  "splitdeck_share_steam_client": true,
+  "splitdeck_profile_dirs": [
+    "portal2/cfg",
+    "portal2/save"
+  ]
+}

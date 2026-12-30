@@ -1,0 +1,29 @@
+{
+  "spec_ver": 3,
+  "name": "We Were Here Together (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Two explorers share The Signal with independent controllers.",
+  "path_gameroot": "",
+  "steam_appid": 865360,
+  "exec": "We Were Here Together.exe",
+  "args": "-screen-fullscreen 0 -screen-width $WIDTH -screen-height $HEIGHT",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=865360 SteamGameId=865360 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b",
+  "use_goldberg": true,
+  "max_players": 2,
+  "pause_between_starts": 8,
+  "splitdeck_proton": "UMU-Proton-10.0-4",
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_share_steam_client": false,
+  "splitdeck_workdir": ".",
+  "splitdeck_steam_overlay": true,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_api_paths": [
+    "We Were Here Together_Data/Plugins/steam_api64.dll"
+  ],
+  "splitdeck_notes": "Windows 1.7.6 tested with UMU-Proton-10.0-4 at 1280x800 and 30 FPS per player. Select the nested We Were Here Together.exe. Separate identities and a read-only regular Steam API mount. Choose the same region (Europe tested). Host Start Game > Create Room > Start, public room tested; guest Refresh > host room > Accept. Both Ready starts The Signal. LS moves, RS looks, A interacts with the targeted door wheel, X opens the logbook and Start opens pause; Y jump is listed by the game. Each player's door was opened, both explorers met in the same corridor, and independent movement/view were observed. For exit use Start > Quit Game > Confirm; the partner returns to the menu. Then each player Exit Game > Confirm closes normally. Menu navigation with D-pad and A was verified for settings and exit; room setup used keyboard/pointer. First-run Credits/browser windows can block focus and must be dismissed. Shared Steam identity did not discover the host room. GE-Proton11-12 with separated identities joined the lobby but disconnected during checkpoint loading; the successful UMU10 retry also reused warm profiles, so the runtime alone is not proven causal. Voice, full puzzles, progression/persistence and external DeckLink connections remain unverified. Both visible screens change the information-sharing challenge."
+}

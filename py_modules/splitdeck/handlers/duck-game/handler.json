@@ -1,0 +1,19 @@
+{
+  "spec_ver": 3,
+  "name": "Duck Game",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Native local versus. UMU-Proton10.0-4 tested.",
+  "path_gameroot": "",
+  "steam_appid": 312530,
+  "runtime": "",
+  "exec": "DuckGame.exe",
+  "args": "",
+  "env": "PROTON_USE_XALIA=0",
+  "use_goldberg": false,
+  "splitdeck_native_split": true,
+  "max_players": 2,
+  "splitdeck_share_steam_client": true,
+  "splitdeck_proton": "UMU-Proton-10.0-4",
+  "splitdeck_notes": "Play Game, then Start on both controllers. Y picks up a gun; step back before X fires through the lobby window, then jump into the central beam. When both players are Ready, A starts the match. Separate movement, jumps, pickups, shots, a round transition and a full restart tested. UMU-Proton10.0-4 is required for the tested edition; GE11 stopped with Initialization error1. Saves belong to the first profile. Full matches and remote guests are not validated."
+}

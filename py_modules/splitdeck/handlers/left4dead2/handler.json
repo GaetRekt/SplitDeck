@@ -1,0 +1,26 @@
+{
+  "spec_ver": 3,
+  "name": "Left 4 Dead 2",
+  "author": "SplitDeck",
+  "version": "2",
+  "info": "Native local split-screen. Windows 2.2.2.1 edition tested.",
+  "path_gameroot": "",
+  "steam_appid": 550,
+  "runtime": "",
+  "exec": "left4dead2.exe",
+  "args": "-novid -windowed -w $WIDTH -h $HEIGHT +sv_lan 1 +exec 360controller +ss_map c1m1_hotel",
+  "env": "PROTON_USE_XALIA=0",
+  "use_goldberg": false,
+  "splitdeck_native_split": true,
+  "max_players": 2,
+  "splitdeck_share_steam_client": true,
+  "splitdeck_keep_window": true,
+  "splitdeck_profile_dirs": [
+    "left4dead2/cfg",
+    "left4dead2/save"
+  ],
+  "splitdeck_notes": "Loads Dead Center locally. Once on the hotel roof, press Back on player 1's controller once to connect player 2; wait for the second load. Back is reserved for this action. GE-Proton11-12: two survivors with independent movement, cameras and firing tested in 2.2.2.1. First-launch edition dialogs may need confirmation. Edition 2.2.4.3 failed Steam initialization. Campaign completion, remote guests and VAC servers are not validated. Replay reached floor 8 and hotel corridors: RT fires, B reloads, A jumps, LT shoves, RB turns around. Separate ammo, damage, Jockey capture and bot rescue/healing observed. No safe-room transition tested.",
+  "splitdeck_profile_config_append": {
+    "left4dead2/cfg/360controller.cfg": "bind \"BACK\" \"ss_enable 1; ss_splitmode 1; connect_splitscreen localhost 2\""
+  }
+}

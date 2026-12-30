@@ -1,0 +1,18 @@
+{
+  "spec_ver": 3,
+  "name": "RV There Yet?",
+  "author": "SplitDeck",
+  "version": "2",
+  "info": "Windows build under Proton. Two LAN clients tested with 1.3.20488 in Campsite.",
+  "path_gameroot": "",
+  "steam_appid": 3949040,
+  "runtime": "",
+  "exec": "Ride/Binaries/Win64/Ride-Win64-Shipping.exe",
+  "args": "-windowed -ResX=$WIDTH -ResY=$HEIGHT",
+  "env": "PROTON_USE_XALIA=0",
+  "use_goldberg": false,
+  "pause_between_starts": 10,
+  "max_players": 2,
+  "splitdeck_notes": "Wait for shader compilation. Host: New Game or Load Game, select Session Type IP. Guest: Join, RB to LAN Games, wait for discovery, select the host with A then join with X. D-pad activates menu focus. World movement and cameras use each player's controller. Naming a new save may need keyboard input. The host owns the world save. Internet guests, four players and a complete journey are not validated. Rejoining the same host after leaving to the main menu was tested. Door/Drive: X; jump A to enter. At the wheel: RB engine, Y parking, LB clutch with right stick upper-left for first gear, RT accelerator, left stick steering. Short vehicle movement and collision replicated to the other client; no complete journey.",
+  "splitdeck_min_height": 720
+}

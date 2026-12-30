@@ -1,0 +1,37 @@
+{
+  "spec_ver": 3,
+  "name": "How to Fish (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "path_gameroot": "",
+  "steam_appid": 4001890,
+  "exec": "How to Fish/How to Fish.exe",
+  "args": "-screen-fullscreen 0 -screen-width $WIDTH -screen-height $HEIGHT",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=4001890 SteamGameId=4001890 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=n,b;onlinefix64=n",
+  "use_goldberg": true,
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "How to Fish",
+  "splitdeck_steam_api_paths": [
+    "How to Fish/How to Fish_Data/Plugins/x86_64/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "How to Fish/How to Fish_Data/Plugins/x86_64/steam_api64.dll",
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_ini_values": {
+    "How to Fish/OnlineFix.ini": {
+      "Main": {
+        "FakeAppId": "4001890"
+      }
+    }
+  },
+  "info": "Two anglers on the same sea, each with their own screen, through an isolated Steam API per player.",
+  "splitdeck_notes": "Online-Fix edition 1.1.3 (Unity Mono, executable protected by SteamStub, Heathen Steamworks; GameDeck rc860). Found by the automatic setup (variant api-loader) and confirmed in a session. Each player gets an isolated emulated Steam API; the Online-Fix loader is kept against SteamStub (winmm=n,b), and its OnlineFix.ini copy presents the real App ID (FakeAppId=4001890): with Spacewar (480) the game quits after 26 s on « The reported AppId is not as expected ». Host: Host Game, type a save name, set Session Type to Public, then Create. In the pause menu choose Copy Lobby ID. Guest: Join Game, paste the ID into the field, Join By ID. Both stand on the same boat.",
+  "splitdeck_share_clipboard": true
+}

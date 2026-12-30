@@ -1,0 +1,32 @@
+{
+  "spec_ver": 3,
+  "name": "KallaX (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "One invitation brings two controllers into the same furniture workshop.",
+  "path_gameroot": "",
+  "exec": "KallaX/Kallax.exe",
+  "args": "-screen-fullscreen 0 -screen-width $WIDTH -screen-height $HEIGHT",
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    960,
+    600
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": "KallaX",
+  "steam_appid": 1818280,
+  "use_goldberg": true,
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_steam_api_paths": [
+    "KallaX/Kallax_Data/Plugins/x86_64/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "KallaX/Kallax_Data/Plugins/x86_64/steam_api64.dll",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=1818280 SteamGameId=1818280 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b;onlinefix64=d",
+  "splitdeck_steam_auto_send_invite": true,
+  "splitdeck_steam_auto_accept_invite": true,
+  "splitdeck_notes": "GameDeck 1.1.4. Host: Host Game > 2P, then select the guest’s name in the Invite panel after both games are at the title or lobby. SplitDeck accepts the invitation on the guest’s behalf. Host starts workshop 1-1, and both players choose Ready. Native controllers."
+}

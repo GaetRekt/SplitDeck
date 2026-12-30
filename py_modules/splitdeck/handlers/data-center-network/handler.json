@@ -1,0 +1,32 @@
+{
+  "spec_ver": 3,
+  "name": "Data Center (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Start Host Coop. The second player enters the session ID shown at the bottom of the host's Other settings.",
+  "path_gameroot": "",
+  "exec": "Data Center/Data Center.exe",
+  "splitdeck_workdir": "Data Center",
+  "args": "-screen-fullscreen 0 -screen-width $WIDTH -screen-height $HEIGHT -screen-quality \"Very Low\"",
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    960,
+    600
+  ],
+  "splitdeck_fps_limit": 30,
+  "steam_appid": 4170200,
+  "use_goldberg": true,
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_steam_auto_send_invite": true,
+  "splitdeck_steam_auto_accept_invite": true,
+  "splitdeck_steam_api_paths": [
+    "Data Center/Data Center_Data/Plugins/x86_64/steam_api64.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "Data Center/Data Center_Data/Plugins/x86_64/steam_api64.dll",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=4170200 SteamGameId=4170200 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b;onlinefix64=d DXVK_CONFIG=dxgi.maxDeviceMemory=1024;dxgi.maxSharedMemory=1024",
+  "splitdeck_notes": "GameDeck 1.1.8. Host: Multiplayer > Host Coop > New Game, then pause and scroll to the bottom of Other for the session ID. Guest: Multiplayer > enter the session ID > Join. Each seat can use the native sticks to move and look and Start to pause. Some UI and interactions use keyboard or pointer. Use Quit to desktop. In the 1.1.8 test, the host also responded to the normal window-close request after the guest left."
+}

@@ -1,0 +1,20 @@
+{
+  "spec_ver": 3,
+  "name": "Broforce (Linux)",
+  "author": "SplitDeck",
+  "version": "2",
+  "info": "Native local shared-screen co-op, tested with Linux3148. One camera and one shared campaign.",
+  "path_gameroot": "",
+  "steam_appid": 274190,
+  "runtime": "",
+  "exec": "Broforce.x86_64",
+  "args": "-screen-fullscreen 0 -screen-width $WIDTH -screen-height $HEIGHT",
+  "env": "",
+  "use_goldberg": false,
+  "splitdeck_native_split": true,
+  "splitdeck_profile_dirs": [
+    "Saves"
+  ],
+  "max_players": 2,
+  "splitdeck_notes": "Start > campaign > save slot > Play Offline. Press X on each controller to join. Fly to the numbered region, press X, then play together with separate controllers and a shared camera. Start opens the pause menu. Campaign saves belong to the first SplitDeck profile: existing game/Saves files are copied once, then only the profile copy is used. Four players and online guests are not validated. Mission replay: A jumps and repeated wall jumps climb, X fires and destroys terrain; first prisoner rescue and checkpoint flags observed. Restart Level was tested; mission completion is not yet validated."
+}

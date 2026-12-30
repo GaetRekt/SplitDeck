@@ -1,0 +1,30 @@
+{
+  "spec_ver": 3,
+  "name": "Sid Meier's Civilization V (Windows, network)",
+  "author": "SplitDeck",
+  "version": "1",
+  "info": "Two players in the same game, each with their own screen: simultaneous turns and hidden information, unlike hot seat.",
+  "path_gameroot": "",
+  "steam_appid": 8930,
+  "exec": "Sid Meier's Civilization V/CivilizationV_DX11.exe",
+  "args": "",
+  "env": "PROTON_USE_XALIA=0 SteamAppId=8930 SteamGameId=8930 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api=n;winmm=b",
+  "use_goldberg": true,
+  "max_players": 2,
+  "pause_between_starts": 12,
+  "splitdeck_proton": "GE-Proton11-12-x86_64",
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_workdir": ".",
+  "splitdeck_share_steam_client": false,
+  "splitdeck_steam_api_paths": [
+    "Sid Meier's Civilization V/steam_api.dll"
+  ],
+  "splitdeck_steam_interfaces_source": "Sid Meier's Civilization V/steam_api_o.dll",
+  "splitdeck_steam_allow_internet": true,
+  "splitdeck_steam_overlay": true,
+  "splitdeck_notes": "Online-Fix edition 1.0.3.144 with Brave New World (32-bit DX11 build; GameDeck rc844). Qualified by the automatic setup (9 December 2026): the first variant, the isolated 32-bit Steam API (interfaces from steam_api_o.dll), worked as is, and this handler repeats it. Host: MULTIPLAYER > STANDARD > INTERNET > Host Game, name the game, Host Game. Guest: MULTIPLAYER > STANDARD > INTERNET, the host's game is listed, Join Game. Both players are in the staging room (Tom: Connected); both press Ready and the same game starts, each player listed on both screens. Mouse game: no pad translation yet."
+}

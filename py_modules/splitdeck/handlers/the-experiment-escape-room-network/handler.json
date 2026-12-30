@@ -1,0 +1,36 @@
+{
+ "spec_ver": 3,
+ "name": "The Experiment: Escape Room (Windows, network)",
+ "author": "SplitDeck",
+ "version": "1",
+ "info": "Co-op escape room through Steam lobbies (SplitDeck's emulator). The menu is a board in the starting room, behind the players: aim with the right stick, press A. The first player aims at Create (a public room opens, owner shown); the second aims at Refresh, then at the host's game in the list. The second player aims at Ready, the first at Start; both load into the same room.",
+ "path_gameroot": "",
+ "exec": "The Experiment Escape Room/The Experiment.exe",
+ "args": "-screen-fullscreen 0 -screen-width $WIDTH -screen-height $HEIGHT",
+ "max_players": 4,
+ "pause_between_starts": 12,
+ "splitdeck_proton": "GE-Proton11-12-x86_64",
+ "splitdeck_render_max": [
+  1920,
+  1080
+ ],
+ "splitdeck_fps_limit": 30,
+ "splitdeck_workdir": "The Experiment Escape Room",
+ "steam_appid": 977570,
+ "use_goldberg": true,
+ "splitdeck_share_steam_client": false,
+ "splitdeck_steam_allow_internet": true,
+ "splitdeck_steam_overlay": true,
+ "splitdeck_steam_unknown_stats": true,
+ "splitdeck_steam_api_paths": [
+  "The Experiment Escape Room/steam_api64.dll",
+  "The Experiment Escape Room/The Experiment_Data/Plugins/steam_api64.dll"
+ ],
+ "splitdeck_steam_interfaces_source": "The Experiment Escape Room/steam_api64.dll",
+ "env": "PROTON_USE_XALIA=0 SteamAppId=977570 SteamGameId=977570 UMU_ID=0 UMU_USE_STEAM=0 WINEDLLOVERRIDES=steam_api64=n;winmm=b;onlinefix64=d",
+ "splitdeck_steam_api_variant": "experimental",
+ "splitdeck_steam_auto_accept_invite": true,
+ "splitdeck_steam_auto_send_invite": true,
+ "splitdeck_min_height": 540,
+ "splitdeck_notes": "Online-Fix edition 16062019 (GameDeck), Steam app 977570. Qualified on 28 December 2026: both players in the host's lobby, then in the same escape room; a locker opened by one player is open for the other, who sees that player's avatar and name. Independent controllers. The session stops in 6 s. The guest does not start straight into the host's lobby: the host has to create it on the board first."
+}

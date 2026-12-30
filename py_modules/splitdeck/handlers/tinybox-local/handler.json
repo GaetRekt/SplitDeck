@@ -1,0 +1,23 @@
+{
+  "spec_ver": 3,
+  "name": "Tinybox (Linux, local)",
+  "author": "SplitDeck",
+  "version": "1",
+  "path_gameroot": "~/Games/Tinybox",
+  "exec": "Tinybox-linux/Tinybox.x86_64",
+  "args": "--windowed --resolution $RESOLUTION --debug_join_local",
+  "splitdeck_host_args": "--windowed --resolution $RESOLUTION --debug_host",
+  "max_players": 2,
+  "pause_between_starts": 7,
+  "splitdeck_workdir": "Tinybox-linux",
+  "splitdeck_render_size": [
+    960,
+    600
+  ],
+  "splitdeck_fps_limit": 30,
+  "splitdeck_profile_defaults": {
+    ".local/share/Tinybox/preferences.txt": "[preferences]\ndisplay_name=\"$PROFILE\"\njoin_address=\"127.0.0.1\"\n"
+  },
+  "info": "The host launches the tutorial world and the second player joins automatically.",
+  "splitdeck_notes": "Official Linux beta 14.0. Two players join the tutorial automatically, with separate names and native controllers. The left stick moves, and A jumps. To exit individually, close the game window and choose Quit game."
+}

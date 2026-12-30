@@ -1,0 +1,28 @@
+{
+  "spec_ver": 3,
+  "name": "Warfork (Linux, 2.15)",
+  "author": "SplitDeck",
+  "version": "1",
+  "exec": "warfork.x86_64",
+  "args": "+set fs_basepath \"$GAMEDIR\" +set name $PROFILE +set vid_fullscreen 0 +set vid_mode -1 +set vid_customwidth 1280 +set vid_customheight 800 +set cl_maxfps 60 +connect $SERVER",
+  "env": "",
+  "use_goldberg": false,
+  "max_players": 2,
+  "pause_between_starts": 4,
+  "splitdeck_render_size": [
+    1280,
+    800
+  ],
+  "splitdeck_input_map": "unvanquished",
+  "splitdeck_server": "python3 \"$SPLITDECKDIR/warfork_server.py\" \"$GAMEDIR/wf_server.x86_64\"",
+  "splitdeck_join": {
+    "protocol": "udp",
+    "port": 44400
+  },
+  "info": "Official free SteamCMD1136510 build16821933. Two local players use separate IPv6/IPv4 loopback endpoints to avoid engine connection identity collision.",
+  "splitdeck_local_hosts": [
+    "::1",
+    "127.0.0.1"
+  ],
+  "splitdeck_notes": "Local two-player server requires IPv6 loopback enabled. Both clients connect automatically; open console with grave, type join, close it and the menu, then F4 Ready for each player. Left stick moves, right aims, RT fires, A jumps. Console grave key then quit exits. Fresh bundled replay on wfdm1: shared match and independent movement/aim/firing. SteamCMD data prints some missing-image warnings. Four players and external DeckLink guests unverified; guest sessions retain the remote address, without the local IPv6 workaround."
+}
